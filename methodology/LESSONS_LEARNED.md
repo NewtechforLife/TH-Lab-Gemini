@@ -1,8 +1,8 @@
 # Methodological Lessons Learned (`TH-Lab-Gemini`)
 
-**Repository:** `TH-Lab-Gemini` · **Version:** `v1.0` · **Last Updated:** December 2026 (post-Project 002)
+**Repository:** `TH-Lab-Gemini` · **Version:** `v1.1` · **Last Updated:** December 2026 (post-Project 003)
 
-> Living, versioned ledger of methodological lessons, failure modes, and scoring adjustments distilled after **every** research cycle. Every new project (`003+`) MUST read this file before beginning investigation and append new lessons (`L-0XX`) before closing.
+> Living, versioned ledger of methodological lessons, failure modes, and scoring adjustments distilled after **every** research cycle. Every new project (`004+`) MUST read this file before beginning investigation and append new lessons (`L-0XX`) before closing.
 
 ---
 
@@ -21,14 +21,18 @@
 | **L-009** | Project 001 | Clinical Safety Trade-offs | Anti-IL-1β therapy (canakinumab, CANTOS) cut recurrent CV events independent of lipids (HR 0.83) but increased fatal infections and failed to reduce all-cause mortality (HR 0.94, p=0.31). | **All-Cause Mortality & Host-Defense Check:** For every immunomodulatory / inflammaging candidate, record infection risk and all-cause mortality separately from surrogate biomarker or disease-specific event reductions. |
 | **L-010** | Project 002 | Research Discipline / Sequencing | Premature outreach to CROs or labs wastes leverage before the full candidate landscape is systematically mapped, scored, and pressure-tested against falsification criteria. | **Evidence Maturity Before Outreach:** Do not initiate external wet-lab outreach or commit testing budgets until the full priority queue has been systematically evaluated using the Master Ledger rubric. |
 | **L-011** | Architecture Setup | Communication / Reporting | Long technical reports make it harder for decision-makers to immediately grasp what was studied, why, and what the bottom-line takeaway is. | **3-Item Plain-Language Summary Rule:** Every completed study report to the user MUST end with a concise, easy-to-read 3-item summary: (1) 연구주제 (Research Topic), (2) 연구목적 (Research Purpose), (3) 결론 (Conclusion). |
+| **L-012** | Project 003 | Sex- & Age-Dependent Toxicity | **Late-start canagliflozin** (*GeroScience* 2024) preserved ~100% male survival gain (+14% median) **but was toxic and shortened female lifespan**, even though a July 2026 low-dose study showed females had *higher* plasma/brain drug levels without male-like cGMP signaling. | **Late-Start Sex-Toxicity Screen:** Always check **late-onset** survival/toxicity separately from early-onset studies in both sexes; never assume sex divergence is merely a dosing artifact without PK/PD confirmation. |
+| **L-013** | Project 003 | Monotherapy Null vs. Combination Signal | **Metformin** failed to extend lifespan alone in NIA ITP UM-HET3 mice (1,000 ppm) and its famous human retrospective survival advantage failed to replicate—yet **Acarbose + Rapamycin** (+29% M / +22% F) and **Metformin + Rapamycin** beat monotherapies. | **Separate Monotherapy vs. Combination Scores:** Never credit a drug's combination synergy to its monotherapy score, and explicitly audit whether human retrospective survival claims hold up against healthy-user/replication bias. |
+| **L-014** | Project 003 | Post-Hoc Endpoint Inflation | In the flagship **GlyNAC** RCT (Kumar et al., `PMC9879756`, `n=12`/arm), the headline "aging hallmarks" outcomes were explicitly disclosed as **added after trial completion**, and full GlyNAC has no independent multi-site mammalian replication (glycine alone: only +4%–6% ITP). | **Pre-Registration & Post-Hoc Penalty:** Audit ClinicalTrials.gov primary vs. exploratory endpoints; penalize *Data Independence* whenever headline aging claims were added post-hoc or originate from a single small-n lab without component-deconstruction arms. |
 
 ---
 
-## Template for Appending Future Lessons (Project 003+)
+## Template for Appending Future Lessons (Project 004+)
 
 ```markdown
 | **L-0XX** | Project 00X | [Category] | [Observed failure mode, replication conflict, PK/safety surprise, or new methodological insight] | **[Rule Title]:** [Concrete, verifiable rule change applied to all subsequent cycles] |
 ```
 
 ### Revision History
+- **v1.1 (Dec 2026):** Appended `L-012`, `L-013`, and `L-014` from Project 003 (`003-metabolic-itp-and-glynac`).
 - **v1.0 (Dec 2026):** Initial ledger distilled from Project 001 (`001-gerotherapeutic-candidates`), Project 002 (`002-wetlab-protocols-and-partners`), and reporting requirements.
