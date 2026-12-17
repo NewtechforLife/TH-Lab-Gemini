@@ -1,8 +1,8 @@
 # Methodological Lessons Learned (`TH-Lab-Gemini`)
 
-**Repository:** `TH-Lab-Gemini` · **Version:** `v1.1` · **Last Updated:** December 2026 (post-Project 003)
+**Repository:** `TH-Lab-Gemini` · **Version:** `v1.2` · **Last Updated:** December 2026 (post-Project 004)
 
-> Living, versioned ledger of methodological lessons, failure modes, and scoring adjustments distilled after **every** research cycle. Every new project (`004+`) MUST read this file before beginning investigation and append new lessons (`L-0XX`) before closing.
+> Living, versioned ledger of methodological lessons, failure modes, and scoring adjustments distilled after **every** research cycle. Every new project (`005+`) MUST read this file before beginning investigation and append new lessons (`L-0XX`) before closing.
 
 ---
 
@@ -24,15 +24,19 @@
 | **L-012** | Project 003 | Sex- & Age-Dependent Toxicity | **Late-start canagliflozin** (*GeroScience* 2024) preserved ~100% male survival gain (+14% median) **but was toxic and shortened female lifespan**, even though a July 2026 low-dose study showed females had *higher* plasma/brain drug levels without male-like cGMP signaling. | **Late-Start Sex-Toxicity Screen:** Always check **late-onset** survival/toxicity separately from early-onset studies in both sexes; never assume sex divergence is merely a dosing artifact without PK/PD confirmation. |
 | **L-013** | Project 003 | Monotherapy Null vs. Combination Signal | **Metformin** failed to extend lifespan alone in NIA ITP UM-HET3 mice (1,000 ppm) and its famous human retrospective survival advantage failed to replicate—yet **Acarbose + Rapamycin** (+29% M / +22% F) and **Metformin + Rapamycin** beat monotherapies. | **Separate Monotherapy vs. Combination Scores:** Never credit a drug's combination synergy to its monotherapy score, and explicitly audit whether human retrospective survival claims hold up against healthy-user/replication bias. |
 | **L-014** | Project 003 | Post-Hoc Endpoint Inflation | In the flagship **GlyNAC** RCT (Kumar et al., `PMC9879756`, `n=12`/arm), the headline "aging hallmarks" outcomes were explicitly disclosed as **added after trial completion**, and full GlyNAC has no independent multi-site mammalian replication (glycine alone: only +4%–6% ITP). | **Pre-Registration & Post-Hoc Penalty:** Audit ClinicalTrials.gov primary vs. exploratory endpoints; penalize *Data Independence* whenever headline aging claims were added post-hoc or originate from a single small-n lab without component-deconstruction arms. |
+| **L-015** | Project 004 | Delivery / Toxicity Engineering | Oral **navitoclax (ABT-263)** fails systemically due to severe thrombocytopenia, whereas **local intravitreal delivery (UBX1325)** and **VHL-PROTAC redesign (PZ15227)** eliminate systemic platelet depletion while retaining BCL-xL senolysis. | **Compartmentalization / Modality Rescue Check:** Distinguish target-biology failure from delivery/PK toxicity. Score systemic inhibitors separately from localized or PROTAC-engineered variants. |
+| **L-016** | Project 004 | Immune Senolytic Off-Target Risk | A June 2025 CAR-T study (`PMC12150488`) showed **uPAR is expressed on activated CAR-T cells themselves**, and an Oct 2026 **uPAR BiTE (GFD-CD3)** in mice/NHPs identified **serum ALT/AST elevation** as a mandatory safety monitor. | **Immune-Target Self-Expression & Organ Tox Gate:** For every immune/cell-therapy senolytic, screen target-antigen expression on healthy activated immune cells and primary hepatocytes (ALT/AST leakage) before advancing beyond rodents. |
+| **L-017** | Project 004 | Unreported / Null Supplement Signals | **Fisetin** failed to extend lifespan in either sex in the 2024 **NIA ITP** study (`PMC10828146`), showed null results in a 2024 knee OA RCT (`n=75`), and Mayo AFFIRM trials remain unreported as of late 2026. | **Pending-Trial Discount:** Never treat long-delayed, unreported clinical trials as positive evidence. Immediately downgrade scores when independent NIA ITP or controlled human RCTs return null. |
 
 ---
 
-## Template for Appending Future Lessons (Project 004+)
+## Template for Appending Future Lessons (Project 005+)
 
 ```markdown
 | **L-0XX** | Project 00X | [Category] | [Observed failure mode, replication conflict, PK/safety surprise, or new methodological insight] | **[Rule Title]:** [Concrete, verifiable rule change applied to all subsequent cycles] |
 ```
 
 ### Revision History
+- **v1.2 (Dec 2026):** Appended `L-015`, `L-016`, and `L-017` from Project 004 (`004-nextgen-senolytics`).
 - **v1.1 (Dec 2026):** Appended `L-012`, `L-013`, and `L-014` from Project 003 (`003-metabolic-itp-and-glynac`).
 - **v1.0 (Dec 2026):** Initial ledger distilled from Project 001 (`001-gerotherapeutic-candidates`), Project 002 (`002-wetlab-protocols-and-partners`), and reporting requirements.
