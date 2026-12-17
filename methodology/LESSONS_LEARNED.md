@@ -1,8 +1,8 @@
 # Methodological Lessons Learned (`TH-Lab-Gemini`)
 
-**Repository:** `TH-Lab-Gemini` · **Version:** `v1.3` · **Last Updated:** December 2026 (post-Project 005)
+**Repository:** `TH-Lab-Gemini` · **Version:** `v1.4` · **Last Updated:** December 2026 (post-Project 006)
 
-> Living, versioned ledger of methodological lessons, failure modes, and scoring adjustments distilled after **every** research cycle. Every new project (`006+`) MUST read this file before beginning investigation and append new lessons (`L-0XX`) before closing.
+> Living, versioned ledger of methodological lessons, failure modes, and scoring adjustments distilled after **every** research cycle. Every new project (`007+`) MUST read this file before beginning investigation and append new lessons (`L-0XX`) before closing.
 
 ---
 
@@ -30,16 +30,20 @@
 | **L-018** | Project 005 | Blood Biomarker vs. Tissue Surrogate | Both **MIB-626** (Pencina 2023) and **NR** (July 2026 MCI RCT, `PMID: 42478598`) elevated **circulating blood/PBMC NAD+ (+100%–250%)** while failing to raise skeletal muscle NAD+ or improve muscle/cognitive/CBF endpoints. | **Target-Tissue Engagement Rule:** Never treat systemic blood/PBMC biomarker elevation alone as efficacy proof. Require target-tissue exposure or hard functional endpoints before high clinical scoring. |
 | **L-019** | Project 005 | Sub-Therapeutic Dietary Dosing | The 12-month **SmartAge spermidine RCT** (`n=100`, *JAMA Netw Open* 2022) missed its primary cognitive endpoint—but the wheat-germ extract increased daily spermidine intake by only **~10%**. | **Dose-Sufficiency Audit:** Before declaring target failure from a null nutritional/supplement RCT, verify whether achieved systemic exposure matched preclinical effective levels (`L-005`). |
 | **L-020** | Project 005 | PK Variability & Discontinuation | **SRT2104** extended male mouse survival (2014) yet failed Phase II T2DM and was **discontinued** due to non-dose-proportional oral PK (plus **HbA1c +0.48% worsening** in 2017 crossover RCT), while **resveratrol** stalls at ~31 ng/mL Cmax. | **PK & Pipeline Viability Penalty:** Severely penalize *Translational/Regulatory* scores for compounds with extreme inter-subject oral PK variability or discontinued development lacking a validated reformulation. |
+| **L-021** | Project 006 | Non-Monotonic Dosing | In aged rhesus macaques (*Nature Aging* 2023, `PMID: 37400721`), **low-dose** subcutaneous α-Klotho improved working memory for ≥2 weeks, **whereas high-dose did NOT**. | **Inverted-U Dose-Ladder Rule:** Always screen multi-log dose ladders (`low`, `mid`, `high`) in biologics and signaling factors; never equate MTD with optimal biological dose (OBD). |
+| **L-022** | Project 006 | Telomere-Function Disconnect | The Nov 2025 **TA-65** meta-analysis (`PMID: 41286474`) confirmed leukocyte telomere elongation (`SMD=0.47`), **yet zero gain in frailty (`p=0.15`) or CRP/IL-6 (`p=0.07`)**, with industry-funded trials inflating effect sizes (`0.63 vs. 0.40`). | **Telomere Surrogate Cap:** Extend `L-018`—treat leukocyte telomere length (LTL) strictly as a secondary mechanistic readout, never as standalone evidence of functional rejuvenation. |
+| **L-023** | Project 006 | Mouse-to-Human Cancer Gap | **AAV9-TERT** and **MCMV-TERT** extended mouse lifespan without increasing tumor incidence—yet short-lived mice have far weaker telomere-based tumor suppression than humans. | **Human Genomic-Stability Gate:** Never extrapolate rodent null-tumorigenicity data directly to human systemic telomerase activation; require long-term human-cell genomic stability and cancer-surveillance gates. |
 
 ---
 
-## Template for Appending Future Lessons (Project 006+)
+## Template for Appending Future Lessons (Project 007+)
 
 ```markdown
 | **L-0XX** | Project 00X | [Category] | [Observed failure mode, replication conflict, PK/safety surprise, or new methodological insight] | **[Rule Title]:** [Concrete, verifiable rule change applied to all subsequent cycles] |
 ```
 
 ### Revision History
+- **v1.4 (Dec 2026):** Appended `L-021`, `L-022`, and `L-023` from Project 006 (`006-systemic-rejuvenation-telomeres`).
 - **v1.3 (Dec 2026):** Appended `L-018`, `L-019`, and `L-020` from Project 005 (`005-autophagy-sirtuins-nad`).
 - **v1.2 (Dec 2026):** Appended `L-015`, `L-016`, and `L-017` from Project 004 (`004-nextgen-senolytics`).
 - **v1.1 (Dec 2026):** Appended `L-012`, `L-013`, and `L-014` from Project 003 (`003-metabolic-itp-and-glynac`).
