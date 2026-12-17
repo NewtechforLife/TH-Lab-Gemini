@@ -1,8 +1,8 @@
 # Candidate Master Ledger (`TH-Lab-Gemini`)
 
-**Repository:** `TH-Lab-Gemini` · **Version:** `v1.2` · **Last Updated:** December 2026 (post-Project 004)
+**Repository:** `TH-Lab-Gemini` · **Version:** `v1.3` · **Last Updated:** December 2026 (post-Project 005)
 
-> Master tracker of **all** gerotherapeutic candidates evaluated to date and the systematic backlog queue for upcoming cycles (`005+`). Unreviewed candidates stay strictly marked `Queued` (never assigned guessed scores).
+> Master tracker of **all** gerotherapeutic candidates evaluated to date and the systematic backlog queue for upcoming cycles (`006+`). Unreviewed candidates stay strictly marked `Queued` (never assigned guessed scores).
 
 ---
 
@@ -19,7 +19,7 @@
 
 ---
 
-## 1. Overall Leaderboard (Evaluated Through Project 004 — v1.2)
+## 1. Overall Leaderboard (Evaluated Through Project 005 — v1.3)
 
 | Rank | Candidate | Class | Cycle | Cross-Species (20) | Human (20) | Safety (20) | Breadth (15) | Regulatory (15) | Independence (10) | **Total (100)** | Key Status / Flag |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -29,27 +29,29 @@
 | **3** | **Dasatinib + Quercetin (D+Q)** | Senolytic cocktail | P001 | 14 | 13 | 11 | 12 | 12 | 7 | **69** | Senolytic Benchmark — 2026 MASH RCT met; `p16` stratification (`L-007`) |
 | **5** | **Urolithin A** | Mitophagy inducer | P001 | 11 | 14 | 17 | 10 | 11 | 4 | **67** | Single-sponsor penalty (`L-006`) |
 | **6** | **Anti-IL-11 mAb** | Inflammaging biologic | P001 | 17 | 6 | 12 | 14 | 10 | 7 | **66** | Late-life mouse +22.5–25%; pending human aging trial |
-| **7** | **UBX1325 (foselutoclax)** | Intravitreal BCL-xL inhibitor | **P004** | 10 | 14 | 16 | 7 | 12 | 5 | **64** | **New (`P004`)** — Bypasses platelet tox (`L-015`); **missed ASPIRE wk 20/24 window** (`L-014`) |
-| **8** | **GLP-1 Agonists (semaglutide / tirzepatide)** | Incretin modulator | P001 | 7 | 12 | 13 | 11 | 14 | 5 | **62** | Clock signals confounded by weight loss (`L-003`) |
-| **9** | **Metformin** | AMPK / biguanide | P003 | 8 | 10 | 15 | 10 | 12 | 4 | **59** | **Null alone in ITP**; failed human survival replication (`L-013`) |
-| **10** | **NMN / NR** | NAD+ precursors | P001 | 6 | 10 | 17 | 10 | 10 | 5 | **58** | NR null in ITP; **Project 005** context |
-| **10** | **Canakinumab / Colchicine** | IL-1β / NLRP3 inhibitor | P001 | 8 | 14 | 7 | 9 | 12 | 8 | **58** | Fatal infection / null all-cause mortality (`L-009`) |
+| **7** | **UBX1325 (foselutoclax)** | Intravitreal BCL-xL inhibitor | P004 | 10 | 14 | 16 | 7 | 12 | 5 | **64** | Bypasses platelet tox (`L-015`); **missed ASPIRE wk 20/24 window** (`L-014`) |
+| **8** | **Spermidine** | Autophagy polyamine | **P005** | 12 | 8 | 18 | 10 | 10 | 5 | **63** | **New (`P005`)** — High safety; **SmartAge primary null** (~10% dose bump, `L-019`) |
+| **9** | **GLP-1 Agonists (semaglutide / tirzepatide)** | Incretin modulator | P001 | 7 | 12 | 13 | 11 | 14 | 5 | **62** | Clock signals confounded by weight loss (`L-003`) |
+| **10** | **Metformin** | AMPK / biguanide | P003 | 8 | 10 | 15 | 10 | 12 | 4 | **59** | **Null alone in ITP**; failed human survival replication (`L-013`) |
+| **11** | **Canakinumab / Colchicine** | IL-1β / NLRP3 inhibitor | P001 | 8 | 14 | 7 | 9 | 12 | 8 | **58** | Fatal infection / null all-cause mortality (`L-009`) |
+| **12** | **MIB-626 (β-NMN)** | Crystalline NAD+ precursor | **P005** | 6 | 11 | 16 | 10 | 10 | 3 | **56** | **New (`P005`)** — Lipid/BP/weight signal; **no muscle NAD+/function** (`L-018`); single sponsor (`L-006`) |
 | **12** | **GlyNAC** *(Glycine + NAC)* | Glutathione precursor | P003 | 8 | 11 | 16 | 9 | 9 | 3 | **56** | n=12/arm single-lab; aging hallmarks **post-hoc** (`L-014`) |
 | **12** | **17α-Estradiol** | Non-feminizing steroid | P003 | 13 | 7 | 12 | 9 | 7 | 8 | **56** | Male-only ITP +19% (`L-002`); 2024/25 male pilot |
-| **14** | **uPAR CAR-T** *(+ BiTE note)* | Immune senolytic | **P004** | 15 | 2 | 10 | 13 | 7 | 8 | **55** | **New (`P004`)** — Durable mouse/NHP BiTE; **ALT/AST + uPAR+ T cells** (`L-016`) |
-| **15** | **Taurine** | Endogenous amino acid | P001 | 11 | 4 | 17 | 8 | 9 | 2 | **51** | **Negative/Cautionary Control** — NIA 2025 *Science* reversal (`L-004`) |
-| **16** | **Fisetin** | Senolytic flavonoid | **P004** | 6 | 6 | 15 | 9 | 9 | 4 | **49** | **Revised (−7)** — **Failed NIA ITP lifespan** (`PMC10828146`) + knee OA null (`L-017`) |
-| **17** | **Navitoclax (ABT-263)** | Systemic BCL-2/xL inhibitor | **P004** | 14 | 6 | 4 | 10 | 5 | 8 | **47** | **New (`P004`)** — **Severe thrombocytopenia** (`L-015`); *in vitro* control only unless PROTAC |
-| **18** | **Small-Molecule OSK Cocktails** | Epigenetic reprogramming | P001 | 4 | 2 | 4 | 13 | 4 | 5 | **32** | Exploratory Only — Identity-loss / teratogenicity gate (`L-008`) |
+| **15** | **uPAR CAR-T** *(+ BiTE note)* | Immune senolytic | P004 | 15 | 2 | 10 | 13 | 7 | 8 | **55** | Durable mouse/NHP BiTE; **ALT/AST + uPAR+ T cells** (`L-016`) |
+| **16** | **Standard NMN / NR** | NAD+ precursors | **P005** | 6 | 8 | 17 | 10 | 9 | 3 | **53** | **Revised (−5)** — **NR null in ITP & July 2026 MCI RCT** (`L-018`); Sept 2025 FDA NMN reversal |
+| **17** | **Taurine** | Endogenous amino acid | P001 | 11 | 4 | 17 | 8 | 9 | 2 | **51** | **Negative/Cautionary Control** — NIA 2025 *Science* reversal (`L-004`) |
+| **18** | **Fisetin** | Senolytic flavonoid | P004 | 6 | 6 | 15 | 9 | 9 | 4 | **49** | **Failed NIA ITP lifespan** (`PMC10828146`) + knee OA null (`L-017`) |
+| **19** | **Navitoclax (ABT-263)** | Systemic BCL-2/xL inhibitor | P004 | 14 | 6 | 4 | 10 | 5 | 8 | **47** | **Severe thrombocytopenia** (`L-015`); *in vitro* control only unless PROTAC |
+| **19** | **Resveratrol** | Polyphenol / SIRT1 | **P005** | 7 | 7 | 15 | 8 | 7 | 3 | **47** | **New (`P005`)** — **Failed NIA ITP**; ~31 ng/mL Cmax (`L-005`, `L-020`) |
+| **21** | **SRT2104** | Synthetic STAC | **P005** | 12 | 5 | 12 | 9 | 3 | 4 | **45** | **New (`P005`)** — **Discontinued**; non-proportional PK; **HbA1c +0.48%** (`L-020`) |
+| **22** | **Small-Molecule OSK Cocktails** | Epigenetic reprogramming | P001 | 4 | 2 | 4 | 13 | 4 | 5 | **32** | Exploratory Only — Identity-loss / teratogenicity gate (`L-008`) |
 
 ---
 
-## 2. Remaining Backlog Queue (Upcoming Research Cycles `005+`)
+## 2. Remaining Backlog Queue (Upcoming Research Cycles `006+`)
 
 | Target Cycle | Candidate / Class | Primary Aging Hallmark | Priority Rationale | Status |
 | :---: | :--- | :--- | :--- | :---: |
-| **Project 005** | **Spermidine** | Loss of proteostasis / autophagy | Natural polyamine autophagy inducer; evaluate human cohort vs. RCT evidence | `Queued` |
-| **Project 005** | **Resveratrol & STACs (SRT2104, MIB-626)** | Sirtuin / NAD+ signaling | Falsification-first audit of past replication failures vs. next-gen NAD+ boosters | `Queued` |
 | **Project 006** | **Klotho (soluble α-Klotho protein / enhancers)** | Systemic rejuvenation / neuro-renal aging | Non-human primate cognition & rodent healthspan; delivery & durability hurdles | `Queued` |
 | **Project 006** | **Telomerase / TERT Activators (gene therapy & small molecules)** | Telomere attrition | Weigh rejuvenation potential against cancer/genomic-instability risk | `Queued` |
 | **Project 007** | **ER-100 (OSK gene therapy) & Next-Gen Partial Reprogramming** | Epigenetic alterations | Track Phase 1 human safety milestones following Jan 2026 FDA IND clearance | `Queued` |
@@ -58,6 +60,7 @@
 ---
 
 ## Revision History
+- **v1.3 (Dec 2026):** Completed **Project 005** (Autophagy, Sirtuins & NAD+); scored Spermidine (`63`), MIB-626 (`56`), Resveratrol (`47`), SRT2104 (`45`), and revised Standard NMN/NR (`53`, −5).
 - **v1.2 (Dec 2026):** Completed **Project 004** (Next-Gen Senolytics); scored UBX1325 (`64`), uPAR CAR-T (`55`), Navitoclax (`47`), and revised Fisetin (`49`, −7).
 - **v1.1 (Dec 2026):** Completed **Project 003**; updated Acarbose (`70`), Canagliflozin (`69`), Metformin (`59`), 17α-Estradiol (`56`), and scored GlyNAC (`56`).
 - **v1.0 (Dec 2026):** Established 6-criterion 0–100 rubric and Project `003–008` backlog queue.
