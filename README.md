@@ -14,9 +14,12 @@ Open research repository for computational and literature-based **gerotherapeuti
 TH-Lab-Gemini/
 ├── README.md
 └── research/
-    └── 001-gerotherapeutic-candidates/
-        ├── report.md    # Gerotherapeutic candidate comparison, shortlist & validation assay plan
-        └── sources.md   # Verified primary references (PubMed, PMC, journals, regulatory notices)
+    ├── 001-gerotherapeutic-candidates/
+    │   ├── report.md                # Gerotherapeutic candidate comparison, shortlist & overview
+    │   └── sources.md               # Verified primary references (PubMed, PMC, journals, FDA)
+    └── 002-wetlab-protocols-and-partners/
+        ├── validation-protocols.md  # Preclinical wet-lab protocols, QC gates & go/no-go criteria
+        └── partner-labs.md          # Verified South Korea & international CROs / aging institutes
 ```
 
 ## Research Standards
@@ -27,10 +30,11 @@ TH-Lab-Gemini/
    - **Animal (In Vivo):** Lifespan or healthspan evidence in mammalian (e.g., UM-HET3 mice via NIA ITP) or model organism cohorts.
    - **Cellular / Pre-clinical:** Mechanistic validation in human or mammalian cell lines, explants, or chemical screening assays.
 3. **Balanced Risk Reporting:** Negative/missed primary endpoints, sex-specific effects, formulation/bioavailability caveats, and regulatory uncertainties are documented alongside positive signals.
-4. **Reproducibility & Updates:** Each project folder records its research cutoff date (e.g., late 2026) and preserves separate source logs (`sources.md`) for independent audit.
+4. **Reproducibility & Updates:** Each project folder records its research cutoff date (e.g., late 2026) and preserves separate source logs (`sources.md`) or verified official partner URLs for independent audit.
 
 ## Active Research Projects
 
 | ID | Topic | Cutoff Date | Status | Files |
 | :--- | :--- | :--- | :--- | :--- |
 | `001` | Anti-Aging / Gerotherapeutic Candidate Discovery | December 2026 | Ready for Wet-Lab Review | [Report](research/001-gerotherapeutic-candidates/report.md) · [Sources](research/001-gerotherapeutic-candidates/sources.md) |
+| `002` | Preclinical Wet-Lab Protocols & Partner Labs | December 2026 | Ready for Partner Outreach | [Protocols](research/002-wetlab-protocols-and-partners/validation-protocols.md) · [Partner Labs](research/002-wetlab-protocols-and-partners/partner-labs.md) |
