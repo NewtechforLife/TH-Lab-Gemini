@@ -1,6 +1,6 @@
 # Methodological Lessons Learned (`TH-Lab-Gemini`)
 
-**Repository:** `TH-Lab-Gemini` · **Version:** `v1.4` · **Last Updated:** December 2026 (post-Project 006)
+**Repository:** `TH-Lab-Gemini` · **Version:** `v1.5` · **Last Updated:** December 2026 (post-Project 007; active rules `L-001`–`L-026`)
 
 > Living, versioned ledger of methodological lessons, failure modes, and scoring adjustments distilled after **every** research cycle. Every new project (`007+`) MUST read this file before beginning investigation and append new lessons (`L-0XX`) before closing.
 
@@ -34,6 +34,21 @@
 | **L-022** | Project 006 | Telomere-Function Disconnect | The Nov 2025 **TA-65** meta-analysis (`PMID: 41286474`) confirmed leukocyte telomere elongation (`SMD=0.47`), **yet zero gain in frailty (`p=0.15`) or CRP/IL-6 (`p=0.07`)**, with industry-funded trials inflating effect sizes (`0.63 vs. 0.40`). | **Telomere Surrogate Cap:** Extend `L-018`—treat leukocyte telomere length (LTL) strictly as a secondary mechanistic readout, never as standalone evidence of functional rejuvenation. |
 | **L-023** | Project 006 | Mouse-to-Human Cancer Gap | **AAV9-TERT** and **MCMV-TERT** extended mouse lifespan without increasing tumor incidence—yet short-lived mice have far weaker telomere-based tumor suppression than humans. | **Human Genomic-Stability Gate:** Never extrapolate rodent null-tumorigenicity data directly to human systemic telomerase activation; require long-term human-cell genomic stability and cancer-surveillance gates. |
 
+### `L-024` — Remaining vs. Total Lifespan Denominator Trap
+- **Source Project:** Project 007 (`Systemic AAV-OSK`, Macip et al., *Cellular Reprogramming*, 2024)
+- **Insight:** Starting AAV-OSK in very old 124-week-old mice yielded a headline `+109% increase in median remaining lifespan`. Because the remaining-life denominator is small, this metric mathematically inflates percentages compared to total-lifespan benchmarks (e.g., NIA ITP).
+- **Actionable Rule Applied to All Future Audits:** Always normalize and report *remaining* median lifespan separately from *total* median lifespan. Never equate late-start remaining-life percentages directly to full-lifespan ITP effect sizes without explicit denominator disclosure and Cross-Species scoring adjustment.
+
+### `L-025` — Unblinded `n=3` Phase 1 Signal vs. Efficacy
+- **Source Project:** Project 007 (`ER-100`, Life Biosciences Phase 1 `NCT07290244`, Oct 2026 Eyecelerator interim readout)
+- **Insight:** In an open-label, safety-focused Phase 1 cohort (`n=3`), 2 of 3 open-angle glaucoma participants showed visual field improvements at Day 56 (`≥28%` of tested points `>4 dB`). While encouraging for feasibility, single-digit unblinded observations cannot exclude learning/practice effects, expectation bias, or spontaneous fluctuation.
+- **Actionable Rule Applied to All Future Audits:** Treat single-digit, unblinded Phase 1 functional changes strictly as preliminary feasibility signals—never as efficacy proof—when scoring **Human Clinical Evidence (15 pts)** and **Independence (10 pts)**.
+
+### `L-026` — Inducible-Switch & Co-Medication Burden
+- **Source Project:** Project 007 (`ER-100`, Life Biosciences intravitreal AAV2-OSK)
+- **Insight:** Inducible gene-therapy platforms do not act alone: ER-100 requires **56 days of daily systemic oral doxycycline** to activate OSK plus a **prednisolone taper** to manage AAV2 ocular inflammation. Both drugs introduce independent side-effect profiles, confounding risk, and long-term adherence/leakage considerations.
+- **Actionable Rule Applied to All Future Audits:** Score gene-therapy **Safety & Tolerability (20 pts)** and **Regulatory/Translational Feasibility (15 pts)** inclusive of required switch-activator drugs, antibiotic/immunosuppression regimens, and basal `OFF`-state leakage—never on the vector payload in isolation.
+
 ---
 
 ## Template for Appending Future Lessons (Project 007+)
@@ -43,6 +58,7 @@
 ```
 
 ### Revision History
+- **v1.5 (Dec 2026):** Appended `L-024`, `L-025`, and `L-026` from Project 007.
 - **v1.4 (Dec 2026):** Appended `L-021`, `L-022`, and `L-023` from Project 006 (`006-systemic-rejuvenation-telomeres`).
 - **v1.3 (Dec 2026):** Appended `L-018`, `L-019`, and `L-020` from Project 005 (`005-autophagy-sirtuins-nad`).
 - **v1.2 (Dec 2026):** Appended `L-015`, `L-016`, and `L-017` from Project 004 (`004-nextgen-senolytics`).
