@@ -1,6 +1,6 @@
 # Methodological Lessons Learned (`TH-Lab-Gemini`)
 
-**Repository:** `TH-Lab-Gemini` · **Version:** `v1.5` · **Last Updated:** December 2026 (post-Project 007; active rules `L-001`–`L-026`)
+**Repository:** `TH-Lab-Gemini` · **Version:** `v1.6` · **Last Updated:** December 2026 (post-Project 008; active rules `L-001`–`L-031`)
 
 > Living, versioned ledger of methodological lessons, failure modes, and scoring adjustments distilled after **every** research cycle. Every new project (`007+`) MUST read this file before beginning investigation and append new lessons (`L-0XX`) before closing.
 
@@ -49,6 +49,31 @@
 - **Insight:** Inducible gene-therapy platforms do not act alone: ER-100 requires **56 days of daily systemic oral doxycycline** to activate OSK plus a **prednisolone taper** to manage AAV2 ocular inflammation. Both drugs introduce independent side-effect profiles, confounding risk, and long-term adherence/leakage considerations.
 - **Actionable Rule Applied to All Future Audits:** Score gene-therapy **Safety & Tolerability (20 pts)** and **Regulatory/Translational Feasibility (15 pts)** inclusive of required switch-activator drugs, antibiotic/immunosuppression regimens, and basal `OFF`-state leakage—never on the vector payload in isolation.
 
+### `L-027` — Diet Formulation & Delivered-Dose Audit
+- **Source Project:** Project 008 (Astaxanthin & Meclizine, Harrison et al., *GeroScience* 2024, `PMC10828146`)
+- **Insight:** NIA ITP astaxanthin chow measured only **46% ± 13%** of the 4,000 ppm target across 9 preparations yet still extended male median lifespan by **+12%** (p=0.003; UM +14%, JAX +11%, UT +11%). Meclizine chow averaged **68% ± 6%** of the 800 ppm target, with higher male blood levels (**174 ± 77 ng/mL**, n=5) than female (**115 ± 100 ng/mL**, n=8).
+- **Actionable Rule Applied to All Future Audits:** Extend `L-005`—verify actual measured compound concentration in chow/formulation and sex-disaggregated blood/PK exposure via LC-MS/MS. Note sub-target delivered dosing and potential non-monotonic dose curves (`L-021`) before interpreting lifespan hits or nulls.
+
+### `L-028` — Short-Lived Control Baseline Audit
+- **Source Project:** Project 008 (Ergothioneine, Katsube et al., *GeroScience* 2024, `PMC11226696`)
+- **Insight:** Male C57BL/6J mice given ergothioneine (4–5 mg/kg/day from 7 weeks) showed **+16% median lifespan** (704 vs 605 days, P < 0.001), **+21% average**, and **+29% P90** (868 vs 672 days)—but the control cohort had an unusually short 605-day median baseline, in a single inbred strain and single sex, with zero NIA ITP replication.
+- **Actionable Rule Applied to All Future Audits:** Always audit the absolute lifespan of the control baseline before accepting headline percentage lifespan gains. Discount single-strain, single-sex claims built on abnormally short-lived controls in **Cross-Species Lifespan / Healthspan (20 pts)** until replicated in long-lived, genetically heterogeneous multi-site cohorts (e.g., UM-HET3 NIA ITP).
+
+### `L-029` — Geriatric Deprescribing & Beers Criteria® Safety Gate
+- **Source Project:** Project 008 (Meclizine, 2023 AGS Beers Criteria®, `PMC12478568`)
+- **Insight:** Despite an **+8%** male NIA ITP median lifespan gain (p=0.03 pooled; UM +11%, JAX +15%, UT 0%; P90 p=0.14 NS), meclizine is explicitly classified in the 2023 AGS Beers Criteria® as a potentially inappropriate medication (**Avoid**) in adults ≥65 years due to high anticholinergic burden, reduced age-related clearance, sedation, confusion, dry mouth, constipation, and fall/toxicity risk.
+- **Actionable Rule Applied to All Future Audits:** Screen every repurposed drug candidate against established geriatric safety frameworks (e.g., AGS Beers Criteria®). Apply severe **Safety & Tolerability (20 pts)** penalties to chronic parent-drug preventive use of "Avoid in ≥65" agents; only non-anticholinergic structural analogs merit exploratory follow-up.
+
+### `L-030` — Low-Approval Lean Batching Workflow
+- **Source Project:** Project 008 (Repository Governance Rule)
+- **Insight:** Splitting every project into separate `report.md` and `sources.md` files and performing fragmented single-purpose commits creates unnecessary approval overhead without improving scientific rigor.
+- **Actionable Rule Applied to All Future Audits:** Adopt a **lean batching workflow**: combine each project's full evaluation report, scoring tables, and verified primary sources into a **single `report.md`**, and minimize commit count while preserving complete traceability and clean version history.
+
+### `L-031` — Real-World Human Benefit & Impact Check (실질적 효과 및 인류 기여 가치 평가)
+- **Source Project:** Project 008 (Core Guiding Principle)
+- **Insight:** Academic novelty, mouse lifespan percentages, or marginal biomarker shifts do not automatically translate into meaningful benefit for patients or society.
+- **Actionable Rule Applied to All Future Audits:** Every study and candidate evaluation must explicitly evaluate **genuine real-world human benefit**, weighing (1) **meaningful effect size vs. safety margin**, (2) **affordability, accessibility, and global scalability**, and (3) **practical clinical impact**—so prioritization favors interventions capable of delivering tangible value to humanity.
+
 ---
 
 ## Template for Appending Future Lessons (Project 007+)
@@ -58,6 +83,7 @@
 ```
 
 ### Revision History
+- **v1.6 (Dec 2026):** Appended `L-027`, `L-028`, `L-029`, `L-030` (low-approval lean batching workflow), and `L-031` (core guiding principle: real-world human benefit, meaningful effect size, affordability/accessibility, and practical impact) from Project 008 (`008-itp-hits-and-longevity-nutrients`).
 - **v1.5 (Dec 2026):** Appended `L-024`, `L-025`, and `L-026` from Project 007.
 - **v1.4 (Dec 2026):** Appended `L-021`, `L-022`, and `L-023` from Project 006 (`006-systemic-rejuvenation-telomeres`).
 - **v1.3 (Dec 2026):** Appended `L-018`, `L-019`, and `L-020` from Project 005 (`005-autophagy-sirtuins-nad`).
