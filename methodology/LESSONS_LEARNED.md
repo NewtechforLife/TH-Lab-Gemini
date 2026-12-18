@@ -1,6 +1,6 @@
 # Methodological Lessons Learned (`TH-Lab-Gemini`)
 
-**Repository:** `TH-Lab-Gemini` · **Version:** `v1.7` · **Last Updated:** December 2026 (post-Project 009; active rules `L-001`–`L-033`)
+**Repository:** `TH-Lab-Gemini` · **Version:** `v1.8` · **Last Updated:** December 2026 (post-Project 010; active rules `L-001`–`L-033`)
 
 > Living, versioned ledger of methodological lessons, failure modes, and scoring adjustments distilled after **every** research cycle. Every new project (`007+`) MUST read this file before beginning investigation and append qualifying universal lessons (`L-0XX`) before closing.
 
@@ -88,7 +88,8 @@
 `| **L-0XX** | Project 00X | [Category] | [Observed failure mode, replication conflict, PK/safety surprise, or new methodological insight] | **[Rule Title]:** [Concrete, verifiable rule change applied to all subsequent cycles] |`
 
 ## Revision History
-- **v1.7 (Dec 2026):** Added Generalizability Gate (quality-over-quantity rule: universal rules only; one-off drug quirks stay inside project `report.md`) and appended `L-032` and `L-033` from Project 009 (`009-repurposed-drugs-and-vaccines`).
+- **v1.8 (Dec 2026 — Project 010):** Applied Generalizability Gate — no new universal rules required; all compound-specific quirks recorded inside Project 010 `report.md`.
+- - **v1.7 (Dec 2026):** Added Generalizability Gate (quality-over-quantity rule: universal rules only; one-off drug quirks stay inside project `report.md`) and appended `L-032` and `L-033` from Project 009 (`009-repurposed-drugs-and-vaccines`).
 - **v1.6 (Dec 2026):** Appended `L-027`, `L-028`, `L-029`, `L-030` (low-approval lean batching workflow), and `L-031` (core guiding principle: real-world human benefit, meaningful effect size, affordability/accessibility, and practical impact) from Project 008 (`008-itp-hits-and-longevity-nutrients`).
 - **v1.5 (Dec 2026):** Appended `L-024`, `L-025`, and `L-026` from Project 007.
 - **v1.4 (Dec 2026):** Appended `L-021`, `L-022`, and `L-023` from Project 006 (`006-systemic-rejuvenation-telomeres`).
