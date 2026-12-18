@@ -1,8 +1,8 @@
-# Candidate Master Ledger (`v1.8`)
+# Candidate Master Ledger (`v1.9`)
 
-- **Version:** `v1.8` (Updated post-Project 010, December 2026)
-- **Active Rules Applied:** `L-001`–`L-033` (incl. `L-031` Real-World Human Benefit & Impact Check, `L-032` Causal Hierarchy for Non-RCT Human Evidence, `L-033` Primary vs. Secondary Prevention Risk-Flip Gate)
-- **Total Scored Candidates:** 43
+- **Version:** `v1.9` (Updated post-Project 011, December 2026)
+- **Active Rules Applied:** `L-001`–`L-034` (incl. `L-031` Real-World Human Benefit & Impact Check, `L-032` Causal Hierarchy for Non-RCT Human Evidence, `L-033` Primary vs. Secondary Prevention Risk-Flip Gate, `L-034` Platform/Adjuvant vs. Target-Specific Attribution)
+- **Total Scored Candidates:** 50
 
 ## Scoring Rubric (0–100)
 | Dimension | Max Points | Primary Focus |
@@ -10,59 +10,67 @@
 | Cross-Species Lifespan / Healthspan | 20 | NIA ITP / independent mammalian replication, sex disaggregation (`L-002`), remaining vs. total lifespan (`L-024`), control-baseline audit (`L-028`) |
 | Human Clinical Evidence | 15 | Randomized / quasi-experimental endpoints (`L-032`), pre-registration (`L-014`), sample-size/blinding discipline (`L-025`), confounding audit (`L-032`) |
 | Safety & Tolerability | 20 | Organ tox (`L-016`), oncogenicity/identity (`L-008`/`L-023`), switch/co-med burden (`L-026`), Beers Criteria (`L-029`), primary-prevention risk-flip & withdrawals (`L-033`) |
-| Mechanistic Breadth | 20 | Hallmarks addressed, systemic vs. localized scope (`L-015`), multi-clock/functional consensus (`L-003`/`L-022`) |
+| Mechanistic Breadth | 20 | Hallmarks addressed, systemic vs. localized scope (`L-015`), multi-clock/functional consensus (`L-003`/`L-022`), adjuvant/platform attribution (`L-034`) |
 | Regulatory & Translational Path | 15 | Approvable disease anchor (`L-001`), active IND/trial viability (`L-017`/`L-020`), PK/dose sufficiency (`L-019`/`L-027`), real-world impact (`L-031`) |
 | Independence & Replication | 10 | Independent lab/sponsor replication (`L-006`), LC-MS/MS QC (`L-005`/`L-027`) |
 
-## Master Leaderboard (`v1.8`)
+## Master Leaderboard (`v1.9`)
 
 | Rank | Candidate | Source | Score | Cross-Species (20) | Human (15) | Safety (20) | Breadth (20) | Regulatory (15) | Independence (10) | Key Audit / Status Note |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | 1 | **Rapamycin (sirolimus)** | P001 | **79** | 19 | 12 | 12 | 14 | 13 | 9 | Positive benchmark; PEARL/compounded PK caveats (`L-005`) |
 | 2 | **Shingles Vaccine (Shingrix / Zostavax)** | P009 | **73** | 6 | 14 | 18 | 12 | 15 | 8 | Wales RDD natural experiment (*Nature* 2025: -3.5 pp / 20% dementia); top public-health intervention (`L-031`/`L-032`) |
 | 3 | **Captopril (ACE inhibitor)** | P009 | **71** | 13 | 11 | 13 | 11 | 14 | 9 | NIA ITP M +14.3% / F +5.4% (Jiang 2025); ultra-low cost generic; no normotensive longevity RCT; enalapril null |
-| 4 | **Acarbose** *(esp. + Rapamycin)* | P003 | **70** | 16 | 9 | 13 | 11 | 13 | 8 | Strong male NIA ITP; combo scored separately (`L-013`) |
+| 4 | **Acarbose (esp. + Rapamycin)** | P003 | **70** | 16 | 9 | 13 | 11 | 13 | 8 | Strong male NIA ITP; combo scored separately (`L-013`) |
 | 5 | **Canagliflozin** | P003 | **69** | 13 | 12 | 11 | 11 | 14 | 8 | SGLT2i anchor (`L-001`); male-skewed ITP (`L-002`) |
 | 5 | **Dasatinib + Quercetin (D+Q)** | P001 | **69** | 14 | 13 | 11 | 12 | 12 | 7 | Senolytic benchmark; p16 stratification needed (`L-007`) |
 | 7 | **Astaxanthin** | P008 | **68** | 14 | 9 | 17 | 10 | 10 | 8 | 3-site ITP male +12% at 46% diet (`L-027`); female null (`L-002`) |
+| 8 | **RSV Vaccine (Arexvy / AS01 Adjuvant Platform)** | P011 | **67** | 5 | 11 | 17 | 11 | 15 | 8 | 2025 Oxford *npj Vaccines* (436k EHR): −29% dementia/18 mo (−18% Shingrix, −37% combined — non-additive AS01/IFN-γ signal, `L-034`); healthy-vaccinee audit (`L-032`) |
 | 8 | **Elamipretide (SS-31 / Forzinity)** | P010 | **67** | 12 | 11 | 14 | 12 | 13 | 5 | 1st FDA mitochondria-targeted Accelerated Approval (Sept 19, 2025, Barth syndrome); HHD endpoint only; 4 PMRs; rare-disease cost (`L-031`) |
-| 8 | **GLP-1 / Dual & Triple Agonists** | P001/P009 | **67** | 7 | 14 | 12 | 14 | 15 | 5 | Updated from 62→67: MASH F2–F3 (PMC12558666), MASLD CV/survival; sarcopenia/GI/rebound & cost/access (`L-031`) |
+| 8 | **GLP-1 / Dual & Triple Agonists** | P001/P009 | **67** | 7 | 14 | 12 | 14 | 15 | 5 | Updated from 62→67: MASH F2–F3 (`PMC12558666`), MASLD CV/survival; sarcopenia/GI/rebound & cost/access (`L-031`) |
 | 8 | **Urolithin A** | P001 | **67** | 11 | 14 | 17 | 10 | 11 | 4 | Strong human safety; single-sponsor concentration (`L-006`) |
-| 11 | **Anti-IL-11 mAb** | P001 | **66** | 17 | 6 | 12 | 14 | 10 | 7 | Strong mouse lifespan/healthspan; early human stage |
-| 12 | **Klotho (α-Klotho protein / AAV)** | P006 | **65** | 16 | 6 | 13 | 14 | 9 | 7 | Non-monotonic/inverted-U dosing caveat (`L-021`) |
-| 13 | **Glycine (monotherapy)** | P009 | **64** | 13 | 6 | 18 | 9 | 10 | 8 | NIA ITP 8% diet M +6.3% / F +3.7%; beats single-lab GlyNAC (`L-006`); high human dose gap (`L-027`) |
-| 13 | **UBX1325 (foselutoclax)** | P004 | **64** | 10 | 14 | 16 | 7 | 12 | 5 | Localized ocular rescue (`L-015`); DME anchor |
-| 15 | **Spermidine** | P005 | **63** | 12 | 8 | 18 | 10 | 10 | 5 | High safety margin; oral exposure/replication limits |
-| 16 | **PDE5 Inhibitors (Tadalafil / Sildenafil)** | P009 | **61** | 6 | 10 | 13 | 10 | 14 | 8 | Jehle 2025 EHR mortality/CV/dementia; healthy-user/indication confounding (`L-032`); nitrate contraindication |
-| 17 | **ER-100 (Life Bio AAV2-OSK)** | P007 | **60** | 14 | 10 | 10 | 12 | 10 | 4 | First OSK IND (Jan 2026); n=3 Day-56 clean (`L-025`); doxy+steroid (`L-026`) |
-| 18 | **Ergothioneine** | P008 | **59** | 11 | 7 | 18 | 10 | 9 | 4 | Short-lived 605d control (`L-028`); sponsor bias (`L-006`); no ITP |
-| 18 | **Metformin** | P003 | **59** | 8 | 10 | 15 | 10 | 12 | 4 | TAME funding/timeline lag (`L-017`); negative ITP monotherapy |
-| 20 | **Lithium (micro-dose)** | P008 | **58** | 12 | 9 | 10 | 11 | 10 | 6 | *Nature* 2025 Li-orotate; LATTICE 0/6 coprimaries; renal/thyroid (`L-016`) |
-| 20 | **Canakinumab / Colchicine** | P001 | **58** | 8 | 14 | 7 | 9 | 12 | 8 | CV anchors; host-defense/infection risk (`L-009`) |
-| 22 | **MIB-626 (β-NMN)** | P005 | **56** | 6 | 11 | 16 | 10 | 10 | 3 | Single-sponsor (`L-006`); FDA regulatory/functional gaps |
-| 22 | **GlyNAC** | P003 | **56** | 8 | 11 | 16 | 9 | 9 | 3 | High single-lab concentration (`L-006`); small RCTs |
-| 22 | **17α-Estradiol** | P003 | **56** | 13 | 7 | 12 | 9 | 7 | 8 | Male-specific ITP benefit (`L-002`); late-start female tox |
-| 25 | **Low-dose Aspirin** | P009 | **55** | 10 | 8 | 7 | 8 | 13 | 9 | ITP M +7.9% / F -4.3% NS; ASPREE 8.3 yr null MACE, bleed HR 1.24; primary prev. rejected (`L-033`) |
-| 25 | **uPAR CAR-T** | P004 | **55** | 15 | 2 | 10 | 13 | 7 | 8 | Potent preclinical; self-antigen/organ tox risk (`L-016`) |
-| 27 | **AAV/CMV-TERT** | P006 | **54** | 15 | 2 | 9 | 12 | 8 | 8 | Mouse-to-human cancer gap (`L-023`); telomere cap (`L-022`) |
-| 28 | **Calcium Alpha-Ketoglutarate (Ca-AKG)** | P010 | **53** | 10 | 6 | 17 | 8 | 9 | 3 | 2020 mouse frailty −46% F / −41% M; no ITP hit; TruAge marketing caveat (`L-006`/`L-014`); `NCT07114536` pending |
-| 28 | **Standard NMN / NR** | P005 | **53** | 6 | 8 | 17 | 10 | 9 | 3 | Blood NAD+ ≠ target-tissue function (`L-018`) |
-| 30 | **Taurine** | P001 | **51** | 11 | 4 | 17 | 8 | 9 | 2 | Biomarker reversal / non-replication caveat (`L-004`) |
-| 31 | **TRIIM / TRIIM-X (rhGH + DHEA + Metformin)** | P010 | **49** | 7 | 9 | 10 | 11 | 8 | 4 | Single-arm male pilot (n=9) vs. `NCT04375657`; IGF-1/cancer risk (`L-023`), male bias (`L-002`), clock gap (`L-014`/`L-022`), cost (`L-026`) |
-| 31 | **Fisetin** | P004 | **49** | 6 | 6 | 15 | 9 | 9 | 4 | Weak oral bioavailability & ITP negative |
-| 31 | **TAC (TERT Activator)** | P006 | **49** | 11 | 2 | 10 | 13 | 7 | 6 | Preclinical only; cancer-evolution gap (`L-023`) |
-| 34 | **TA-65 (Cycloastragenol)** | P006 | **48** | 7 | 9 | 15 | 6 | 8 | 3 | Telomere surrogate cap (`L-022`); sponsor bias (`L-006`) |
-| 35 | **Systemic AAV-OSK (Rejuvenate Bio)** | P007 | **47** | 13 | 2 | 7 | 14 | 6 | 5 | +109% remaining lifespan inflation (`L-024`); systemic cancer risk (`L-023`) |
-| 35 | **Navitoclax (ABT-263)** | P004 | **47** | 14 | 6 | 4 | 10 | 5 | 8 | Dose-limiting thrombocytopenia (`L-016`) |
-| 35 | **Resveratrol** | P005 | **47** | 7 | 7 | 15 | 8 | 7 | 3 | Poor PK/exposure (`L-005`); ITP negative |
-| 38 | **Meclizine** | P008 | **46** | 11 | 5 | 6 | 9 | 8 | 7 | ITP male +8% (UT 0%); Beers Criteria Avoid ≥65 (`L-029`) |
-| 39 | **SRT2104** | P005 | **45** | 12 | 5 | 12 | 9 | 3 | 4 | High PK variability & discontinued pipeline (`L-020`) |
-| 40 | **16α-Hydroxyestradiol** | P010 | **40** | 11 | 2 | 7 | 8 | 4 | 8 | ITP 5 ppm (12 mo): M +15.4% (`p=0.0004`), F −6.7% (`p=0.0020`) sex reversal (`L-002`/`L-012`); endocrine/cancer risk |
-| 41 | **Transient mRNA OSK (Turn Bio ERA / TRN-001)** | P007 | **39** | 7 | 2 | 11 | 11 | 5 | 3 | Non-integrating safety edge; stalled/pending human trial (`L-017`/`L-020`) |
-| 42 | **NDGA (Nordihydroguaiaretic acid)** | P009 | **36** | 13 | 2 | 3 | 8 | 2 | 8 | ITP M +8.9–12.4% / F null-neg; FDA GRAS removed 1968, Masoprocol withdrawn 1996, hepatotoxicity (`L-033`) |
-| 43 | **Small-Molecule OSK Cocktails** | P001/P007 | **32** | 4 | 2 | 4 | 13 | 4 | 5 | Cellular-only; identity-loss/oncogenicity gate (`L-008`) |
+| 12 | **Anti-IL-11 mAb** | P001 | **66** | 17 | 6 | 12 | 14 | 10 | 7 | Strong mouse lifespan/healthspan; early human stage |
+| 13 | **Omega-3 + Vitamin D + Exercise (`DO-HEALTH` Combo)** | P011 | **65** | 7 | 9 | 19 | 10 | 11 | 9 | *Nat Aging* 2025 (`PMID:39900648`): 1 g/d omega-3 slowed 3/4 DNAm clocks ~2.9–3.8 mo, additive w/ vit D + exercise on PhenoAge; biomarker caveat (`L-003`/`L-013`/`L-022`), max safety/access (`L-031`) |
+| 13 | **Klotho (α-Klotho protein / AAV)** | P006 | **65** | 16 | 6 | 13 | 14 | 9 | 7 | Non-monotonic/inverted-U dosing caveat (`L-021`) |
+| 15 | **Glycine (monotherapy)** | P009 | **64** | 13 | 6 | 18 | 9 | 10 | 8 | NIA ITP 8% diet M +6.3% / F +3.7%; beats single-lab GlyNAC (`L-006`); high human dose gap (`L-027`) |
+| 15 | **UBX1325 (foselutoclax)** | P004 | **64** | 10 | 14 | 16 | 7 | 12 | 5 | Localized ocular rescue (`L-015`); DME anchor |
+| 17 | **Epicatechin (EPI)** | P011 | **63** | 12 | 6 | 18 | 9 | 10 | 8 | *GeroScience* 2026 NIA ITP: M median +5% (`p=0.04`), P90 +6%, F null (`L-002`); ultra-low-cost cocoa/green tea flavanol (`L-031`) |
+| 17 | **High-Dose Influenza / Tdap / Pneumococcal Vaccines** | P011 | **63** | 4 | 9 | 18 | 10 | 15 | 7 | 2025 *Age and Ageing* (104M: DTP/Tdap −33%, pneumococcal −27%) + Apr 2026 *Neurology* (HD flu −55% AD); heavy healthy-vaccinee confounding audit (`L-032`) |
+| 17 | **Spermidine** | P005 | **63** | 12 | 8 | 18 | 10 | 10 | 5 | High safety margin; oral exposure/replication limits |
+| 20 | **Zoledronic Acid (Bisphosphonate class)** | P011 | **61** | 9 | 11 | 9 | 10 | 14 | 8 | 2025 SR (`PMC11974835`) mortality-reduction trend in osteoporosis RCTs vs. Mar 2026 Medsafe elderly warning (290 reports ≥65 yrs, 219 serious; `L-033`) |
+| 20 | **PDE5 Inhibitors (Tadalafil / Sildenafil)** | P009 | **61** | 6 | 10 | 13 | 10 | 14 | 8 | Jehle 2025 EHR mortality/CV/dementia; healthy-user/indication confounding (`L-032`); nitrate contraindication |
+| 22 | **ER-100 (Life Bio AAV2-OSK)** | P007 | **60** | 14 | 10 | 10 | 12 | 10 | 4 | First OSK IND (Jan 2026); n=3 Day-56 clean (`L-025`); doxy+steroid (`L-026`) |
+| 23 | **Ergothioneine** | P008 | **59** | 11 | 7 | 18 | 10 | 9 | 4 | Short-lived 605d control (`L-028`); sponsor bias (`L-006`); no ITP |
+| 23 | **Metformin** | P003 | **59** | 8 | 10 | 15 | 10 | 12 | 4 | TAME funding/timeline lag (`L-017`); negative ITP monotherapy |
+| 25 | **Lithium (micro-dose)** | P008 | **58** | 12 | 9 | 10 | 11 | 10 | 6 | *Nature* 2025 Li-orotate; LATTICE 0/6 coprimaries; renal/thyroid (`L-016`) |
+| 25 | **Canakinumab / Colchicine** | P001 | **58** | 8 | 14 | 7 | 9 | 12 | 8 | CV anchors; host-defense/infection risk (`L-009`) |
+| 27 | **MIB-626 (β-NMN)** | P005 | **56** | 6 | 11 | 16 | 10 | 10 | 3 | Single-sponsor (`L-006`); FDA regulatory/functional gaps |
+| 27 | **GlyNAC** | P003 | **56** | 8 | 11 | 16 | 9 | 9 | 3 | High single-lab concentration (`L-006`); small RCTs |
+| 27 | **17α-Estradiol** | P003 | **56** | 13 | 7 | 12 | 9 | 7 | 8 | Male-specific ITP benefit (`L-002`); late-start female tox |
+| 30 | **Low-dose Aspirin** | P009 | **55** | 10 | 8 | 7 | 8 | 13 | 9 | ITP M +7.9% / F -4.3% NS; ASPREE 8.3 yr null MACE, bleed HR 1.24; primary prev. rejected (`L-033`) |
+| 30 | **uPAR CAR-T** | P004 | **55** | 15 | 2 | 10 | 13 | 7 | 8 | Potent preclinical; self-antigen/organ tox risk (`L-016`) |
+| 32 | **AAV/CMV-TERT** | P006 | **54** | 15 | 2 | 9 | 12 | 8 | 8 | Mouse-to-human cancer gap (`L-023`); telomere cap (`L-022`) |
+| 33 | **Halofuginone (HAL)** | P011 | **53** | 13 | 4 | 10 | 11 | 7 | 8 | *GeroScience* 2026 NIA ITP: M median +9% (`p=0.002`), P90 +7% (`p=0.01`), F null (`L-002`); GI/mucosal tox (`L-016`) |
+| 33 | **Calcium Alpha-Ketoglutarate (Ca-AKG)** | P010 | **53** | 10 | 6 | 17 | 8 | 9 | 3 | 2020 mouse frailty −46% F / −41% M; no ITP hit; TruAge marketing caveat (`L-006`/`L-014`); NCT07114536 pending |
+| 33 | **Standard NMN / NR** | P005 | **53** | 6 | 8 | 17 | 10 | 9 | 3 | Blood NAD+ ≠ target-tissue function (`L-018`) |
+| 36 | **Taurine** | P001 | **51** | 11 | 4 | 17 | 8 | 9 | 2 | Biomarker reversal / non-replication caveat (`L-004`) |
+| 37 | **TRIIM / TRIIM-X (rhGH + DHEA + Metformin)** | P010 | **49** | 7 | 9 | 10 | 11 | 8 | 4 | Single-arm male pilot (n=9) vs. NCT04375657; IGF-1/cancer risk (`L-023`), male bias (`L-002`), clock gap (`L-014`/`L-022`), cost (`L-026`) |
+| 37 | **Fisetin** | P004 | **49** | 6 | 6 | 15 | 9 | 9 | 4 | Weak oral bioavailability & ITP negative |
+| 37 | **TAC (TERT Activator)** | P006 | **49** | 11 | 2 | 10 | 13 | 7 | 6 | Preclinical only; cancer-evolution gap (`L-023`) |
+| 40 | **Mitoglitazone (MIT / MSDC-0160)** | P011 | **48** | 11 | 5 | 9 | 10 | 6 | 7 | *GeroScience* 2026 NIA ITP: M median +9% (`p=0.015`), P90 null, F shortening trend (`p=0.07` pooled, `p=0.01` UM; `L-002`/`L-012`) |
+| 40 | **TA-65 (Cycloastragenol)** | P006 | **48** | 7 | 9 | 15 | 6 | 8 | 3 | Telomere surrogate cap (`L-022`); sponsor bias (`L-006`) |
+| 42 | **Systemic AAV-OSK (Rejuvenate Bio)** | P007 | **47** | 13 | 2 | 7 | 14 | 6 | 5 | +109% remaining lifespan inflation (`L-024`); systemic cancer risk (`L-023`) |
+| 42 | **Navitoclax (ABT-263)** | P004 | **47** | 14 | 6 | 4 | 10 | 5 | 8 | Dose-limiting thrombocytopenia (`L-016`) |
+| 42 | **Resveratrol** | P005 | **47** | 7 | 7 | 15 | 8 | 7 | 3 | Poor PK/exposure (`L-005`); ITP negative |
+| 45 | **Meclizine** | P008 | **46** | 11 | 5 | 6 | 9 | 8 | 7 | ITP male +8% (UT 0%); Beers Criteria Avoid ≥65 (`L-029`) |
+| 46 | **SRT2104** | P005 | **45** | 12 | 5 | 12 | 9 | 3 | 4 | High PK variability & discontinued pipeline (`L-020`) |
+| 47 | **16α-Hydroxyestradiol** | P010 | **40** | 11 | 2 | 7 | 8 | 4 | 8 | ITP 5 ppm (12 mo): M +15.4% (`p=0.0004`), F −6.7% (`p=0.0020`) sex reversal (`L-002`/`L-012`); endocrine/cancer risk |
+| 48 | **Transient mRNA OSK (Turn Bio ERA / TRN-001)** | P007 | **39** | 7 | 2 | 11 | 11 | 5 | 3 | Non-integrating safety edge; stalled/pending human trial (`L-017`/`L-020`) |
+| 49 | **NDGA (Nordihydroguaiaretic acid)** | P009 | **36** | 13 | 2 | 3 | 8 | 2 | 8 | ITP M +8.9–12.4% / F null-neg; FDA GRAS removed 1968, Masoprocol withdrawn 1996, hepatotoxicity (`L-033`) |
+| 50 | **Small-Molecule OSK Cocktails** | P001/P007 | **32** | 4 | 2 | 4 | 13 | 4 | 5 | Cellular-only; identity-loss/oncogenicity gate (`L-008`) |
 
 ## Version Changelog
+- **v1.9 (Dec 2026 — Project 011):** Added RSV Vaccine / Arexvy AS01 Adjuvant Platform (67), Omega-3 + Vitamin D + Exercise / DO-HEALTH Combo (65), Epicatechin / EPI (63), High-Dose Influenza / Tdap / Pneumococcal Vaccines (63), Zoledronic Acid / Bisphosphonate class (61), Halofuginone / HAL (53), and Mitoglitazone / MIT (48). Total scored candidates: 50. Added `L-034` (Platform/Adjuvant vs. Target-Specific Attribution; `L-001`–`L-034`).
 - **v1.8 (Dec 2026 — Project 010):** Added Elamipretide / SS-31 / Forzinity (67), Ca-AKG (53), TRIIM / TRIIM-X (49), and 16α-Hydroxyestradiol (40). Total scored candidates: 43. Zero new universal rules required (`L-001`–`L-033` retained).
 - **v1.7 (Dec 2026 — Project 009):** Added Shingles Vaccine (73), Captopril (71), Glycine monotherapy (64), PDE5 Inhibitors (61), Low-dose Aspirin (55), and NDGA (36). Updated GLP-1 / Dual & Triple Agonists from 62 to 67 (7/14/12/14/15/5). Added `L-032`–`L-033` (with Generalizability Gate).
 - **v1.6 (Dec 2026 — Project 008):** Added Astaxanthin (68), Ergothioneine (59), Lithium (micro-dose) (58), and Meclizine (46). Added `L-027`–`L-031` (incl. `L-030` lean batching and `L-031` Real-World Human Benefit & Impact Check).
