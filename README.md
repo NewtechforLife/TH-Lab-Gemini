@@ -47,6 +47,8 @@ Unlike Tracks 1 and 2 (which *slow* aging or prevent age-related diseases), **Tr
   - **7 Audited Candidates (0–100):** `MF-300` (**74**), `SW033291` / `(+)-SW209415` (**62**), `OT+A5i` (**54**), `CASIN` (**52**), EP4 modulators (**48**), `ZCL278` / `MBQ-167` (**46**), `Azelaprag` (**40**, discontinued).
 - **[R003 — Organelle, Nuclear Genome & ECM Direct Reversal: Deep Falsification Audit (Dec 2026)](track-3-true-age-reversal/R003-organelle-genome-and-ecm-reversal/report.md)**
   - **7 Audited Candidates (0–100):** MNV-201 (**63**), PXS-5505 (**61**), LMNA base editing (**50**), Mitofusin agonists (**43**), mtDNA editors (**43**), Glucosepane breakers (**40**), Elastin restoration (**38**).
+- **[R004 — Immune, Neural & Reproductive Rejuvenation: Deep Falsification Audit (Dec 2026)](track-3-true-age-reversal/R004-immune-neural-and-reproductive-rejuvenation/report.md)**
+  - **6 Audited Candidates (0–100):** Pulsed Rapamycin `VIBRANT` (**68**), `CCL5–CCR5` / `Maraviroc` (**64**), `Metformin + Clemastine` `CCMR Two` (**60**), `Bexarotene` (**52**), Thymic Regen. (**49**), Ovarian Stem-Cell/PRP (**27**).
  
 ---
 
