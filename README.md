@@ -49,7 +49,9 @@ Unlike Tracks 1 and 2 (which *slow* aging or prevent age-related diseases), **Tr
   - **7 Audited Candidates (0–100):** MNV-201 (**63**), PXS-5505 (**61**), LMNA base editing (**50**), Mitofusin agonists (**43**), mtDNA editors (**43**), Glucosepane breakers (**40**), Elastin restoration (**38**).
 - **[R004 — Immune, Neural & Reproductive Rejuvenation: Deep Falsification Audit (Dec 2026)](track-3-true-age-reversal/R004-immune-neural-and-reproductive-rejuvenation/report.md)**
   - **6 Audited Candidates (0–100):** Pulsed Rapamycin `VIBRANT` (**68**), `CCL5–CCR5` / `Maraviroc` (**64**), `Metformin + Clemastine` `CCMR Two` (**60**), `Bexarotene` (**52**), Thymic Regen. (**49**), Ovarian Stem-Cell/PRP (**27**).
- 
+- **[R005 — 2026 Partial Reprogramming & Lysosome Pipelines: Falsification & Transparency Audit (Dec 2026)](track-3-true-age-reversal/R005-2026-reprogramming-and-lysosome-pipelines/report.md)**
+  - **7 Audited Programs (0–100):** `ER-100` (**63**), `NewLimit` Liver Leads (**59**), `RTR242` (**55**), `RTR888`/`RTR890` (**49**), `YB002` (**46**), `SB101` (**43**), `RetroSOX`/`RetroKLF` (**33**).
+
 ---
 
 
