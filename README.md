@@ -8,8 +8,8 @@ Open, self-improving research repository for computational and literature-based 
 
 Every upcoming research cycle (`010+`) builds directly on these three living governance documents:
 
-- **[`LESSONS_LEARNED.md`](methodology/LESSONS_LEARNED.md)** — Versioned ledger (`L-001`–`L-033`, `v1.7`) of failure modes, replication reversals, formulation/PK gaps, the lean single-file batching workflow (`L-030`), the core real-world human-benefit principle (`L-031`), and the **Generalizability Gate** (cross-cutting universal rules only; one-off drug quirks remain inside each project's `report.md`).
-- **[`CANDIDATE_MASTER_LEDGER.md`](methodology/CANDIDATE_MASTER_LEDGER.md)** — Standardized 0–100 Multi-Criteria Scoring Rubric and live leaderboard (`v1.7`, **39 candidates scored**).
+- **[`LESSONS_LEARNED.md`](methodology/LESSONS_LEARNED.md)** — Versioned ledger (`L-001`–`L-033`, `v1.8`) of failure modes, replication reversals, formulation/PK gaps, the lean single-file batching workflow (`L-030`), the core real-world human-benefit principle (`L-031`), and the **Generalizability Gate** (cross-cutting universal rules only; one-off drug quirks remain inside each project's `report.md`).
+- **[`CANDIDATE_MASTER_LEDGER.md`](methodology/CANDIDATE_MASTER_LEDGER.md)** — Standardized 0–100 Multi-Criteria Scoring Rubric and live leaderboard (`v1.8`, **43 candidates scored**).
 - **[`RESEARCH_WORKFLOW.md`](methodology/RESEARCH_WORKFLOW.md)** — Repeatable 6-step evolving research cycle, hard operational constraints (GitHub-only, no NotebookLM, maturity before lab outreach), and the mandatory 3-item plain-language reporting rule (`연구주제 / 연구목적 / 결론`).
 
 ### Adopted Workflow & Guiding Principles (Post-Project 009)
@@ -22,8 +22,8 @@ Every upcoming research cycle (`010+`) builds directly on these three living gov
 TH-Lab-Gemini/
 ├── README.md
 ├── methodology/
-│   ├── LESSONS_LEARNED.md           # Living ledger of methodological lessons (L-001–L-033, v1.7, Generalizability Gate)
-│   ├── CANDIDATE_MASTER_LEDGER.md   # Master leaderboard, 0-100 rubric (39 scored, v1.7)
+│   ├── LESSONS_LEARNED.md           # Living ledger of methodological lessons (L-001–L-033, v1.8, Generalizability Gate)
+│   ├── CANDIDATE_MASTER_LEDGER.md   # Master leaderboard, 0-100 rubric (43 scored, v1.8)
 │   └── RESEARCH_WORKFLOW.md         # 6-step evolving research cycle & reporting rule
 └── research/
     ├── 001-gerotherapeutic-candidates/
@@ -49,8 +49,10 @@ TH-Lab-Gemini/
     │   └── sources.md               # Verified primary sources (Nature, Cell, ClinicalTrials.gov, PubMed/PMC)
     ├── 008-itp-hits-and-longevity-nutrients/
     │   └── report.md                # Single-file lean report + verified sources: Astaxanthin, Ergothioneine, Micro-dose Lithium, Meclizine
-    └── 009-repurposed-drugs-and-vaccines/
+    ├── 009-repurposed-drugs-and-vaccines/
         └── report.md                # Single-file lean report + verified sources: Shingles Vaccine, Captopril, Glycine, PDE5i, Aspirin, NDGA, GLP-1 re-eval
+    └── 010-clinical-pivots-and-mechanistic-gaps/
+        └── report.md                # Single-file lean report + verified sources: Elamipretide, Ca-AKG, TRIIM / TRIIM-X, 16α-Hydroxyestradiol
 ```
 
 ## Research Progress
@@ -65,14 +67,14 @@ TH-Lab-Gemini/
 | **007** | Partial Epigenetic Reprogramming (ER-100, Systemic AAV-OSK, Turn Bio ERA™ mRNA / TRN-001, Small-Molecule OSK Cocktails) | December 2026 | Completed (`v1.5` Ledger + `L-024`–`L-026`) | [Report](research/007-partial-reprogramming/report.md) · [Sources](research/007-partial-reprogramming/sources.md) |
 | **008** | Recent ITP Hits & Longevity Nutrients (Astaxanthin, Meclizine, Lithium (micro-dose), Ergothioneine) | December 2026 | Completed (`v1.6` Ledger + `L-027`–`L-031`, Lean Batching) | [Report (incl. Verified Sources)](research/008-itp-hits-and-longevity-nutrients/report.md) |
 | **009** | Low-Cost Repurposed Drugs, Vaccines & GLP-1 Re-evaluation (Shingles Vaccine, Captopril, Glycine, PDE5i, Low-dose Aspirin, NDGA, GLP-1 re-eval) | December 2026 | **Completed** (`v1.7` Ledger + Generalizability Gate + `L-032`–`L-033`, Lean Batching) | [Report (incl. Verified Sources)](research/009-repurposed-drugs-and-vaccines/report.md) |
-| **010** | Mitochondrial, Thymic & Metabolic Candidates (Elamipretide / SS-31, TRIIM-X, Ca-AKG, 16α-hydroxyestradiol) | Queued | **Queued Next** | — |
+| **010** | Clinical Pivots & Mechanistic Gaps (Elamipretide / SS-31 / Forzinity, Ca-AKG, TRIIM / TRIIM-X, 16α-Hydroxyestradiol) | December 2026 | **Completed** (`v1.8` Ledger + Generalizability Gate: no new universal rules, `L-001`–`L-033`, Lean Batching) | [Report (incl. Verified Sources)](research/010-clinical-pivots-and-mechanistic-gaps/report.md) |
 
 ## Recommended Next Phase
 
-With **39 candidates scored across 9 projects** and **`v1.7` methodology established (`L-001`–`L-033`)**, the next queued step is:
+With **43 candidates scored across 10 projects** and **`v1.8` methodology established (`L-001`–`L-033`)**, core pharmacologic, vaccine, nutrient, gene/cell, and mitochondrial gaps are now covered. The next queued phase is:
 
-- **Project 010 (Queued Next):** Evaluate **Elamipretide (SS-31, Sept 2025 FDA Barth approval)**, **TRIIM-X (thymic regeneration)**, **Ca-AKG (`NCT07114536`)**, and **16α-hydroxyestradiol** using the lean single-file workflow (`L-030`), real-world human-benefit check (`L-031`), Generalizability Gate, and causal/prevention gates (`L-032`–`L-033`).
-- **Full Synthesis & Shortlist Review (Subsequent Gate):** Prior to any external wet-lab outreach (`L-010`), synthesize the `v1.7` Top 6 leaderboard (**Rapamycin 79**, **Shingles Vaccine 73**, **Captopril 71**, **Acarbose 70**, **Canagliflozin 69**, **D+Q 69**).
+- **43-candidate Cross-Project Synthesis & Shortlist Validation Design (Queued Next):** With core pharmacologic, vaccine, nutrient, gene/cell, and mitochondrial gaps now covered, conduct a full cross-project synthesis across all 43 scored candidates and design shortlist wet-lab / translational validation protocols prior to any external lab outreach (`L-010`).
+- **Full Synthesis & Shortlist Review (Subsequent Gate):** Prior to any external wet-lab outreach (`L-010`), synthesize the `v1.8` Top 6 leaderboard (**Rapamycin 79**, **Shingles Vaccine 73**, **Captopril 71**, **Acarbose 70**, **Canagliflozin 69**, **D+Q 69**).
 
 ## Research Standards
 - **Primary-Source & Falsification First:** Every score traces to PubMed/PMC DOIs, ClinicalTrials.gov records, or regulatory filings—explicitly auditing null trials, pending-trial discounts (`L-017`), post-hoc endpoints (`L-014`), short-lived control baselines (`L-028`), causal hierarchy for non-RCT human evidence (`L-032`), primary vs. secondary prevention risk-flips (`L-033`), and replication reversals (`L-004`).
