@@ -24,6 +24,16 @@ Open, self-improving research repository for computational and literature-based 
 
 ---
 
+## Track 2: Low-Cost Dementia & Alzheimer's Prevention
+
+Building on Track 1's discovery of adult AS01-adjuvanted vaccine signals, **Track 2 (`track-2-dementia-prevention/`)** evaluates low-cost, globally scalable interventions to prevent clinical dementia and cognitive decline using a falsification-first framework (`L-001`–`L-034`, anchored on `L-031` Real-World Human Benefit & Impact).
+
+- **[D001 — Inaugural Landscape & Master Ledger (12 Priority Interventions, Dec 2026)](track-2-dementia-prevention/D001-landscape-and-master-ledger/report.md)**
+  - **Tier 1 Shortlist (≥ 75/100):** Intensive BP Control / `CRHCP` & `SPRINT-MIND` (**90**), Structured Multidomain Lifestyle / `FINGER` & `US POINTER` (**79**), Shingrix / AS01 Zoster (**76**), Hearing Aids / `ACHIEVE` High-Risk (**76**).
+  - **Benchmark Contrast:** Anti-amyloid mAbs (Lecanemab / Donanemab, **46/100**) highlight the cost/safety gap (~$26k–$32k/yr, 2.8%–6.1% symptomatic ARIA-E) vs. scalable prevention.
+
+---
+
 ## Evolving Methodology Framework (`methodology/`)
 
 Every research cycle builds directly on these three living governance documents:
