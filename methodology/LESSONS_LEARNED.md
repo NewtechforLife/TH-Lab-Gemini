@@ -1,6 +1,6 @@
 # Methodological Lessons Learned (`TH-Lab-Gemini`)
 
-**Repository:** `TH-Lab-Gemini` · **Version:** `v1.9` · **Last Updated:** December 2026 (post-Project 011; active rules `L-001`–`L-034`)
+**Repository:** `TH-Lab-Gemini` · **Version:** `v2.0` · **Last Updated:** December 2026 (post-Project 012; active rules `L-001`–`L-034` — Discovery Complete)
 
 > Living, versioned ledger of methodological lessons, failure modes, and scoring adjustments distilled after **every** research cycle. Every new project (`007+`) MUST read this file before beginning investigation and append qualifying universal lessons (`L-0XX`) before closing.
 
@@ -95,6 +95,7 @@
 `| **L-0XX** | Project 00X | [Category] | [Observed failure mode, replication conflict, PK/safety surprise, or new methodological insight] | **[Rule Title]:** [Concrete, verifiable rule change applied to all subsequent cycles] |`
 
 ## Revision History
+- **v2.0 (Dec 2026 — Project 012):** Applied Generalizability Gate — no new universal rules required; discovery phase complete at 54 candidates.
 - **v1.9 (Dec 2026 — Project 011):** Applied Generalizability Gate — appended **only 1 universal lesson** (`L-034`: Platform/Adjuvant vs. Target-Specific Attribution) from Project 011 (`011-new-itp-2026-vaccines-and-dohealth`); compound-specific quirks remain in Project 011 `report.md`.
 - **v1.8 (Dec 2026 — Project 010):** Applied Generalizability Gate — no new universal rules required; all compound-specific quirks recorded inside Project 010 `report.md`.
 - **v1.7 (Dec 2026):** Added Generalizability Gate (quality-over-quantity rule: universal rules only; one-off drug quirks stay inside project `report.md`) and appended `L-032` and `L-033` from Project 009 (`009-repurposed-drugs-and-vaccines`).
