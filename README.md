@@ -43,6 +43,8 @@ Unlike Tracks 1 and 2 (which *slow* aging or prevent age-related diseases), **Tr
 - **[R001 — Rejuvenation Landscape & 14-Target Concrete Ledger (Dec 2026)](track-3-true-age-reversal/R001-rejuvenation-landscape-and-targets/report.md)**
   - **Leading Preclinical / Early-Clinical Candidates (0–100):** `MF-300` / `SW033291` 15-PGDH inhibitors (**73**), Klotho / `PF4` (**65**), `ER-100` AAV-OSK (**62**, Phase 1 `NCT07290244` n=3 safety), NewLimit LNP-mRNA (**58**), `CASIN` Cdc42 inhibitor (**58**), Rejuvenate Bio AAV-OSK (**54**).
   - **Key Reality Check:** As of Dec 2026, **zero** true-rejuvenation therapies have cleared Tier 1 (≥75) as proven systemic human rejuvenators.
+- **[R002 — Stem-Cell & Tissue-Niche Rejuvenation Small Molecules: Deep Falsification Audit (Dec 2026)](track-3-true-age-reversal/R002-stem-cell-and-niche-rejuvenation/report.md)**
+  - **7 Audited Candidates (0–100):** `MF-300` (**74**), `SW033291` / `(+)-SW209415` (**62**), `OT+A5i` (**54**), `CASIN` (**52**), EP4 modulators (**48**), `ZCL278` / `MBQ-167` (**46**), `Azelaprag` (**40**, discontinued).
 
 ---
 
