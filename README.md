@@ -1,5 +1,11 @@
 # TH-Lab-Gemini
 
+> **For Humans & AI Agents:** Start with [`llms.txt`](llms.txt) for structured repository navigation, [`CITATION.cff`](CITATION.cff) for citation metadata, and [`research/FINAL_SYNTHESIS.md`](research/FINAL_SYNTHESIS.md) for the definitive 54-candidate synthesis.
+>
+> **Keywords:** gerotherapeutics, longevity, aging, geroscience, senolytics, NIA ITP, rapamycin, shingles vaccine dementia, captopril, acarbose, canagliflozin, dasatinib quercetin | 노화치료제, 항노화, 장수, 노화연구, 라파마이신, 대상포진 백신 치매, 캡토프릴, 아카보스, 카나글리플로진, 세놀리틱스
+>
+> **License & Disclaimer:** Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Preclinical and literature evidence synthesis for research reference only — not medical advice.
+
 > **Research Phase Status: COMPLETE (Projects 001–012 · 54/54 Scored Candidates · `L-001`–`L-034`, v2.0)**  
 > **★ Capstone Synthesis & Validation Blueprint:** **[`research/FINAL_SYNTHESIS.md`](research/FINAL_SYNTHESIS.md)** — Definitive 54-candidate tiered portfolio breakdown, orthogonal combination hypotheses, methodology evolution summary, limitations, and accredited wet-lab reference blueprint (no external lab outreach performed per `L-010`; no NotebookLM storage).
 
