@@ -6,24 +6,25 @@ Open, self-improving research repository for computational and literature-based 
 
 ## Evolving Methodology Framework (`methodology/`)
 
-Every upcoming research cycle (`010+`) builds directly on these three living governance documents:
+Every research cycle builds directly on these three living governance documents:
 
-- **[`LESSONS_LEARNED.md`](methodology/LESSONS_LEARNED.md)** — Versioned ledger (`L-001`–`L-033`, `v1.8`) of failure modes, replication reversals, formulation/PK gaps, the lean single-file batching workflow (`L-030`), the core real-world human-benefit principle (`L-031`), and the **Generalizability Gate** (cross-cutting universal rules only; one-off drug quirks remain inside each project's `report.md`).
-- **[`CANDIDATE_MASTER_LEDGER.md`](methodology/CANDIDATE_MASTER_LEDGER.md)** — Standardized 0–100 Multi-Criteria Scoring Rubric and live leaderboard (`v1.8`, **43 candidates scored**).
+- **[`LESSONS_LEARNED.md`](methodology/LESSONS_LEARNED.md)** — Versioned ledger (`L-001`–`L-034`, `v1.9`) of failure modes, replication reversals, formulation/PK gaps, the lean single-file batching workflow (`L-030`), the core real-world human-benefit principle (`L-031`), and the **Generalizability Gate** (cross-cutting universal rules only; one-off drug quirks remain inside each project's `report.md`).
+- **[`CANDIDATE_MASTER_LEDGER.md`](methodology/CANDIDATE_MASTER_LEDGER.md)** — Standardized 0–100 Multi-Criteria Scoring Rubric and live leaderboard (`v1.9`, **50 candidates scored**).
 - **[`RESEARCH_WORKFLOW.md`](methodology/RESEARCH_WORKFLOW.md)** — Repeatable 6-step evolving research cycle, hard operational constraints (GitHub-only, no NotebookLM, maturity before lab outreach), and the mandatory 3-item plain-language reporting rule (`연구주제 / 연구목적 / 결론`).
 
 ### Adopted Workflow & Guiding Principles (Post-Project 009)
 - **Low-Approval Lean Batching Workflow (`L-030`):** Consolidate each project's evaluation report, scoring tables, and verified primary sources into a **single `report.md`** and minimize commit count to reduce approval friction while preserving full auditability.
 - **Core Human-Benefit Principle (`L-031` — 실질적 효과 및 인류 기여 가치 평가):** Every study must evaluate genuine real-world human benefit—weighing meaningful effect size vs. safety margin, affordability/accessibility/scalability, and practical clinical impact—rather than academic novelty or marginal biomarker shifts alone.
-- **Generalizability Gate (`LESSONS_LEARNED.md` `v1.7`):** Promote only cross-cutting methodological rules applicable across multiple future candidate classes and studies (`L-032` Causal Hierarchy for Non-RCT Human Evidence, `L-033` Primary vs. Secondary Prevention Risk-Flip Gate); keep one-off, compound-specific quirks inside the corresponding project `report.md` (quality over quantity).
+- **Generalizability Gate (`LESSONS_LEARNED.md` v1.9):** Promote only cross-cutting methodological rules applicable across multiple future candidate classes and studies (`L-032` Causal Hierarchy for Non-RCT Human Evidence, `L-033` Primary vs. Secondary Prevention Risk-Flip Gate, `L-034` Platform/Adjuvant vs. Target-Specific Attribution); keep one-off, compound-specific quirks inside the corresponding project `report.md` (quality over quantity).
 
 ## Repository Directory Map
+
 ```text
 TH-Lab-Gemini/
 ├── README.md
 ├── methodology/
-│   ├── LESSONS_LEARNED.md           # Living ledger of methodological lessons (L-001–L-033, v1.8, Generalizability Gate)
-│   ├── CANDIDATE_MASTER_LEDGER.md   # Master leaderboard, 0-100 rubric (43 scored, v1.8)
+│   ├── LESSONS_LEARNED.md           # Living ledger of methodological lessons (L-001–L-034, v1.9, Generalizability Gate)
+│   ├── CANDIDATE_MASTER_LEDGER.md   # Master leaderboard, 0-100 rubric (50 scored, v1.9)
 │   └── RESEARCH_WORKFLOW.md         # 6-step evolving research cycle & reporting rule
 └── research/
     ├── 001-gerotherapeutic-candidates/
@@ -50,12 +51,15 @@ TH-Lab-Gemini/
     ├── 008-itp-hits-and-longevity-nutrients/
     │   └── report.md                # Single-file lean report + verified sources: Astaxanthin, Ergothioneine, Micro-dose Lithium, Meclizine
     ├── 009-repurposed-drugs-and-vaccines/
-        └── report.md                # Single-file lean report + verified sources: Shingles Vaccine, Captopril, Glycine, PDE5i, Aspirin, NDGA, GLP-1 re-eval
-    └── 010-clinical-pivots-and-mechanistic-gaps/
-        └── report.md                # Single-file lean report + verified sources: Elamipretide, Ca-AKG, TRIIM / TRIIM-X, 16α-Hydroxyestradiol
+    │   └── report.md                # Single-file lean report + verified sources: Shingles Vaccine, Captopril, Glycine, PDE5i, Aspirin, NDGA, GLP-1 re-eval
+    ├── 010-clinical-pivots-and-mechanistic-gaps/
+    │   └── report.md                # Single-file lean report + verified sources: Elamipretide, Ca-AKG, TRIIM / TRIIM-X, 16α-Hydroxyestradiol
+    └── 011-new-itp-2026-vaccines-and-dohealth/
+        └── report.md                # Single-file lean report + verified sources: RSV Vaccine (AS01), DO-HEALTH Combo, Epicatechin, High-Dose Flu/Tdap/Pneumo, Zoledronic Acid, Halofuginone, Mitoglitazone
 ```
 
 ## Research Progress
+
 | ID | Topic | Cutoff Date | Status | Key Outputs |
 | :---: | :--- | :---: | :--- | :--- |
 | **001** | Anti-Aging / Gerotherapeutic Candidate Discovery | December 2026 | Complete (Baseline `v1.0`) | [Report](research/001-gerotherapeutic-candidates/report.md) · [Sources](research/001-gerotherapeutic-candidates/sources.md) |
@@ -66,18 +70,20 @@ TH-Lab-Gemini/
 | **006** | Systemic Rejuvenation & Telomeres (Klotho, TERT, TAC, TA-65) | December 2026 | Complete (`v1.4` Ledger + `L-021`–`L-023`) | [Report](research/006-systemic-rejuvenation-telomeres/report.md) · [Sources](research/006-systemic-rejuvenation-telomeres/sources.md) |
 | **007** | Partial Epigenetic Reprogramming (ER-100, Systemic AAV-OSK, Turn Bio ERA™ mRNA / TRN-001, Small-Molecule OSK Cocktails) | December 2026 | Completed (`v1.5` Ledger + `L-024`–`L-026`) | [Report](research/007-partial-reprogramming/report.md) · [Sources](research/007-partial-reprogramming/sources.md) |
 | **008** | Recent ITP Hits & Longevity Nutrients (Astaxanthin, Meclizine, Lithium (micro-dose), Ergothioneine) | December 2026 | Completed (`v1.6` Ledger + `L-027`–`L-031`, Lean Batching) | [Report (incl. Verified Sources)](research/008-itp-hits-and-longevity-nutrients/report.md) |
-| **009** | Low-Cost Repurposed Drugs, Vaccines & GLP-1 Re-evaluation (Shingles Vaccine, Captopril, Glycine, PDE5i, Low-dose Aspirin, NDGA, GLP-1 re-eval) | December 2026 | **Completed** (`v1.7` Ledger + Generalizability Gate + `L-032`–`L-033`, Lean Batching) | [Report (incl. Verified Sources)](research/009-repurposed-drugs-and-vaccines/report.md) |
-| **010** | Clinical Pivots & Mechanistic Gaps (Elamipretide / SS-31 / Forzinity, Ca-AKG, TRIIM / TRIIM-X, 16α-Hydroxyestradiol) | December 2026 | **Completed** (`v1.8` Ledger + Generalizability Gate: no new universal rules, `L-001`–`L-033`, Lean Batching) | [Report (incl. Verified Sources)](research/010-clinical-pivots-and-mechanistic-gaps/report.md) |
+| **009** | Low-Cost Repurposed Drugs, Vaccines & GLP-1 Re-evaluation (Shingles Vaccine, Captopril, Glycine, PDE5i, Low-dose Aspirin, NDGA, GLP-1 re-eval) | December 2026 | Completed (`v1.7` Ledger + Generalizability Gate + `L-032`–`L-033`, Lean Batching) | [Report (incl. Verified Sources)](research/009-repurposed-drugs-and-vaccines/report.md) |
+| **010** | Clinical Pivots & Mechanistic Gaps (Elamipretide / SS-31 / Forzinity, Ca-AKG, TRIIM / TRIIM-X, 16α-Hydroxyestradiol) | December 2026 | Completed (`v1.8` Ledger + Generalizability Gate: no new universal rules, `L-001`–`L-033`, Lean Batching) | [Report (incl. Verified Sources)](research/010-clinical-pivots-and-mechanistic-gaps/report.md) |
+| **011** | 2025–2026 New NIA ITP Hits, Adult Vaccines/AS01 & DO-HEALTH (RSV Vaccine / Arexvy, DO-HEALTH Combo, Epicatechin, High-Dose Flu/Tdap/Pneumococcal, Zoledronic Acid, Halofuginone, Mitoglitazone) | December 2026 | **Completed** (`v1.9` Ledger + `L-034`, 50 candidates total, Lean Batching) | [Report (incl. Verified Sources)](research/011-new-itp-2026-vaccines-and-dohealth/report.md) |
 
-## Recommended Next Phase
+## Next / Final Milestone
 
-With **43 candidates scored across 10 projects** and **`v1.8` methodology established (`L-001`–`L-033`)**, core pharmacologic, vaccine, nutrient, gene/cell, and mitochondrial gaps are now covered. The next queued phase is:
+With **50 candidates scored across 11 projects** and `v1.9` methodology established (`L-001`–`L-034`), the **discovery phase is complete**. The next and final milestone is:
 
-- **43-candidate Cross-Project Synthesis & Shortlist Validation Design (Queued Next):** With core pharmacologic, vaccine, nutrient, gene/cell, and mitochondrial gaps now covered, conduct a full cross-project synthesis across all 43 scored candidates and design shortlist wet-lab / translational validation protocols prior to any external lab outreach (`L-010`).
-- **Full Synthesis & Shortlist Review (Subsequent Gate):** Prior to any external wet-lab outreach (`L-010`), synthesize the `v1.8` Top 6 leaderboard (**Rapamycin 79**, **Shingles Vaccine 73**, **Captopril 71**, **Acarbose 70**, **Canagliflozin 69**, **D+Q 69**).
+- **50-Candidate Cross-Project Final Synthesis & Accredited Lab Validation Plan (Next / Final Milestone):** Conduct a comprehensive cross-project synthesis across all 50 scored candidates and finalize the accredited external wet-lab / translational validation plan prior to any external lab outreach (`L-010`).
+- **`v1.9` Top 6 Leaderboard Snapshot:** **Rapamycin (79)** · **Shingles Vaccine (73)** · **Captopril (71)** · **Acarbose (70)** · **Canagliflozin (69)** · **Dasatinib + Quercetin / D+Q (69)**.
 
 ## Research Standards
-- **Primary-Source & Falsification First:** Every score traces to PubMed/PMC DOIs, ClinicalTrials.gov records, or regulatory filings—explicitly auditing null trials, pending-trial discounts (`L-017`), post-hoc endpoints (`L-014`), short-lived control baselines (`L-028`), causal hierarchy for non-RCT human evidence (`L-032`), primary vs. secondary prevention risk-flips (`L-033`), and replication reversals (`L-004`).
+
+- **Primary-Source & Falsification First:** Every score traces to PubMed/PMC DOIs, ClinicalTrials.gov records, or regulatory filings—explicitly auditing null trials, pending-trial discounts (`L-017`), post-hoc endpoints (`L-014`), short-lived control baselines (`L-028`), causal hierarchy for non-RCT human evidence (`L-032`), primary vs. secondary prevention risk-flips (`L-033`), platform/adjuvant vs. target-specific attribution (`L-034`), and replication reversals (`L-004`).
 - **Disease-Anchored & Sex-Disaggregated:** Evaluate candidates against approvable disease indications (`L-001`) and separate male vs. female / early- vs. late-start outcomes (`L-002`, `L-012`).
 - **Dose, Target-Tissue & Geriatric/Cancer Safety Rigor:** Screen inverted-U dose ladders (`L-021`), verify chow/delivered-dose PK via LC-MS/MS (`L-005`, `L-027`), require target-tissue engagement over blood/LTL surrogates (`L-018`, `L-022`), enforce human genomic-stability gates (`L-023`), apply AGS Beers Criteria® geriatric safety checks (`L-029`), and penalize PK variability/discontinuations (`L-020`).
 - **Real-World Human Benefit & Lean Governance:** Audit genuine human value, affordability/accessibility, and practical impact in every study (`L-031`), keep documentation consolidated and low-overhead (`L-030`), and enforce the Generalizability Gate in `LESSONS_LEARNED.md`.
