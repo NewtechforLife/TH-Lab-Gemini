@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "TH-Lab-Gemini: Open Falsification-First Evaluation of 54 Gerotherapeutic Candidates"
+message: "If you use this research synthesis, scoring ledger, or methodology, please cite it using the metadata below."
+authors:
+  - name: "NewtechforLife / TechforHuman"
+version: "2.0.0"
+date-released: 2026-12-18
+repository-code: "https://github.com/NewtechforLife/TH-Lab-Gemini"
+license: CC-BY-4.0
+keywords:
+  - longevity
+  - aging
+  - geroscience
+  - anti-aging
+  - geroprotectors
+  - drug-repurposing
+  - senolytics
+  - rapamycin
+  - nia-itp
+  - shingles-vaccine
+  - captopril
+  - acarbose
+  - canagliflozin
+  - evidence-synthesis
+  - systematic-review
