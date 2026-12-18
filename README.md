@@ -45,7 +45,9 @@ Unlike Tracks 1 and 2 (which *slow* aging or prevent age-related diseases), **Tr
   - **Key Reality Check:** As of Dec 2026, **zero** true-rejuvenation therapies have cleared Tier 1 (≥75) as proven systemic human rejuvenators.
 - **[R002 — Stem-Cell & Tissue-Niche Rejuvenation Small Molecules: Deep Falsification Audit (Dec 2026)](track-3-true-age-reversal/R002-stem-cell-and-niche-rejuvenation/report.md)**
   - **7 Audited Candidates (0–100):** `MF-300` (**74**), `SW033291` / `(+)-SW209415` (**62**), `OT+A5i` (**54**), `CASIN` (**52**), EP4 modulators (**48**), `ZCL278` / `MBQ-167` (**46**), `Azelaprag` (**40**, discontinued).
-
+- **[R003 — Organelle, Nuclear Genome & ECM Direct Reversal: Deep Falsification Audit (Dec 2026)](track-3-true-age-reversal/R003-organelle-genome-and-ecm-reversal/report.md)**
+  - **7 Audited Candidates (0–100):** MNV-201 (**63**), PXS-5505 (**61**), LMNA base editing (**50**), Mitofusin agonists (**43**), mtDNA editors (**43**), Glucosepane breakers (**40**), Elastin restoration (**38**).
+ 
 ---
 
 
