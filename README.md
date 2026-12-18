@@ -36,6 +36,17 @@ Building on Track 1's discovery of adult AS01-adjuvanted vaccine signals, **Trac
 
 ---
 
+## Track 3: True Biological Age Reversal / Rejuvenation
+
+Unlike Tracks 1 and 2 (which *slow* aging or prevent age-related diseases), **Track 3 (`track-3-true-age-reversal/`)** evaluates concrete drug, biologic, and gene-therapy candidates claiming to **fundamentally restore aged cells, organelles, ECM, DNA/epigenome, or stem cells back toward a youthful functional state**, enforcing falsification-first rules (`L-003`, `L-008`, `L-022`, `L-023`, `L-024`, `L-025`, `L-031`).
+
+- **[R001 — Rejuvenation Landscape & 14-Target Concrete Ledger (Dec 2026)](track-3-true-age-reversal/R001-rejuvenation-landscape-and-targets/report.md)**
+  - **Leading Preclinical / Early-Clinical Candidates (0–100):** `MF-300` / `SW033291` 15-PGDH inhibitors (**73**), Klotho / `PF4` (**65**), `ER-100` AAV-OSK (**62**, Phase 1 `NCT07290244` n=3 safety), NewLimit LNP-mRNA (**58**), `CASIN` Cdc42 inhibitor (**58**), Rejuvenate Bio AAV-OSK (**54**).
+  - **Key Reality Check:** As of Dec 2026, **zero** true-rejuvenation therapies have cleared Tier 1 (≥75) as proven systemic human rejuvenators.
+
+---
+
+
 ## Evolving Methodology Framework (`methodology/`)
 
 Every research cycle builds directly on these three living governance documents:
