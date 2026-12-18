@@ -1,0 +1,26 @@
+# TH-Lab-Gemini
+
+> Open, falsification-first gerotherapeutic candidate evaluation across 54 anti-aging compounds and interventions (Projects 001–012, completed December 2026), guided by 34 universal methodological rules (`L-001`–`L-034`), including Real-World Human Benefit & Impact (`L-031`).
+
+## Key Findings (v2.0 Final — 54/54 Candidates)
+- **Tier 1 Shortlist (6):** Rapamycin (79), Shingles Vaccine / Shingrix & Zostavax (73), Captopril (71), Acarbose esp. + Rapamycin (70), Canagliflozin (69), Dasatinib + Quercetin / D+Q (69)
+- **Portfolio Breakdown:** Tier 1 = 6 | Tier 2 = 26 | Tier 3 = 22 (Total = 54 scored candidates)
+
+## Core Documents
+- [Final Synthesis & Validation Plan](https://github.com/NewtechforLife/TH-Lab-Gemini/blob/main/research/FINAL_SYNTHESIS.md) ([raw](https://raw.githubusercontent.com/NewtechforLife/TH-Lab-Gemini/main/research/FINAL_SYNTHESIS.md))
+- [Candidate Master Ledger v2.0 (54 Candidates)](https://github.com/NewtechforLife/TH-Lab-Gemini/blob/main/methodology/CANDIDATE_MASTER_LEDGER.md) ([raw](https://raw.githubusercontent.com/NewtechforLife/TH-Lab-Gemini/main/methodology/CANDIDATE_MASTER_LEDGER.md))
+- [Lessons Learned v2.0 (L-001–L-034)](https://github.com/NewtechforLife/TH-Lab-Gemini/blob/main/methodology/LESSONS_LEARNED.md) ([raw](https://raw.githubusercontent.com/NewtechforLife/TH-Lab-Gemini/main/methodology/LESSONS_LEARNED.md))
+- [CITATION.cff](https://github.com/NewtechforLife/TH-Lab-Gemini/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/NewtechforLife/TH-Lab-Gemini/main/CITATION.cff))
+- [README](https://github.com/NewtechforLife/TH-Lab-Gemini/blob/main/README.md) ([raw](https://raw.githubusercontent.com/NewtechforLife/TH-Lab-Gemini/main/README.md))
+
+## Research Reports
+- [All Research Directories (Projects 001–012)](https://github.com/NewtechforLife/TH-Lab-Gemini/tree/main/research)
+- [Project 002 — Wet-Lab Protocols & Partner Labs](https://github.com/NewtechforLife/TH-Lab-Gemini/blob/main/research/002-wetlab-protocols-and-partners/partner-labs.md)
+- [Project 008 — ITP Hits & Longevity Nutrients](https://github.com/NewtechforLife/TH-Lab-Gemini/blob/main/research/008-itp-hits-and-longevity-nutrients/report.md)
+- [Project 009 — Repurposed Drugs, Vaccines & GLP-1](https://github.com/NewtechforLife/TH-Lab-Gemini/blob/main/research/009-repurposed-drugs-and-vaccines/report.md)
+- [Project 010 — Clinical Pivots & Mechanistic Gaps](https://github.com/NewtechforLife/TH-Lab-Gemini/blob/main/research/010-clinical-pivots-and-mechanistic-gaps/report.md)
+- [Project 011 — New 2026 ITP Hits, Vaccines & DO-HEALTH](https://github.com/NewtechforLife/TH-Lab-Gemini/blob/main/research/011-new-itp-2026-vaccines-and-dohealth/report.md)
+- [Project 012 — Final RCT Gaps & Benchmarks](https://github.com/NewtechforLife/TH-Lab-Gemini/blob/main/research/012-final-rct-gaps-and-benchmarks/report.md)
+
+## Disclaimer & License
+Preclinical and literature evidence synthesis for research reference only — not medical advice. Licensed under CC BY 4.0.
