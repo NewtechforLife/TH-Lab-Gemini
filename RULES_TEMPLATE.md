@@ -7,7 +7,8 @@ Reusable governance template for lean research, clean commits, and independent a
 - Pass **only** the target `report.md` path and latest commit hash—do **not** paste prior tables, drafts, or session transcripts.
 
 ## 2. Core Guardrails
-- **No NotebookLM writes** and **no external lab outreach**.
+- **`Single-Source Repository Principle`**: *Official research outputs live solely on GitHub `NewtechforLife/TH-Lab-Gemini` (`main`); other stores (such as NotebookLM) are not written to unless the user explicitly directs it.*
+- **No external lab outreach**.
 - **Lean batching**: Max **2 clean commits** per study (`report.md` + `README.md`).
 - **Real-world benefit (`L-031`)**: Prioritize tangible patient/user outcomes over theoretical novelty.
 - **Generalizability Gate**: Record only universal, cross-cutting rules in `LESSONS_LEARNED.md` (no one-off study trivia).
