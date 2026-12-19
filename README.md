@@ -56,13 +56,15 @@ Unlike Tracks 1 and 2 (which *slow* aging or prevent age-related diseases), **Tr
 
 ---
 
-## Track 4: Cancer Primary Prevention & Low-Cost Early Screening (**LAUNCHED — C001**)
+## Track 4: Cancer Primary Prevention & Low-Cost Early Screening (**ACTIVE — C001–C002**)
 
 Applying the falsification-first rules (`L-001`–`L-034`, anchored on `L-006`, `L-022`, `L-031`, `L-032`, and `L-033`), **Track 4 (`track-4-cancer-prevention-and-screening/`)** evaluates which cancer prevention interventions and early-screening tools reduce **cancer-specific and all-cause mortality** per dollar spent—especially in East Asia and LMICs.
 
 - **[C001 — Inaugural Landscape & Master Ledger (15 Scored Interventions, Dec 2026)](track-4-cancer-prevention-and-screening/C001-landscape-and-master-ledger/report.md)**
   - **Tier 1 Champions (≥ 75/100):** Tobacco Cessation (**95**), HPV Single-Dose Vaccine (**93**), Hepatitis B Vaccine (**92**), *H. pylori* Eradication (**86**), FIT CRC Screening (**84**), Alcohol Reduction (**81**), Low-Dose Aspirin in Lynch Syndrome / `CaPP3` (**76**).
   - **Key Reality Check:** **Galleri** received FDA approval (Dec 15, 2026, \$799 self-pay) yet **NHS-Galleri** missed its primary endpoint at ASCO 2026 with unproven mortality benefit (**48/100**); **Aspirin** reverses to net bleeding harm in healthy elderly ≥70 (`ASPREE`, **34/100**); **Vitamin E** increased prostate cancer risk by 17% (`SELECT`, **28/100**).
+ - **[C002 — Deep Falsification Audit: MCED Liquid Biopsies & CRC Blood Tests (Dec 2026)](track-4-cancer-prevention-and-screening/C002-mced-liquid-biopsies-and-crc-blood-tests/report.md)**
+  - **Re-scores & Findings (Awaiting Independent Audit):** **Guardant Shield** demoted **58 → 52/100 (Tier 3)** (\$1,495 unit cost, 13.2% APL sensitivity, 10.4% FPR, substitution harm risk); **Galleri** **48 → 46/100 (Tier 3)** (FDA `P260005` adjunct-only, NHS-Galleri *NEJM* 2026 `IRR 1.03, p=0.63`, ~2/3 cancers missed); **Cancerguard** **41/100 (Tier 3)** (unapproved \$689 LDT, 15.4% Stage I sensitivity, no tissue-of-origin call); **FIT** remains benchmark **84/100 (Tier 1)**. 
   
 ## Evolving Methodology Framework (`methodology/`)
 
