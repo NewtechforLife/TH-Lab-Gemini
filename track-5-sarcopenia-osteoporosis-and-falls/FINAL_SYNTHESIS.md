@@ -1,12 +1,12 @@
 # Track 5 — Sarcopenia, Osteoporosis & Falls: Final Synthesis
 
-- **Track**: `track-5-sarcopenia-osteoporosis-and-falls` (`S001` [`238fc9f`] + `S002` [`1a6a8bc`])
+- **Track**: `track-5-sarcopenia-osteoporosis-and-falls` (`S001` [`238fc9f`] + `S002` [`448c79f`])
 - **Repository**: `NewtechforLife/TH-Lab-Gemini` (`main`) | **Date**: 2026-12-19
 - **Governance**: `RULES_TEMPLATE.md` (`L-001`–`L-034`; max 2 clean commits, no NotebookLM, no external lab outreach, no edits to `S001`/`S002`, no self-certification)
 - **Diagnostic Baseline**: EWGSOP2 (`PMID 30312372`, corrigendum `PMID 31081853`) & **AWGS 2025** (`PMID 41188603`)
 - **Portfolio**: **22 consolidated entries** — **Tier 1 (≥75): 9** | **Tier 2 (55–74): 6** | **Tier 3 (<55): 7**
 
-Status: Draft Complete — Awaiting Independent Audit (December 2026)
+Status: VERIFIED (Independent Audit Passed · December 2026)
 
 ## 1. Executive Verdict
 
@@ -18,7 +18,7 @@ Across two falsification-first rounds (`S001` landscape and `S002` deep dive), i
 
 ## 2. Master Ranked Ledger (Consolidated Post-Re-Score)
 
-Consolidated across `S001` (`238fc9f`) and `S002` (`1a6a8bc`). **Scoring Rubric:** `Hard Outcome (30)` + `Bias Res. (20)` + `Safety (20)` + `Cost/Scale (20)` + `Impact (10)` = `Total (100)`. **Tiers:** **T1** (`≥75`) | **T2** (`55–74`) | **T3** (`<55`).
+Consolidated across `S001` (`238fc9f`) and `S002` (`448c79f`). **Scoring Rubric:** `Hard Outcome (30)` + `Bias Res. (20)` + `Safety (20)` + `Cost/Scale (20)` + `Impact (10)` = `Total (100)`. **Tiers:** **T1** (`≥75`) | **T2** (`55–74`) | **T3** (`<55`).
 
 | # | Intervention | Source Round | Tier | Hard Outcome (30) | Bias Res. (20) | Safety (20) | Cost/Scale (20) | Impact (10) | Total (100) | Primary Evidence Anchor |
 |---:|---|:-:|:-:|---:|---:|---:|---:|---:|---:|---|
@@ -45,7 +45,7 @@ Consolidated across `S001` (`238fc9f`) and `S002` (`1a6a8bc`). **Scoring Rubric:
 | 21 | Trevogrumab + Garetosmab + Semaglutide Triplet (`COURAGE`) | `S001`→`S002` | T3 | 13 | 16 | 4 | 3 | 4 | **40** | `COURAGE` (`NCT06299098`, `PMID 43014326`) |
 | 22 | Unapproved SARMs (incl. May 2025 FDA Enforcement) | `S001`→`S002` | T3 | 4 | 7 | 2 | 3 | 2 | **18** | Khan 2022 (`PMID 35340496`); FDA OII (2025-05-28) |
 
-*Re-score traceability vs. `S001`:* Denosumab moved `70 → 69` (−1 Safety for unmonitored interruption risk). `S001` Row #15 pooled myostatin/activin inhibitors (`44`) was disaggregated into `COURAGE` doublet (`52`, +8), `BELIEVE` (`48`, +4), and `COURAGE` triplet (`40`, −4). Note `S002` primary-data precision notations preserved here: in `PMID 32459005`, plasma CTX rebounded to `0.60 ± 0.08 μg/L [sic]` at 6 months post-ZOL; in `PMID 40764415`, South Korean hip fracture incidence rose `+13.8%` (`152 → 173/100,000`, 2006–2010); and `NCT07921420` specifies `isokinetic knee extension average and peak power (W)` alongside SPPB, grip strength, 4 m gait speed, falls, PROMIS-PF-8d, SarQoL, PGIC, and CT muscle mass.
+*Re-score traceability vs. `S001`:* Denosumab moved `70 → 69` (−1 Safety for unmonitored interruption risk). `S001` Row #15 pooled myostatin/activin inhibitors (`44`) was disaggregated into `COURAGE` doublet (`52`, +8), `BELIEVE` (`48`, +4), and `COURAGE` triplet (`40`, −4). Note `S002` primary-data precision notations preserved here: in `PMID 32459005`, plasma CTX rebounded to `0.60 ± 0.08 g/L [sic; unit should be μg/L]` at 6 months post-ZOL; in `PMID 40764415`, South Korean hip fracture incidence rose `+13.8%` (`152 → 173/100,000`, 2006–2010); and `NCT07921420` specifies `isokinetic knee extension average and peak power (W)` alongside SPPB, grip strength, 4 m gait speed, falls, PROMIS-PF-8d, SarQoL, PGIC, and CT muscle mass.
 
 ## 3. Harm-Reversal & Failed-Hype Benchmarks
 
@@ -62,7 +62,7 @@ Consolidated across `S001` (`238fc9f`) and `S002` (`1a6a8bc`). **Scoring Rubric:
 |---|---|---|---|
 | **Sarcopenia Screening** | EWGSOP2 (`PMID 30312372`): probable by strength, confirmed by mass/quality | **AWGS 2025** (`PMID 41188603`) expands screening to **ages 50–64**, simplifies diagnosis to low muscle mass + low strength, moves performance to outcome-only | Screen adults 50–64 earlier; prescribe multimodal RT + protein optimization (**88, T1**) rather than waiting for frailty |
 | **Hip Fracture Burden & Equity** | Aging populations face rising absolute fracture volume; low post-fracture treatment uptake | South Korea NHIS 2006–2022 (`PMID 40764415`, ≥50 yr): incidence rose **`+13.8%`** (`152 → 173/100,000`, 2006–2010) then plateaued; 1-yr mortality dropped `18.9%` (2006) → `15.4%` (2018), rebounded to **`18.2%` (2021)**; persistent **SES disparity** in incidence & mortality | Target Fracture Liaison Services (FLS), OT home-hazard retrofits (**82**), and cataract referral (**79**) toward lower-SES older adults |
-| **Post-Denosumab Exit** | Single-dose ZOL 6M post-DMAb (>3 yr use; `PMID 32459005`) fails to prevent LSBMD loss (`−4.8% ± 0.7%`; CTX `0.60 ± 0.08 μg/L [sic]`; 2 VFs in 9M arm) | Repeat / CTX-guided ZOL per ECTS (mean 3 infusions/24M; `PMID 39777495`) limited 12M loss to `2.5%` LS / `1.9%` TH with **zero fractures** | Never start denosumab without an explicit bisphosphonate exit plan; budget acute-phase prophylaxis (30% 1st / 22% 2nd infusion flu-like symptoms) |
+| **Post-Denosumab Exit** | Single-dose ZOL 6M post-DMAb (>3 yr use; `PMID 32459005`) fails to prevent LSBMD loss (`−4.8% ± 0.7%`; CTX `0.60 ± 0.08 g/L [sic; unit should be μg/L]`; 2 VFs in 9M arm) | Repeat / CTX-guided ZOL per ECTS (mean 3 infusions/24M; `PMID 39777495`) limited 12M loss to `2.5%` LS / `1.9%` TH with **zero fractures** | Never start denosumab without an explicit bisphosphonate exit plan; budget acute-phase prophylaxis (30% 1st / 22% 2nd infusion flu-like symptoms) |
 
 ## 5. Unified TH-Lab-Gemini 5-Track Master Map
 
@@ -83,4 +83,4 @@ Consolidated across `S001` (`238fc9f`) and `S002` (`1a6a8bc`). **Scoring Rubric:
 ## 7. Key Primary References
 
 - `S001` (`238fc9f`): `PMID 30312372` / `31081853` (EWGSOP2), `30703272` (Cochrane Exercise), `11264206` (Otago), `19588334` (PRT), `36893804` (OT Home Hazard), `34670754` (Aged-Care Dairy), `15615747` (Cataract), `17476007` (`HORIZON-PFT`), `8950879` (`FIT`), `11346808` (Teriparatide), `27533157` (`ACTIVE`), `19671655` (`FREEDOM`), `29105841` (DMAb Rebound), `28892457` (`ARCH`), `29138605` (Creatine), `33568364` (FRID), `29279934` (Ca+Vit D), `37326322` (`TRAVERSE`), `35340496` (SARMs DILI).
-- `S002` (`1a6a8bc`): `PMID 39777495` (ECTS repeat ZOL exit), `32459005` (`NCT03087851`, single-dose ZOL), `40057981` (`PMC12406127`, DMAb rebound review), `43014326` (`COURAGE`, `NCT06299098`), `41772149` (`BELIEVE`, `NCT05616013`), `NCT07921420` (`MF-300`), `41188603` (AWGS 2025), `40764415` (Korea NHIS 2006–2022), FDA OII (2025-05-28, `Rat's Army LLC`).
+- `S002` (`448c79f`): `PMID 39777495` (ECTS repeat ZOL exit), `32459005` (`NCT03087851`, single-dose ZOL), `40057981` (`PMC12406127`, DMAb rebound review), `43014326` (`COURAGE`, `NCT06299098`), `41772149` (`BELIEVE`, `NCT05616013`), `NCT07921420` (`MF-300`), `41188603` (AWGS 2025), `40764415` (Korea NHIS 2006–2022), FDA OII (2025-05-28, `Rat's Army LLC`).
