@@ -7,7 +7,7 @@
 > **License & Disclaimer:** Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Preclinical and literature evidence synthesis for research reference only — not medical advice.
 
 > **Research Phase Status: COMPLETE (Projects 001–012 · 54/54 Scored Candidates · `L-001`–`L-034`, v2.0)**  
-> **TRACKS 1–3 COMPLETE · TRACK 4 ACTIVE** — Track 1 Deceleration ([`research/FINAL_SYNTHESIS.md`](research/FINAL_SYNTHESIS.md), 54/54) · Track 2 Dementia Prevention ([`track-2-dementia-prevention/FINAL_SYNTHESIS.md`](track-2-dementia-prevention/FINAL_SYNTHESIS.md), 18/18) · Track 3 True Age Reversal ([`track-3-true-age-reversal/FINAL_SYNTHESIS.md`](track-3-true-age-reversal/FINAL_SYNTHESIS.md), R001–R005) · Track 4 Cancer Prevention & Screening ([`track-4-cancer-prevention-and-screening/C001-landscape-and-master-ledger/report.md`](track-4-cancer-prevention-and-screening/C001-landscape-and-master-ledger/report.md), C001–C002)
+> **TRACKS 1–3 COMPLETE · TRACK 4 ACTIVE** — Track 1 Deceleration ([`research/FINAL_SYNTHESIS.md`](research/FINAL_SYNTHESIS.md), 54/54) · Track 2 Dementia Prevention ([`track-2-dementia-prevention/FINAL_SYNTHESIS.md`](track-2-dementia-prevention/FINAL_SYNTHESIS.md), 18/18) · Track 3 True Age Reversal ([`track-3-true-age-reversal/FINAL_SYNTHESIS.md`](track-3-true-age-reversal/FINAL_SYNTHESIS.md), R001–R005) · Track 4 Cancer Prevention & Screening ([`track-4-cancer-prevention-and-screening/C001-landscape-and-master-ledger/report.md`](track-4-cancer-prevention-and-screening/C001-landscape-and-master-ledger/report.md), C001–C003)
 > > **★ Capstone Synthesis & Validation Blueprint:** **[`research/FINAL_SYNTHESIS.md`](research/FINAL_SYNTHESIS.md)** — Definitive 54-candidate tiered portfolio breakdown, orthogonal combination hypotheses, methodology evolution summary, limitations, and accredited wet-lab reference blueprint (no external lab outreach performed per `L-010`; no NotebookLM storage).
 
 Open, self-improving research repository for computational and literature-based gerotherapeutic candidate discovery. Our long-term goal was to systematically examine all plausible anti-aging / gerotherapeutic candidates, accumulate methodological lessons after every cycle, and arrive at a rigorously defended conclusion on which candidates deliver the highest real-world benefit to humanity—ahead of accredited external wet-lab validation.
@@ -56,7 +56,7 @@ Unlike Tracks 1 and 2 (which *slow* aging or prevent age-related diseases), **Tr
 
 ---
 
-## Track 4: Cancer Primary Prevention & Low-Cost Early Screening (**ACTIVE — C001–C002**)
+## Track 4: Cancer Primary Prevention & Low-Cost Early Screening (**ACTIVE — C001–C003**)
 
 Applying the falsification-first rules (`L-001`–`L-034`, anchored on `L-006`, `L-022`, `L-031`, `L-032`, and `L-033`), **Track 4 (`track-4-cancer-prevention-and-screening/`)** evaluates which cancer prevention interventions and early-screening tools reduce **cancer-specific and all-cause mortality** per dollar spent—especially in East Asia and LMICs.
 
@@ -64,8 +64,10 @@ Applying the falsification-first rules (`L-001`–`L-034`, anchored on `L-006`, 
   - **Tier 1 Champions (≥ 75/100):** Tobacco Cessation (**95**), HPV Single-Dose Vaccine (**93**), Hepatitis B Vaccine (**92**), *H. pylori* Eradication (**86**), FIT CRC Screening (**84**), Alcohol Reduction (**81**), Low-Dose Aspirin in Lynch Syndrome / `CaPP3` (**76**).
   - **Key Reality Check:** **Galleri** received FDA approval (Dec 15, 2026, \$799 self-pay) yet **NHS-Galleri** missed its primary endpoint at ASCO 2026 with unproven mortality benefit (**48/100**); **Aspirin** reverses to net bleeding harm in healthy elderly ≥70 (`ASPREE`, **34/100**); **Vitamin E** increased prostate cancer risk by 17% (`SELECT`, **28/100**).
  - **[C002 — Deep Falsification Audit: MCED Liquid Biopsies & CRC Blood Tests (Dec 2026)](track-4-cancer-prevention-and-screening/C002-mced-liquid-biopsies-and-crc-blood-tests/report.md)**
-  - **Re-scores & Findings (Awaiting Independent Audit):** **Guardant Shield** demoted **58 → 52/100 (Tier 3)** (\$1,495 unit cost, 13.2% APL sensitivity, 10.4% FPR, substitution harm risk); **Galleri** **48 → 46/100 (Tier 3)** (FDA `P260005` adjunct-only, NHS-Galleri *NEJM* 2026 `IRR 1.03, p=0.63`, ~2/3 cancers missed); **Cancerguard** **41/100 (Tier 3)** (unapproved \$689 LDT, 15.4% Stage I sensitivity, no tissue-of-origin call); **FIT** remains benchmark **84/100 (Tier 1)**. 
-  
+  - **Re-scores & Findings (Verified):** **Guardant Shield** demoted **58 → 52/100 (Tier 3)** (\$1,495 unit cost, 13.2% APL sensitivity, 10.4% FPR, substitution harm risk); **Galleri** **48 → 46/100 (Tier 3)** (FDA `P260005` adjunct-only, NHS-Galleri *NEJM* 2026 `IRR 1.03, p=0.63`, ~2/3 cancers missed); **Cancerguard** **41/100 (Tier 3)** (unapproved \$689 LDT, 15.4% Stage I sensitivity, no tissue-of-origin call); **FIT** remains benchmark **84/100 (Tier 1)**. 
+- **[C003 — Population *H. pylori* Eradication, Antibiotic Resistance & Gastric Endoscopy Economics (Dec 2026)](track-4-cancer-prevention-and-screening/C003-h-pylori-eradication-and-gastric-endoscopy/report.md)**
+  - **Re-scores & Findings (Awaiting Independent Audit):** **Targeted *H. pylori* Eradication** **84/100 (Tier 1)**; **Population *H. pylori* Screen-and-Treat** **86 → 81/100 (Tier 1)** (Korea clarithromycin resistance **17.8% → 33.3%**, Linqu 27% failure, pending `HELPER` `NCT02112214`); **Hybrid `HPSA + FIT`** **74/100 (Tier 2)**; **Organized Upper Endoscopy (2–3 yr, 40–74)** **72/100 (Tier 2)** (`aHR 0.71` ≤3 vs >3 yr; >75% benign biopsies); **Empirical Clarithromycin Triple** **50/100 (Tier 3)**; **UGIS Radiography** **47/100 (Tier 3)** (`OR 0.98`).
+
 ## Evolving Methodology Framework (`methodology/`)
 
 Every research cycle builds directly on these three living governance documents:
