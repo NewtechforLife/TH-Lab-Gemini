@@ -13,6 +13,14 @@
 - [CITATION.cff](https://github.com/NewtechforLife/TH-Lab-Gemini/blob/main/CITATION.cff) ([raw](https://raw.githubusercontent.com/NewtechforLife/TH-Lab-Gemini/main/CITATION.cff))
 - [README](https://github.com/NewtechforLife/TH-Lab-Gemini/blob/main/README.md) ([raw](https://raw.githubusercontent.com/NewtechforLife/TH-Lab-Gemini/main/README.md))
 
+- [RULES_TEMPLATE.md](RULES_TEMPLATE.md) — Governance & workflow rules (no NotebookLM, no external lab outreach, max 3 tiny commits, 1 commit per file).
+
+## All 4 Research Tracks (ALL 4 TRACKS COMPLETE)
+- [Track 1 — Aging Deceleration](research/FINAL_SYNTHESIS.md) — 54/54 candidates (001–012), 6 Tier 1 shortlist (Rapamycin 79, Shingles Vaccine 73, Captopril 71, Acarbose 70, Canagliflozin 69, D+Q 69).
+- [Track 2 — Dementia Prevention](track-2-dementia-prevention/FINAL_SYNTHESIS.md) — 18/18 interventions (D001–D002), 5 Tier 1 (intensive BP control 90, multidomain lifestyle 79, Shingrix 76, hearing aids 76, cataract surgery 76).
+- [Track 3 — True Age Reversal](track-3-true-age-reversal/FINAL_SYNTHESIS.md) — 29 consolidated entries (R001–R005), 0 Tier 1 (top: MF-300 74, VIBRANT pulsed rapamycin 68, Klotho/PF4 65).
+- [Track 4 — Cancer Prevention & Screening](track-4-cancer-prevention-and-screening/FINAL_SYNTHESIS.md) — VERIFIED (December 2026); 26 consolidated entries across C001–C004 (C001 landscape & master ledger, C002 MCED liquid biopsies, C003 H. pylori eradication, C004 repurposed generics vs. benchmarks); 8 Tier 1 (tobacco cessation 95, single-dose HPV 93, HBV vaccine 92, targeted H. pylori 84, annual FIT 84, pop. H. pylori 81, alcohol reduction 81, Lynch aspirin 76).
+
 ## Research Reports
 - [All Research Directories (Projects 001–012)](https://github.com/NewtechforLife/TH-Lab-Gemini/tree/main/research)
 - [Project 002 — Wet-Lab Protocols & Partner Labs](https://github.com/NewtechforLife/TH-Lab-Gemini/blob/main/research/002-wetlab-protocols-and-partners/partner-labs.md)
