@@ -7,7 +7,7 @@
 > **License & Disclaimer:** Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Preclinical and literature evidence synthesis for research reference only — not medical advice.
 
 > **Research Phase Status: COMPLETE (Projects 001–012 · 54/54 Scored Candidates · `L-001`–`L-034`, v2.0)**  
-> **ALL 3 TRACKS COMPLETE** — Track 1 Deceleration ([`research/FINAL_SYNTHESIS.md`](research/FINAL_SYNTHESIS.md), 54/54) · Track 2 Dementia Prevention ([`track-2-dementia-prevention/FINAL_SYNTHESIS.md`](track-2-dementia-prevention/FINAL_SYNTHESIS.md), 18/18) · Track 3 True Age Reversal ([`track-3-true-age-reversal/FINAL_SYNTHESIS.md`](track-3-true-age-reversal/FINAL_SYNTHESIS.md), R001–R005)
+> **ALL 3 TRACKS COMPLETE** — Track 1 Deceleration ([`research/FINAL_SYNTHESIS.md`](research/FINAL_SYNTHESIS.md), 54/54) · Track 2 Dementia Prevention ([`track-2-dementia-prevention/FINAL_SYNTHESIS.md`](track-2-dementia-prevention/FINAL_SYNTHESIS.md), 18/18) · Track 3 True Age Reversal ([`track-3-true-age-reversal/FINAL_SYNTHESIS.md`](track-3-true-age-reversal/FINAL_SYNTHESIS.md), R001–R005) · Track 4 Cancer Prevention & Screening ([`track-4-cancer-prevention-and-screening/C001-landscape-and-master-ledger/report.md`](track-4-cancer-prevention-and-screening/C001-landscape-and-master-ledger/report.md), C001 launched)
 > > **★ Capstone Synthesis & Validation Blueprint:** **[`research/FINAL_SYNTHESIS.md`](research/FINAL_SYNTHESIS.md)** — Definitive 54-candidate tiered portfolio breakdown, orthogonal combination hypotheses, methodology evolution summary, limitations, and accredited wet-lab reference blueprint (no external lab outreach performed per `L-010`; no NotebookLM storage).
 
 Open, self-improving research repository for computational and literature-based gerotherapeutic candidate discovery. Our long-term goal was to systematically examine all plausible anti-aging / gerotherapeutic candidates, accumulate methodological lessons after every cycle, and arrive at a rigorously defended conclusion on which candidates deliver the highest real-world benefit to humanity—ahead of accredited external wet-lab validation.
@@ -42,7 +42,7 @@ Building on Track 1's discovery of adult AS01-adjuvanted vaccine signals, **Trac
 Unlike Tracks 1 and 2 (which *slow* aging or prevent age-related diseases), **Track 3 (`track-3-true-age-reversal/`)** evaluates concrete drug, biologic, and gene-therapy candidates claiming to **fundamentally restore aged cells, organelles, ECM, DNA/epigenome, or stem cells back toward a youthful functional state**, enforcing falsification-first rules (`L-003`, `L-008`, `L-022`, `L-023`, `L-024`, `L-025`, `L-031`).
 
 - **[Track 3 Final Synthesis (R001–R005 Consolidated, Dec 2026)](track-3-true-age-reversal/FINAL_SYNTHESIS.md)** — Tier 1 = 0 (≥ 75/100) | Leading Frontier (60–74): 9 | Mid/Preclinical/Opaque (46–59): 12 | Early/High-Risk/Disproven (< 46): 8 | 2027 Catalysts Watchlist & Unified 3-Track Master Map
-- - **[R001 — Rejuvenation Landscape & 14-Target Concrete Ledger (Dec 2026)](track-3-true-age-reversal/R001-rejuvenation-landscape-and-targets/report.md)**
+- **[R001 — Rejuvenation Landscape & 14-Target Concrete Ledger (Dec 2026)](track-3-true-age-reversal/R001-rejuvenation-landscape-and-targets/report.md)**
   - **Leading Preclinical / Early-Clinical Candidates (0–100):** `MF-300` / `SW033291` 15-PGDH inhibitors (**73**), Klotho / `PF4` (**65**), `ER-100` AAV-OSK (**62**, Phase 1 `NCT07290244` n=3 safety), NewLimit LNP-mRNA (**58**), `CASIN` Cdc42 inhibitor (**58**), Rejuvenate Bio AAV-OSK (**54**).
   - **Key Reality Check:** As of Dec 2026, **zero** true-rejuvenation therapies have cleared Tier 1 (≥75) as proven systemic human rejuvenators.
 - **[R002 — Stem-Cell & Tissue-Niche Rejuvenation Small Molecules: Deep Falsification Audit (Dec 2026)](track-3-true-age-reversal/R002-stem-cell-and-niche-rejuvenation/report.md)**
@@ -56,7 +56,14 @@ Unlike Tracks 1 and 2 (which *slow* aging or prevent age-related diseases), **Tr
 
 ---
 
+## Track 4: Cancer Primary Prevention & Low-Cost Early Screening (**LAUNCHED — C001**)
 
+Applying the falsification-first rules (`L-001`–`L-034`, anchored on `L-006`, `L-022`, `L-031`, `L-032`, and `L-033`), **Track 4 (`track-4-cancer-prevention-and-screening/`)** evaluates which cancer prevention interventions and early-screening tools reduce **cancer-specific and all-cause mortality** per dollar spent—especially in East Asia and LMICs.
+
+- **[C001 — Inaugural Landscape & Master Ledger (15 Scored Interventions, Dec 2026)](track-4-cancer-prevention-and-screening/C001-landscape-and-master-ledger/report.md)**
+  - **Tier 1 Champions (≥ 75/100):** Tobacco Cessation (**95**), HPV Single-Dose Vaccine (**93**), Hepatitis B Vaccine (**92**), *H. pylori* Eradication (**86**), FIT CRC Screening (**84**), Alcohol Reduction (**81**), Low-Dose Aspirin in Lynch Syndrome / `CaPP3` (**76**).
+  - **Key Reality Check:** **Galleri** received FDA approval (Dec 15, 2026, \$799 self-pay) yet **NHS-Galleri** missed its primary endpoint at ASCO 2026 with unproven mortality benefit (**48/100**); **Aspirin** reverses to net bleeding harm in healthy elderly ≥70 (`ASPREE`, **34/100**); **Vitamin E** increased prostate cancer risk by 17% (`SELECT`, **28/100**).
+  
 ## Evolving Methodology Framework (`methodology/`)
 
 Every research cycle builds directly on these three living governance documents:
