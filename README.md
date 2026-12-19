@@ -69,9 +69,9 @@ Applying the falsification-first rules (`L-001`–`L-034`, anchored on `L-006`, 
   - **Re-scores & Findings (Verified):** **Targeted *H. pylori* Eradication** **84/100 (Tier 1)**; **Population *H. pylori* Screen-and-Treat** **86 → 81/100 (Tier 1)** (Korea clarithromycin resistance **17.8% → 33.3%**, Linqu 27% failure, pending `HELPER` `NCT02112214`); **Hybrid `HPSA + FIT`** **74/100 (Tier 2)**; **Organized Upper Endoscopy (2–3 yr, 40–74)** **72/100 (Tier 2)** (`aHR 0.71` ≤3 vs >3 yr; >75% benign biopsies); **Empirical Clarithromycin Triple** **50/100 (Tier 3)**; **UGIS Radiography** **47/100 (Tier 3)** (`OR 0.98`).
 - **[C004 — Repurposed Generics vs. Observational Confounding (Dec 2026)](track-4-cancer-prevention-and-screening/C004-repurposed-generics-vs-observational-confounding/report.md)**
   - **Re-scores & Findings (Verified):** Statins — Targeted CHB/HCC Adjunct 67/100 (Tier 2) (Korea NHIS TTE HCC HR 0.56, pending RCT); Statins — General Population 50/100 (Tier 3) (CTT 27 RCTs null, `n=175,000`); GLP-1RAs — Obesity-Associated Cancer 48/100 (Tier 3) (50-RCT meta-analysis overall null MH-OR 1.05, thyroid signal MH-OR 1.55, TTE HR 0.83); Metformin — Non-Diabetic Cancer Prevention 47/100 (Tier 3) (immortal time bias debunked, MA.32 RCT null HR 1.01/1.10); Non-Aspirin NSAIDs / Celecoxib 42/100 (Tier 3) (adenoma surrogate reduction, CV toxicity).
-## Track 5: Sarcopenia, Osteoporosis & Fall Prevention (ACTIVE — S001 Draft Ready)
-- `S001` Landscape & Master Ledger (16 interventions, late-2026 primary literature; full 28 KB `report.md` drafted, awaiting commit & independent audit).
-
+## Track 5: Sarcopenia, Osteoporosis & Fall Prevention (ACTIVE — S001–S002)
+- [`S001` Landscape & Master Ledger](track-5-sarcopenia-osteoporosis-and-falls/S001-landscape-and-master-ledger/report.md) — **Verified** (16 interventions, late-2026 primary literature; Independent Audit Passed).
+- [`S002` Post-Denosumab Exits, GLP-1 Muscle-Sparing, MF-300 & AWGS 2025](track-5-sarcopenia-osteoporosis-and-falls/S002-post-denosumab-exits-glp1-muscle-sparing-and-korea-awgs2025/report.md) — **Awaiting Independent Audit** (9 scored rows, 100-point rubric, verified primary sources).
 ## Evolving Methodology Framework (`methodology/`)
 
 Every research cycle builds directly on these three living governance documents:
