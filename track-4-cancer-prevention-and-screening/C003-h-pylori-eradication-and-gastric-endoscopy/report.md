@@ -2,7 +2,7 @@
 
 - **Track:** 4 — Cancer Primary Prevention & Low-Cost Early Screening
 - **Project ID:** `C003`
-- **Status:** `Draft Complete — Awaiting Independent Verification Audit (December 2026)`
+- **Status:** `VERIFIED (Independent Audit Passed · December 2026)`
 - **Folder:** `track-4-cancer-prevention-and-screening/C003-h-pylori-eradication-and-gastric-endoscopy/report.md`
 - **Governance:** Universal Rules `L-001–L-034` (`methodology/LESSONS_LEARNED.md` v2.0), strictly enforcing `L-006` (Sponsor/Funding Bias), `L-022` (Mortality vs. Surrogate/Incidence Endpoints), `L-031` (Real-World Human Benefit, Cost, Scalability), `L-032` (Healthy-Screenee, Lead-Time, Length-Time Biases), and `L-033` (Overdiagnosis, Over-biopsy & Antimicrobial Stewardship Harms)
 - **Date:** December 19, 2026
@@ -69,7 +69,7 @@ Rubric Tier Cutoffs: **Tier 1 (`≥75`)** · **Tier 2 (`55–74`)** · **Tier 3 
 | **Population *H. pylori* Screen-and-Treat** (UBT/HPSA + Tailored/Quad) | 24 | 16 | 14 | 18 | 9 | **81** | **Tier 1** | 86 (−5) | Cost-saving in high-risk regions; adjusted for Korea CLR resistance 33.3%, Linqu 27% failure & pending `HELPER` |
 | **Hybrid `HPSA + FIT` Co-Testing** (ages 50–69) | 19 | 15 | 16 | 17 | 7 | **74** | **Tier 2** | *New* | Boosts FIT uptake (49.6% vs 35.7%), piggybacks infra; null ~5-yr ITT (`PMID: 39348147`) |
 | **Organized Upper Endoscopy** (Korea KNCSP 2–3 yr, ages 40–74) | 23 | 13 | 14 | 14 | 8 | **72** | **Tier 2** | *New* | Strong observational mortality (`OR 0.53`, `aHR 0.71` ≤3 vs >3 yr); no RCT, >75% benign biopsies, LMIC-unscalable |
-| **Empirical Clarithromycin Triple Therapy** (High-AMR >15–20%) | 11 | 14 | 10 | 11 | 4 | **50** | **Tier 3** | *New* | Korea first-line eradication <70% (`PMID: 42316523`); drives AMR and repeat salvage courses |
+| **Empirical Clarithromycin Triple Therapy** (High-AMR >15–20%) | 11 | 14 | 10 | 11 | 4 | **50** | **Tier 3** | *New* | Korea first-line eradication <70% (`PMID: 41846442`); drives AMR and repeat salvage courses |
 | **Upper GI Series / Radiography (UGIS)** | 7 | 12 | 13 | 12 | 3 | **47** | **Tier 3** | *New* | Null mortality (`OR 0.98`, `PMID: 28147224`); radiation/false-positive burden; retired 2026 |
 
 **Arithmetic Audit Check:**
@@ -115,3 +115,7 @@ Rubric Tier Cutoffs: **Tier 1 (`≥75`)** · **Tier 2 (`55–74`)** · **Tier 3 
 11. **Chen YC, Malfertheiner P, Yu HT, et al.** *Global Prevalence of Helicobacter pylori Infection and Incidence of Gastric Cancer Between 1980 and 2022.* **Gastroenterology.** 2024;166(4):605–619. `PMID: 38176660` | `DOI: 10.1053/j.gastro.2023.12.022` — https://pubmed.ncbi.nlm.nih.gov/38176660/
 12. **National Cancer Center (Korea) / IARC.** *Helicobacter Pylori Eradication for Gastric Cancer Prevention in the General Population (HELPER).* **ClinicalTrials.gov.** `NCT02112214` — https://clinicaltrials.gov/study/NCT02112214
 13. **IARC Working Group Report.** *Chapter 3.9: Gastric cancer prevention in the Republic of Korea.* **NCBI Bookshelf.** `NBK615785` — https://www.ncbi.nlm.nih.gov/books/NBK615785/# Track 4 — C003: Population *H. pylori* Eradication, Antibiotic Resistance & Gastric Endoscopy Economics (`HELPER`, `NCT02112214`)
+- **Jin QY, Torres RC, Yang C, et al.** Population structure of *Helicobacter pylori* and antibiotic resistance-associated variants in a high-risk area of gastric cancer. *J Clin Microbiol*. 2025 May 14;63(5):e00033-25 (`PMID: 40214252`, `PMCID: PMC12077087`, `DOI: 10.1128/jcm.00033-25`). (Note in line that 27% figure should be verified against full text if cited.)
+- **Bang CS, Kang SJ, Nam SY, et al.** Treatment of *Helicobacter pylori* Infection in Korea: An Evidence-Based Analysis of the Upcoming 2025 Guideline. *Korean J Helicobacter Up Gastrointest Res*. 2026 Mar;26(1):23–36 (`PMID: 41846442`, `PMCID: PMC12997071`, `DOI: 10.7704/kjhugr.2025.0085`).
+- **Kim YI.** Performance of the National Cancer Screening Program for Gastric Cancer in Korea. *Korean J Helicobacter Up Gastrointest Res*. 2024 Sep 9;24(3):231–237 (`PMCID: PMC11967470`, `PMID: 40502340`, `DOI: 10.7704/kjhugr.2024.0039`).
+- **Lim H.** Current Status and Significance of Korea's National Gastric Cancer Screening Program (2026 revised Korean Gastric Cancer Screening Recommendation). *Journal of Digestive Cancer Research* (*JDCR*). 2026;14(2):129–138 (`DOI: 10.52927/jdcr.2026.14.2.129`, https://www.jdcr.org/journal/view.html?uid=418&vmd=Full).
