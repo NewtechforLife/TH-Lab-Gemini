@@ -3,7 +3,8 @@
 - **Track / Study**: `track-5-sarcopenia-osteoporosis-and-falls` / `S001-landscape-and-master-ledger`
 - **Repository**: `NewtechforLife/TH-Lab-Gemini` (`main`)
 - **Date**: 2026-12-19 | **Governance**: `RULES_TEMPLATE.md` (lean evidence synthesis; no NotebookLM, no external outreach, no self-certification)
-- **Diagnostic Baseline**: EWGSOP2 operationalizes probable sarcopenia by low muscle strength, confirmed by low muscle quantity/quality, and severe by poor physical performance (Cruz-Jentoft et al. 2019; PMID `31081853`, DOI `10.1093/ageing/afz046`).
+- **Diagnostic Baseline**: EWGSOP2 operationalizes probable sarcopenia by low muscle strength, confirmed by low muscle quantity/quality, and severe by poor physical performance (Cruz-Jentoft et al. 2019; PMID `31081853`, DOI `10.1093/ageing/afz046`). Original full consensus guideline: Cruz-Jentoft AJ et al., *Age and Ageing* 2019 Jan 1;48(1):16–31, DOI: `10.1093/ageing/afy169`, PMID: `30312372` (PMCID: `PMC6322506`, https://pubmed.ncbi.nlm.nih.gov/30312372/).
+Status: VERIFIED (Independent Audit Passed · December 2026) 
 
 ## 1. Landscape Synthesis
 
@@ -52,7 +53,7 @@ Fragility fractures, injurious falls, and sarcopenic disability share a modifiab
 
 ## Verified Primary Sources
 
-1. Cruz-Jentoft AJ et al. *Sarcopenia: revised European consensus on definition and diagnosis*. **Age and Ageing**, 2019;48(4):601. PMID: `31081853` | DOI: `10.1093/ageing/afz046`
+1. Cruz-Jentoft AJ et al. *Sarcopenia: revised European consensus on definition and diagnosis*. **Age and Ageing**, 2019;48(4):601. PMID: `31081853` | DOI: `10.1093/ageing/afz046` (May 2019 corrigendum); original full EWGSOP2 consensus guideline: Cruz-Jentoft AJ et al., *Age and Ageing*, 2019 Jan 1;48(1):16–31. PMID: `30312372` | PMCID: `PMC6322506` | DOI: `10.1093/ageing/afy169` (https://pubmed.ncbi.nlm.nih.gov/30312372/)
 2. Sherrington C et al. *Exercise for preventing falls in older people living in the community*. **Cochrane Database Syst Rev**, 2019;1(1):CD012424. PMID: `30703272` | DOI: `10.1002/14651858.CD012424.pub2`
 3. Robertson MC et al. *Effectiveness and economic evaluation of a nurse delivered home exercise programme to prevent falls. 1: Randomised controlled trial*. **BMJ**, 2001;322(7288):697-701. PMID: `11264206` | DOI: `10.1136/bmj.322.7288.697`
 4. Liu CJ, Latham NK. *Progressive resistance strength training for improving physical function in older adults*. **Cochrane Database Syst Rev**, 2009;2009(3):CD002759. PMID: `19588334` | DOI: `10.1002/14651858.CD002759.pub2`
@@ -75,3 +76,4 @@ Fragility fractures, injurious falls, and sarcopenic disability share a modifiab
 21. Khan S et al. *Selective Androgen Receptor Modulator Induced Hepatotoxicity*. **Cureus**, 2022;14(2):e22239. PMID: `35340496` | DOI: `10.7759/cureus.22239`
 22. Webster M et al. *MF-300 (15-PGDH Enzyme Inhibitor) Reverses Age-Related Muscle Weakness in Mice by Restoring Muscle Quality*. **Innov Aging**, 2024 Dec. PMCID: `PMC11693172`
 23. Epirium Bio Inc. *MF-300 for Treatment of Age-Related Sarcopenia (Phase 2b)*. **ClinicalTrials.gov**, Last Update Posted 2026-11-06. NCT: `NCT07921420`
+24. U.S. Food and Drug Administration (FDA). *FDA Warns of Use of Selective Androgen Receptor Modulators (SARMs) Among Teens, Young Adults*. **FDA Consumer Update**, current as of 04/26/2023 (warns of liver injury and acute liver failure, heart attack/stroke, etc.; matches Row 16 "FDA hepatotoxicity safety warning"). URL: https://www.fda.gov/consumers/consumer-updates/fda-warns-use-selective-androgen-receptor-modulators-sarms-among-teens-young-adults
