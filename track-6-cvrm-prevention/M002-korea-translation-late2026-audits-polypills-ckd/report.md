@@ -1,6 +1,6 @@
 # Track 6 — M002: Korea/East Asia Translation, Late-2026 Readout Audits, Polypills & CKD Sequencing
 
-Status: Draft — Awaiting Independent Audit
+Status: VERIFIED (Independent Audit Passed · December 2026)
 Track: Track 6 — CVRM (Cardiovascular–Renal–Metabolic) Prevention
 Date: December 20, 2026
 Repository: `NewtechforLife/TH-Lab-Gemini` (`main`)
@@ -35,7 +35,7 @@ Same 100-point rubric as `M001` (`RULES_TEMPLATE.md`): **Hard Outcome (30)**, **
 - **Intensive BP Control (85 → 86, T1):** `Bias Res.` 16→17 after `BPROAD` (`PMID:39555827`, N=12,821, 145 Chinese sites, T2D, 4.2 yrs) showed SBP <120 mmHg (median 118.3 vs. 135.0 mmHg) cut major CV events **21%** (HR 0.79, 95% CI 0.69–0.90, P<0.001). SAEs were similar; symptomatic hypotension and hyperkalemia were higher.
 - **CV Polypills — Split Secondary (86, T1) vs. Primary (79, T1):** `M001` pooled both at 85. Secondary post-MI polypill upgrades `Cost/Scale` 19→20 (`PMID:40678039`: dominant in **84.8%** of PSA iterations; **89.3%** cost-effective at €30,000/QALY). Primary prevention scores 79 given smaller ARR and open-label adherence nuance.
 - **Pelacarsen / Lp(a) (42 → 43, T3):** Full NEJM publication (`PMID:43001734`) confirmed null efficacy: `Hard Outcome` 4→2, `Impact` 3→1; `Bias Res.` 17→19 (4.7-yr double-blind RCT, N=8,322 efficacy cohort; Novartis-funded, `L-006`); `Safety` 11→14 (SAEs 37.3% vs. 41.1%). Treat Lp(a) as a risk marker, not an established drug target.
-- **Inclisiran / ORION-4 (68, T2 — Provisional):** Nov 23, 2026 Novartis release cites significant MACE reduction in 16,124 UK/US participants (`NCT03705234`), with full manuscript due late Feb / H1 2027 (`VICTORION-2 PREVENT` also 2027). Deferred upgrade pending peer-reviewed HR, ARR, discontinuations, and safety (`L-006`, `L-022`).
+- **Inclisiran / ORION-4 (68, T2 — Provisional):** Nov 23, 2026 Novartis release cites significant MACE reduction in 16,124 UK/US participants (`NCT03705234`), with full manuscript due late Feb / H1 2027 (`VICTORION-2 PREVENT` (`NCT05030428`) also 2027). Deferred upgrade pending peer-reviewed HR, ARR, discontinuations, and safety (`L-006`, `L-022`).
 
 ## 4. Late-2026 Readout Audits (`L-006`, `L-022`, `L-033`)
 
@@ -58,7 +58,7 @@ Same 100-point rubric as `M001` (`RULES_TEMPLATE.md`): **Hard Outcome (30)**, **
 
 ## 7. Queue for M003+ / FINAL_SYNTHESIS
 
-- **ORION-4 Full Manuscript (post-Feb 2027):** Re-score `Inclisiran` on exact HR, ARR/NNT, subgroups, and discontinuations (plus `VICTORION-2 PREVENT`).
+- **ORION-4 Full Manuscript (post-Feb 2027):** Re-score `Inclisiran` on exact HR, ARR/NNT, subgroups, and discontinuations (plus `VICTORION-2 PREVENT` (`NCT05030428`)).
 - **Other Lp(a) siRNAs:** Track `OCEAN(a)` (olpasiran) and `ALPACA` (lepodisiran) for differences vs. `Lp(a)HORIZON`.
 - **Korea NHIS/KNHANES Audit:** Verify age-stratified BP control, sodium intake, and CKD prevalence from peer-reviewed/KDCA releases.
 - **Track 6 `FINAL_SYNTHESIS.md`:** Consolidate `M001` (16 entries) + `M002` (8 updated/split/combo rows).
@@ -67,7 +67,7 @@ Same 100-point rubric as `M001` (`RULES_TEMPLATE.md`): **Hard Outcome (30)**, **
 
 - `PMID:43001734` | `DOI:10.1056/NEJMoa2610159` | `NCT04023552` — Cho L, et al. *Pelacarsen and Cardiovascular Outcomes in Patients with High Lipoprotein(a)*. **N Engl J Med.** 2026 Nov 7.
 - `PMID:40185318` | `DOI:10.1016/j.ahj.2025.03.019` | `NCT04023552` — Cho L, et al. *Design and Rationale of Lp(a)HORIZON Trial*. **Am Heart J.** 2025 Sep;287:1–9.
-- `PMID:42567431` | `DOI:10.1016/j.ahj.2026.107546` | `NCT03705234` — Zayed M, et al. *HPS-4/TIMI 65/ORION-4: Trial design, recruitment, and baseline characteristics*. **Am Heart J.** 2027 Jan;303:107546 (Epub 2026 Aug 7).
+- `PMID:42567431` | `DOI:10.1016/j.ahj.2026.107546` | `NCT03705234` — Mafham MM, et al. *HPS-4/TIMI 65/ORION-4: A double-blind randomized placebo-controlled trial assessing the effects of inclisiran on clinical outcomes among people with atherosclerotic cardiovascular disease: Trial design, recruitment, and baseline characteristics*. **Am Heart J.** 2027 Jan;303:107546 (Epub 2026 Aug 7).
 - **Official Release (Nov 23, 2026)** — Novartis: *Twice-yearly Leqvio® (inclisiran) reduced cardiovascular event risk in first outcomes study of an siRNA therapy in ASCVD*. `https://www.novartis.com/news/media-releases/twice-yearly-leqvio-inclisiran-reduced-cardiovascular-event-risk-first-outcomes-study-sirna-therapy-ascvd`
 - `PMID:40470996` | `DOI:10.1056/NEJMoa2410659` | `NCT05254002` — Agarwal R, et al. *Finerenone with Empagliflozin in Chronic Kidney Disease and Type 2 Diabetes*. **N Engl J Med.** 2025 Aug 7;393(6):533–543.
 - `PMID:40965042` | `DOI:10.2215/CJN.0000000865` | `NCT05254002` — Agarwal R, et al. *Impact of Simultaneous Initiation of Finerenone and Empagliflozin on Urinary Albumin-to-Creatinine Ratio in Asia: Pre-Specified Analysis of CONFIDENCE*. **Clin J Am Soc Nephrol.** 2026 Jan 1;21(1):72–82.
