@@ -7,7 +7,7 @@
 > **License & Disclaimer:** Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Preclinical and literature evidence synthesis for research reference only — not medical advice.
 
 > **Research Phase Status: COMPLETE (Projects 001–012 · 54/54 Scored Candidates · `L-001`–`L-034`, v2.0)**  
-> **ALL 6 TRACKS COMPLETE · VERIFIED** — Track 1 Deceleration ([`research/FINAL_SYNTHESIS.md`](research/FINAL_SYNTHESIS.md), 54/54) · Track 2 Dementia Prevention ([`track-2-dementia-prevention/FINAL_SYNTHESIS.md`](track-2-dementia-prevention/FINAL_SYNTHESIS.md), 18/18) · Track 3 True Age Reversal ([`track-3-true-age-reversal/FINAL_SYNTHESIS.md`](track-3-true-age-reversal/FINAL_SYNTHESIS.md), R001–R005) · Track 4 Cancer Prevention & Screening ([`track-4-cancer-prevention-and-screening/FINAL_SYNTHESIS.md`](track-4-cancer-prevention-and-screening/FINAL_SYNTHESIS.md), 26 consolidated, C001–C004) · Track 5 Sarcopenia, Osteoporosis & Falls ([`track-5-sarcopenia-osteoporosis-and-falls/FINAL_SYNTHESIS.md`](track-5-sarcopenia-osteoporosis-and-falls/FINAL_SYNTHESIS.md), 22 consolidated, S001–S002)
+> **ALL 7 TRACKS COMPLETE · VERIFIED** — Track 1 Deceleration ([`research/FINAL_SYNTHESIS.md`](research/FINAL_SYNTHESIS.md), 54/54) · Track 2 Dementia Prevention ([`track-2-dementia-prevention/FINAL_SYNTHESIS.md`](track-2-dementia-prevention/FINAL_SYNTHESIS.md), 18/18) · Track 3 True Age Reversal ([`track-3-true-age-reversal/FINAL_SYNTHESIS.md`](track-3-true-age-reversal/FINAL_SYNTHESIS.md), R001–R005) · Track 4 Cancer Prevention & Screening ([`track-4-cancer-prevention-and-screening/FINAL_SYNTHESIS.md`](track-4-cancer-prevention-and-screening/FINAL_SYNTHESIS.md), 26 consolidated, C001–C004) · Track 5 Sarcopenia, Osteoporosis & Falls ([`track-5-sarcopenia-osteoporosis-and-falls/FINAL_SYNTHESIS.md`](track-5-sarcopenia-osteoporosis-and-falls/FINAL_SYNTHESIS.md), 22 consolidated, S001–S002)
 > > **★ Capstone Synthesis & Validation Blueprint:** **[`research/FINAL_SYNTHESIS.md`](research/FINAL_SYNTHESIS.md)** — Definitive 54-candidate tiered portfolio breakdown, orthogonal combination hypotheses, methodology evolution summary, limitations, and accredited wet-lab reference blueprint (no external lab outreach performed per `L-010`; no NotebookLM storage).
 
 Open, self-improving research repository for computational and literature-based gerotherapeutic candidate discovery. Our long-term goal was to systematically examine all plausible anti-aging / gerotherapeutic candidates, accumulate methodological lessons after every cycle, and arrive at a rigorously defended conclusion on which candidates deliver the highest real-world benefit to humanity—ahead of accredited external wet-lab validation.
@@ -78,6 +78,11 @@ Applying the falsification-first rules (`L-001`–`L-034`, anchored on `L-006`, 
 - [`M001` Landscape & Master Ledger](track-6-cvrm-prevention/M001-landscape-and-master-ledger/report.md) (`3991f8f`) — **Verified**
 - [`M002` Korea Translation, Late-2026 Audits, Polypills & CKD](track-6-cvrm-prevention/M002-korea-translation-late2026-audits-polypills-ckd/report.md) (`1447a65`) — **Verified**
 - **Open Post-2026 Watch Items:** `ORION-4` full manuscript (post-Feb 2027), `VICTORION-2 PREVENT` (`NCT05030428`), `OCEAN(a)` (`NCT05581303`), `ALPACA` (`NCT05565742`).
+## Track 7 — Sleep, Circadian Health & OSA (COMPLETE & VERIFIED)
+- **[`FINAL_SYNTHESIS.md` — Track 7 Final Synthesis (Dec 2026)](track-7-sleep-circadian-osa/FINAL_SYNTHESIS.md)** — 16 consolidated entries (`T1=7`, `T2=7`, `T3=2`) · **Verified**
+- [`SL001` Landscape & Master Ledger](track-7-sleep-circadian-osa/SL001-landscape-and-master-ledger/report.md) (`27c24fe`) — **Verified**
+- [`SL002` Korea dCBT-I, DORA & Tirzepatide](track-7-sleep-circadian-osa/SL002-korea-dcbt-i-dora-and-tirzepatide/report.md) (`97fee24`) — **Verified**
+- **Open Post-2026 Watch Items:** `SURMOUNT-MMO` (`NCT05556512`), daridorexant KR MFDS review.
 ## Evolving Methodology Framework (`methodology/`)
 
 Every research cycle builds directly on these three living governance documents:
