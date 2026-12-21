@@ -32,3 +32,7 @@ Complete both checks before committing to hit `PASS` on the first independent au
   1. `연구주제`
   2. `연구목적`
   3. `결론`
+
+## 6. Token-Efficiency Rules (Approved Dec 20, 2026)
+1. **Single-File Commit Separation & 1-Strike Fail-Fast:** Authoring sessions write only `report.md` / `FINAL_SYNTHESIS.md` (defer `README.md`, `llms.txt`, and status-banner updates to a separate lightweight batch commit at track close). If a browser/GitHub write error occurs once, stop retrying immediately and return the complete finalized Markdown or exact patch text.
+2. **Audit Focus on Boundary Status Items & Referenced Commit Hashes:** Before finishing a report, authors append a compact check line listing all `pending / topline / Epub / preprint` time-sensitive items and any referenced prior-round commit hashes. Independent verifiers condense routine arithmetic/source checks into a single summary line and focus full verification on those boundary items and commit-hash matches.
