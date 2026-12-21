@@ -1,6 +1,6 @@
 # Track 6 — FINAL_SYNTHESIS: Cardiorenal–Metabolic (CVRM) Prevention
 
-**Status:** Draft — Awaiting Independent Audit  
+**Status:** VERIFIED (Independent Audit Passed · December 2026)  
 **Track:** Track 6 — CVRM Prevention | **Date:** December 21, 2026  
 **Repo:** `NewtechforLife/TH-Lab-Gemini` (`main`) | **Sources:** `M001` (`3991f8f`) · `M002` (`1447a65`)
 
@@ -19,7 +19,7 @@ Late-2026 milestones define residual risk: **`Lp(a)HORIZON` (`NCT04023552`, `PMI
 ## Consolidated Master Ledger (19 Entries)
 
 | # | Intervention / Strategy | Anchor Evidence | Hard Outcome (30) | Bias Res. (20) | Safety (20) | Cost/Scale (20) | Impact (10) | Total (100) | Tier | Note |
-|---|---|---|---|---:|---:|---:|---:|---:|---:|---|---|
+|---|---|---|---:|---:|---:|---:|---:|---:|---|---|
 | 1 | **Generic Statins — Secondary Prevention** | `PMID:21067804`, `PMID:41655587` | 29 | 20 | 18 | 19 | 9 | 95 | T1 | `M001 #1` |
 | 2 | **Potassium-Enriched Salt Substitutes (75/25)** | `SSaSS` (`PMID:34459569`); `PMID:35311346` | 27 | 16 | 18 | 20 | 10 | 91 | T1 | `M001 #2`/`M002 #1` |
 | 3 | **SGLT2i — CKD & Cardiorenal (Monotherapy)** | `DAPA-CKD` (`PMID:32970396`); `EMPA-KIDNEY` (`PMID:36331190`) | 28 | 19 | 17 | 15 | 10 | 89 | T1 | `M001 #3` |
