@@ -1,13 +1,13 @@
 # Track 7 — SL002: Digital CBT-I, DORA Deprescribing, NHIS CPAP Retention & SURMOUNT-OSA Updates
 
-**Status:** Draft — Awaiting Independent Audit | **Track:** Track 7 — Sleep, Circadian Health & OSA | **Date:** Dec 21, 2026 | **Baseline:** `RULES_TEMPLATE.md` (`c0ba358`) | **Prior Round:** `SL001` (`c49bcb8`)
+**Status:** VERIFIED (Independent Audit Passed · December 2026) | **Track:** Track 7 — Sleep, Circadian Health & OSA | **Date:** Dec 21, 2026 | **Baseline:** `RULES_TEMPLATE.md` (`c0ba358`) | **Prior Round:** `SL001` (`27c24fe`)
 
 ## Executive Summary
 
-Extending `SL001` (`c49bcb8`), `SL002` evaluates late-2025/2026 primary peer-reviewed studies and official regulatory releases on: (1) **Korea/East Asia dCBT-I, NHIS CPAP retention, and hypnotic deprescribing**, (2) **DORA vs. Z-drug/BZD safety, tapering, and cost-effectiveness**, and (3) **`SURMOUNT-OSA` secondaries and ongoing CVOT status**.
+Extending `SL001` (`27c24fe`), `SL002` evaluates late-2025/2026 primary peer-reviewed studies and official regulatory releases on: (1) **Korea/East Asia dCBT-I, NHIS CPAP retention, and hypnotic deprescribing**, (2) **DORA vs. Z-drug/BZD safety, tapering, and cost-effectiveness**, and (3) **`SURMOUNT-OSA` secondaries and ongoing CVOT status**.
 
 1. **dCBT-I gains sham-controlled and Korean CEA proof (`SL-01`: 87→89, T1).** `WELT-I` (`PMID: 40986751`) resolves `SL001`'s blinding caveat via a double-blind decentralized RCT, while `Somzz`'s Markov CEA (`PMID: 41554115`) shows KRW 8,719,727/QALY (below KRW 30M WTP) and societal cost savings.
-2. **Structured deprescribing matures as Korea approves its first DORA (`SL-01b`: 82, T1; `SL-10`: 63→66, T2; `SL-15`: 36, T3).** A Sep 2026 German/Austrian consensus (`PMID: 42535778`) codifies 10–25%/wk BZD/Z-drug tapering with CBT-I (RR 1.68) and overlapping DORA bridges. Korea MFDS approved **lemborexant (Dayvigo®)** on **June 23, 2026** as a controlled psychotropic (`향정신성의약품`), while daridorexant filed an MAA on **March 4, 2026**.
+2. **Structured deprescribing matures as Korea approves its first DORA (`SL-01b`: 82, T1; `SL-10`: 63→66, T2; `SL-15`: 36, T3).** A Sep 2026 German/Austrian consensus (`PMID: 42535778`) codifies 10–25%/wk BZD/Z-drug tapering with CBT-I (RR 1.68) and overlapping BZRA bridging (abstract explicitly names **daridorexant** or eszopiclone). Korea MFDS approved **lemborexant (Dayvigo®)** on **June 23, 2026** as a controlled psychotropic (`향정신성의약품`), while daridorexant filed an MAA on **March 4, 2026**.
 3. **Korea NHIS CPAP retention is 12.2% (`SL-11`: 63→62, T2); `SURMOUNT-OSA` remains surrogate-bound (`SL-08`: 69, T2).** Final Dec 2025 `n=102,564` data (`PMID: 41130143`) confirm low long-term adherence. `Nat Med` (Feb 2026) and `Sleep Med` (Oct 2025) secondaries clarify mediation and PROM gains, while hard CVD outcomes (`SURMOUNT-MMO`, `NCT05556512`) remain pending.
 
 ## Re-Scored Rubric Table (5-Domain 100-Point Scale)
@@ -23,15 +23,15 @@ Weights: **Hard Outcome 30 | Bias Res. 20 | Safety 20 | Cost/Scale 20 | Impact 1
 | SL-11 | Korea NHIS CPAP model (n=102,564 cohort) | 15 | 11 | 18 | 11 | 7 | 62 | T2 | −1 |
 | SL-15 | Chronic BZDs / Z-drugs (zolpidem etc.) | 8 | 9 | 4 | 12 | 3 | 36 | T3 | 0 |
 
-*Unchanged `SL001` items (`SL-02`–`SL-07`, `SL-09`, `SL-12`–`SL-14`) remain verbatim in `SL001` (`c49bcb8`).*
+*Unchanged `SL001` items (`SL-02`–`SL-07`, `SL-09`, `SL-12`–`SL-14`) remain verbatim in `SL001` (`27c24fe`).*
 
 ### Re-Score Rationale vs. `SL001`
 - **`SL-01` (87→89, T1; +2):** `Bias Res. 16→17` (+1) via `WELT-I` (`PMID: 40986751`), a double-blind sham-controlled decentralized RCT (n=68 randomized, 54 analyzed; SE +8.28, *p*=0.04; DBAS −1.03, *p*=0.008; 95% compliance, 82% retention). `Cost/Scale 18→19` (+1) via `Somzz` Markov CEA (`PMID: 41554115`): KRW 8,719,727/QALY and societal cost savings.
-- **`SL-01b` (NEW: 82, T1):** Separates active hypnotic deprescribing from standalone insomnia care. The 2026 German/Austrian consensus (`PMID: 42535778`) rates slow/hyperbolic tapering Level 1a and shows concomitant CBT-I lifts discontinuation success (8 RCTs: RR 1.68, 95% CI 1.19–2.39, *p*=0.003).
+- **`SL-01b` (NEW: 82, T1):** Separates active hypnotic deprescribing from standalone insomnia care. The 2026 German/Austrian consensus (`PMID: 42535778`) rates slow/hyperbolic (`PMC13626306`) tapering Level 1a (`PMC13626306`) and shows concomitant CBT-I lifts discontinuation success (8 RCTs, `PMC13626306`: RR 1.68, 95% CI 1.19–2.39, *p*=0.003, `PMC13626306`).
 - **`SL-08` (69→69, T2; 0):** `PMID: 41540105` and `PMID: 40774158` reinforce intermediate cardiometabolic and PROM benefits, but both derive from Eli Lilly–funded 52-week `NCT05412004` data without hard CVD events, East Asian BMI transferability, or lower cost.
 - **`SL-10` (63→66, T2; +3):** `Hard Outcome 16→17` (+1) for guideline-endorsed BZRA cross-taper bridging and abrupt-stop safety (`PMID: 42535778`). `Cost/Scale 9→10` (+1) and `Impact 7→8` (+1) reflect Korea MFDS approval of Dayvigo® (June 23, 2026) and daridorexant's March 2026 MAA. Capped in T2 by high unsubsidized cost, CYP3A4 limits, psychotropic scheduling (`향정신성의약품`), and no hard-outcome RCTs.
 - **`SL-11` (63→62, T2; −1):** `Bias Res. 10→11` (+1) after final Dec 2025 publication of `PMID: 41130143` (upgraded from Epub). `Cost/Scale 13→11` (−2) because real-world long-term adherence fell to **12.2%** despite universal NHI coverage.
-- **`SL-15` (36→36, T3; 0):** Confirmed T3 deprescribing target; ~25% develop dependence, exceeding the 4-week labeled duration (`PMID: 42535778`), with Korean fracture aOR 1.72 (`PMID: 22880153`).
+- **`SL-15` (36→36, T3; 0):** Confirmed T3 deprescribing target; ~25% develop dependence, exceeding the 4-week labeled duration (`PMID: 42535778`), with Korean zolpidem fracture aOR 1.72 (BZD aOR 1.00, NS) (`PMID: 22880153`).
 
 ## Korea/East Asia Translation: dCBT-I, NHIS CPAP & Regulatory Access
 
@@ -50,7 +50,7 @@ Weights: **Hard Outcome 30 | Bias Res. 20 | Safety 20 | Cost/Scale 20 | Impact 1
 | **Key Safety Risks** | Minimal / none | Somnolence; ≥65 yr/OSA/CYP3A caution | Falls/fractures (KR aOR 1.72); complex behaviors |
 | **Economics** | Dominant (societal) / KRW 8.72M/QALY | CDA-AMC ICER CAD $103,511/QALY vs. quetiapine (`NBK622546`) | Cheap drug, high fracture/ER cost |
 
-**Practice Takeaway:** Anchor chronic insomnia care and BZRA tapering (10–25%/wk; slower hyperbolic taper if ≥2/3 max dose or ≥1 yr) on dCBT-I. Reserve short-term overlapping DORA bridging for failed tapers with rebound, respecting Korea's psychotropic scheduling and face-to-face prescribing mandate.
+**Practice Takeaway:** Anchor chronic insomnia care and BZRA tapering (10–25%/wk; slower hyperbolic (`PMC13626306`) taper if ≥2/3 max dose or ≥1 yr) on dCBT-I. Reserve short-term overlapping BZRA bridging (abstract explicitly names **daridorexant** or eszopiclone) for failed tapers with rebound, respecting Korea's psychotropic scheduling and face-to-face prescribing mandate.
 
 ## `SURMOUNT-OSA` Secondaries & Pending CVOTs
 
@@ -63,7 +63,7 @@ Weights: **Hard Outcome 30 | Bias Res. 20 | Safety 20 | Cost/Scale 20 | Impact 1
 - **L-006 (Sponsor/COI):** `SURMOUNT-OSA` secondaries and `SURMOUNT-MMO` are Eli Lilly–sponsored; `Somzz` CEA includes an AIMNEXT Inc. co-author; `WELT-I` includes a WELT Corp co-author.
 - **L-022 (Surrogates vs. Hard Outcomes):** hsCRP, HOMA-IR, triglycerides, SBP, AHI, and ISI/SE remain intermediate endpoints; no completed mortality/MACE RCTs exist for dCBT-I, DORAs, or tirzepatide-in-OSA.
 - **L-031 (Real-World Benefit):** Korea's 12.2% long-term CPAP adherence highlights a delivery gap beyond NHI subsidies.
-- **L-032 / L-033 (Harms & Generalizability):** `SURMOUNT-OSA` BMI (~38.7–39.1) limits translation to leaner East Asian craniofacial OSA; off-drug rebound and lean-mass loss remain unquantified.
+- **L-033 (Downstream Harms) & Generalizability:** `SURMOUNT-OSA` BMI (~38.7–39.1) limits translation to leaner East Asian craniofacial OSA; off-drug rebound and lean-mass loss remain unquantified.
 
 ## Queue for `SL003+` / `FINAL_SYNTHESIS`
 
@@ -86,4 +86,4 @@ Weights: **Hard Outcome 30 | Bias Res. 20 | Safety 20 | Cost/Scale 20 | Impact 1
 10. Canada's Drug Agency (CDA-AMC). *Pharmacoeconomic Review — Lemborexant (Dayvigo).* [NBK622546](https://www.ncbi.nlm.nih.gov/books/NBK622546/).
 11. Kang DY et al. *J Prev Med Public Health.* 2012;45(4):219–226. [PMID: 22880153](https://pubmed.ncbi.nlm.nih.gov/22880153/) | [DOI: 10.3961/jpmph.2012.45.4.219](https://doi.org/10.3961/jpmph.2012.45.4.219).
 
-`Boundary/Hash Check: SL001=c49bcb8 | RULES_TEMPLATE.md=c0ba358 | Pending/Topline/Epub: SURMOUNT-MMO (NCT05556512, updated 2026-12-08) = pending CVOT; daridorexant KR MFDS MAA (2026-03-04, after Jan 2026 Phase 3 topline) = pending approval; PMID: 41130143 = verified final Dec 2025 (was Epub Oct 2025); PMID: 41554115 USD ICER typo flagged (KRW 8,719,727/QALY authoritative); dCBT-I/DORA mortality RCTs = none completed.`
+`Boundary/Hash Check: SL001=27c24fe | RULES_TEMPLATE.md=c0ba358 | Pending/Topline/Epub: SURMOUNT-MMO (NCT05556512, updated 2026-12-08) = pending CVOT; daridorexant KR MFDS MAA (2026-03-04, after Jan 2026 Phase 3 topline) = pending approval; PMID: 41130143 = verified final Dec 2025 (was Epub Oct 2025); PMID: 41554115 USD ICER typo flagged (KRW 8,719,727/QALY authoritative); dCBT-I/DORA mortality RCTs = none completed.`
