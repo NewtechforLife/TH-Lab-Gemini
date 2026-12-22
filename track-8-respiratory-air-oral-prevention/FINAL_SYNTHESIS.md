@@ -1,6 +1,6 @@
 # Track 8 — `FINAL_SYNTHESIS.md`: Adult Respiratory Vaccines, Air Quality & Oral Prevention
 
-**Status:** Draft — Awaiting Independent Audit | **Date:** December 22, 2026 | **Governance:** `RULES_TEMPLATE.md` (`c0ba358`)  
+**Status:** VERIFIED (Independent Audit Passed · December 2026) | **Date:** December 22, 2026 | **Governance:** `RULES_TEMPLATE.md` (`c0ba358`)  
 **Prior Verified Rounds:** `RV001` ([`a9efc8e`](https://github.com/NewtechforLife/TH-Lab-Gemini/blob/a9efc8e/track-8-respiratory-air-oral-prevention/RV001-landscape-and-master-ledger/report.md), 16 rows) | `RV002` ([`31b2be0`](https://github.com/NewtechforLife/TH-Lab-Gemini/blob/31b2be0/track-8-respiratory-air-oral-prevention/RV002-korea-nip-flu-cea-pcv-and-rsv/report.md), 5 re-scored rows)
 
 > **Scope:** Single-file Track 8 synthesis (`track-8-respiratory-air-oral-prevention/FINAL_SYNTHESIS.md`). No edits to `RV001`, `RV002`, `README.md`, `llms.txt`, or `RULES_TEMPLATE.md`.
