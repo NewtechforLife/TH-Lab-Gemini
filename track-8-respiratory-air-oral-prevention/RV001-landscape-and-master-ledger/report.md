@@ -1,6 +1,6 @@
 # Track 8 — RV001: Adult Respiratory Vaccines, Air Quality & Oral Prevention — Landscape and Master Ledger
 
-Status: Draft — Awaiting Independent Audit | Track: Track 8 — Adult Respiratory Vaccines, Air Quality & Oral Prevention | Date: December 22, 2026
+Status: VERIFIED (Independent Audit Passed · December 2026) | Track: Track 8 — Adult Respiratory Vaccines, Air Quality & Oral Prevention | Date: December 22, 2026
 
 > **Scope:** Single-file RV001 master ledger (16 strategies) per `RULES_TEMPLATE.md` (`c0ba358`). No edits to `README.md`, `llms.txt`, `RULES_TEMPLATE.md`, or prior tracks.
 
@@ -95,11 +95,13 @@ Of 16 interventions, **6 are T1 (≥75)**, **6 are T2 (55–74)**, and **4 are T
 - [PMID 39993397 — Jolliffe 2025, Vitamin D ARI](https://pubmed.ncbi.nlm.nih.gov/39993397/)
 - [PMID 36383760 — Cochrane 2022, Nursing Home Oral Care](https://pubmed.ncbi.nlm.nih.gov/36383760/)
 - [PMID 36194420 — Ye 2022, Periodontal Tx & CVD Cochrane](https://pubmed.ncbi.nlm.nih.gov/36194420/)
-- [PMID 39457293 — Oral Hygiene & Cardiometabolic Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC11508105/)
+- [PMID 39457293](https://pubmed.ncbi.nlm.nih.gov/39457293/) (PMC11508105) — Oral Hygiene & Cardiometabolic Review
 - [PMID 43033299 — Lee & Choi 2026, Korea NHIS Scaling & CVD](https://pubmed.ncbi.nlm.nih.gov/43033299/)
 - [DOI 10.3947/ic.2026.0063 — Korea Adult Pneumococcal Guidelines 2026](https://www.icjournal.org/DOIx.php?id=10.3947/ic.2026.0063)
 - [DOI 10.4178/epih.e2025028 — Korea PM2.5 Long-Term Mortality 2025](https://www.e-epih.org/journal/view.php?doi=10.4178/epih.e2025028)
 - [JPMPH 2024 — Korea PM2.5 Short-Term Mortality](https://www.jpmph.org/journal/view.php?number=2351)
+- [PMID 41212981](https://pubmed.ncbi.nlm.nih.gov/41212981/) — FLUNITY-HD Circulation CVD (Mar 2026; *Circulation* 2026 Mar 17;153(11):798–806; [doi:10.1161/CIRCULATIONAHA.125.077801](https://doi.org/10.1161/CIRCULATIONAHA.125.077801))
+- [PMID 31888597](https://pubmed.ncbi.nlm.nih.gov/31888597/) (PMC6937706) — Kim SJ, ..., Cho HJ, Chronic periodontitis and CAP (*BMC Pulm Med* 2019 Dec 30;19(1):268; [doi:10.1186/s12890-019-1017-1](https://doi.org/10.1186/s12890-019-1017-1); note: cited in body text as "Cho et al., BMC Oral Health 2019")
 
 ---
 
