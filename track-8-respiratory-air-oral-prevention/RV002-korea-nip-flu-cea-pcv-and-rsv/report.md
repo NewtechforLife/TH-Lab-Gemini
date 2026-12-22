@@ -1,6 +1,6 @@
 # Track 8 — RV002: Korea NIP Influenza CEA, PCV21/PCV20 Serotypes & RSV Durability/GBS
 
-**Status:** Draft — Awaiting Independent Audit | **Prior Round:** RV001 (`a9efc8e`, VERIFIED) | **Date:** December 22, 2026  
+**Status:** VERIFIED (Independent Audit Passed · December 2026) | **Prior Round:** RV001 (`a9efc8e`, VERIFIED) | **Date:** December 22, 2026  
 **Path:** `track-8-respiratory-air-oral-prevention/RV002-korea-nip-flu-cea-pcv-and-rsv/report.md`
 
 **Pre-Commit 2-Line Audit Gate:**
@@ -15,7 +15,7 @@ This round deepens the three adult-vaccine policy questions queued by `RV001` (`
 2. **PCV21 vs. PCV20 vs. PCV15+PPSV23:** After MFDS approved PCV21 (`CAPVAXIVE`, Aug 27, 2025), KSID 2026 (`doi:10.3947/ic.2026.0063`) recommends PCV21, PCV20, or sequential PCV15+PPSV23 equally for ≥65 y and high-risk 19–64 y. All three rely on OPA immunogenicity bridging (`L-022`), and PCV21 omits serotype 4, making updated Korean adult IPD surveillance essential.
 3. **RSV Durability & GBS Safety:** `AReSVi-006` 3-season data (`PMID:40245915`) confirm single-dose `Arexvy` efficacy over 3 seasons (62.9%) with waning and no added benefit from Yr-2 revaccination. `Abrysvo` (`RENOIR` 2-season 81.5% for ≥3-sx LRTD) and `JAMA 2025` RWE (`PMC12398767`: 69% same-season vs. 48% prior-season hosp VE; IC 30%, CVD 56%) confirm durability, while `mResvia` shows faster waning and 0.3% RWE share. FDA's Jan 7, 2025 Safety Communication added GBS warnings (`Abrysvo` ~9/M, `Arexvy` ~7/M excess cases in 1–42 d); benefits outweigh risks pending 1.5M/1.9M PMR studies.
 
-**Cross-Track Note (`RV001` Fix):** `RV001` body text's `"Cho et al., BMC Oral Health 2019"` maps to `Han SJ, Bae KH, Lee HJ, Kim SJ, Cho HJ` (*BMC Pulm Med* 2019 Dec 30;19(1):268; `PMID:31888597`; `PMC6937706`; `doi:10.1186/s12890-019-1017-1`).
+**Cross-Track Note (`RV001` Fix):** `RV001` body text's `"Cho et al., BMC Oral Health 2019"` maps to `Kim SJ, Kim K, Choi S, Chang J, Kim SM, Park SM, Cho HJ` (*BMC Pulm Med* 2019 Dec 30;19(1):268; `PMID:31888597`; `PMC6937706`; `doi:10.1186/s12890-019-1017-1`).
 
 ## 1. Enhanced Influenza Vaccines & Korea ≥65 y NIP CEA
 
@@ -32,7 +32,7 @@ Individual-level pooled analysis of `DANFLU-2` (Denmark, 2022–25) and `GALFLU`
 | Any CVD hosp. | 1.15 | 1.24 | 6.6% (1.6–11.4) | 0.010 | `PMID:41212981` |
 | Heart-failure hosp. | 0.11 | 0.15 | 21.3% (7.6–33.0) | 0.003 | `PMID:41212981` |
 
-Primary endpoint showed borderline heterogeneity (`DANFLU-2` 5.9% [−2.1–13.3] vs. `GALFLU` 23.7% [6.6–37.7]; p-interaction=0.055); SAEs were balanced (16,032 vs. 15,857). CVD benefits held irrespective of baseline CVD (p-interaction >0.66). A Dec 2026 *Eur Heart J* HF subgroup analysis (`doi:10.1093/eurheartj/ehag709`) reported NNV=179 (113–449) with HF vs. 801 without HF. **COI (`L-006`):** Sanofi-funded; multiple Sanofi-employee co-authors.
+Primary endpoint showed borderline heterogeneity (`DANFLU-2` 5.9% [−2.1–13.3] vs. `GALFLU` 23.7% [6.6–37.7]; p-interaction=0.055); SAEs were balanced (16,032 vs. 15,857). CVD benefits held irrespective of baseline CVD (p-interaction >0.66). A Dec 2026 *Eur Heart J* HF subgroup analysis ([`doi:10.1093/eurheartj/ehag709`](https://doi.org/10.1093/eurheartj/ehag709)) reported NNV=179 (113–449) with HF vs. 801 without HF. **COI (`L-006`):** Sanofi-funded; multiple Sanofi-employee co-authors.
 
 ### 1.2 Korea-Specific Cost-Effectiveness (NIP Coverage ~82.5–84.3%, Trivalent from 2025–26)
 - **HD-TIV vs. aTIV (`Gong et al., 2026`, *Korean J Clin Pharm* 36(1):30–42):** Static decision tree (payer perspective, 4.5% discount, 2024–25 costs). ≥65 y cardio-respiratory **ICER: KRW 5.42M/QALY**; ≥75 y averted 14,760 hospitalizations at **KRW 1.47M/QALY** (cost-effective up to ~7× aTIV price KRW 30,000). **Caveat (`L-006`):** 3 authors at Sanofi-aventis Korea; no direct HD-TIV vs. aTIV RCT.
@@ -93,12 +93,12 @@ Flags: `L-006`=sponsor/COI; `L-022`=hard outcomes vs. surrogates; `L-031`=real-w
 15. **mResvia ConquerRSV & FDA** — [PMC11574772](https://pmc.ncbi.nlm.nih.gov/articles/PMC11574772/) | [PMC13128023](https://pmc.ncbi.nlm.nih.gov/articles/PMC13128023/) | [FDA MRESVIA](https://www.fda.gov/vaccines-blood-biologics/vaccines/mresvia)
 16. **FDA GBS Safety Communication (Jan 7, 2025)** — [FDA Official Release](https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/fda-requires-guillain-barre-syndrome-gbs-warning-prescribing-information-rsv-vaccines-abrysvo-and)
 17. **CDC Adult RSV Guidance** — [CDC Guidance](https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html)
-18. **Han SJ, Bae KH, Lee HJ, Kim SJ, Cho HJ.** *BMC Pulm Med* 2019;19(1):268. [PMID:31888597](https://pubmed.ncbi.nlm.nih.gov/31888597/) | `doi:10.1186/s12890-019-1017-1` *(RV001 `"Cho et al., BMC Oral Health 2019"` fix)*
+18. **Kim SJ, Kim K, Choi S, Chang J, Kim SM, Park SM, Cho HJ.** *BMC Pulm Med* 2019;19(1):268. [PMID:31888597](https://pubmed.ncbi.nlm.nih.gov/31888597/) | `doi:10.1186/s12890-019-1017-1` *(RV001 `"Cho et al., BMC Oral Health 2019"` fix)*
 
 ## Queue for RV003+ / FINAL_SYNTHESIS
 - **RV003:** Non-industry Korea CEA: HD-TIV vs. aTIV vs. RIV4 using KDCA tender prices and `FLUNITY-HD` HF/CVD rVEs.
 - **RV004:** KDCA 2024–26 adult IPD serotype surveillance (PCV21 vs. PCV20; serotype 4 incidence).
-- **RV005:** FDA GBS PMR readouts (1.5M `Abrysvo` / 1.9M `Arexvy`) and `mResvia` Yr 2–3 RWE.
+- **RV005:** FDA GBS PMR readouts (1.5M `Abrysvo` / 1.9M `Arexvy`) and `mResvia` Yr 2–3 RWE pending (baseline context: `PMC13717415`, single-season 2025–26 VA RWE for mRNA-1345).
 - **FINAL_SYNTHESIS:** Integrate vaccine (`RV-01`–`RV-08`) and environmental/oral (`RV-09`–`RV-16`) interventions post-verification.
 
-**Boundary/Hash Check:** `RV001=a9efc8e | RULES_TEMPLATE.md=c0ba358 | Pending/Topline/Epub: FDA 1.5M Abrysvo & 1.9M Arexvy GBS PMR pending; mResvia Yr 2–3 RWE pending; KDCA 2024–26 adult IPD serotype 4 pending; Gong 2026 (Mar 2026, Sanofi COI); Song 2026 (Sep 2026, Epub Aug 27, 2026); FLUNITY-HD Circulation CVD (Mar 2026, Epub Nov 10, 2025); Eur Heart J HF (Dec 9, 2026, ehag709); FDA MRESVIA BL 125796/127 (Aug 7, 2026).`
+**Boundary/Hash Check:** `RV001=a9efc8e | RULES_TEMPLATE.md=c0ba358 | Pending/Topline/Epub: FDA 1.5M Abrysvo & 1.9M Arexvy GBS PMR pending; mResvia Yr 2–3 RWE pending; KDCA 2024–26 adult IPD serotype 4 pending; Gong 2026 (Mar 2026, Sanofi COI); Song 2026 (Sep 2026, Epub Aug 27, 2026); FLUNITY-HD Circulation CVD (Mar 2026, Epub Nov 10, 2025); Eur Heart J HF (Dec 7, 2026, Vol. 47, Issue 46, pp. 6978–6983; Epub Aug 29, 2026, ehag709); FDA MRESVIA BL 125796/127 (Aug 7, 2026).`
