@@ -2,7 +2,7 @@
 
 **Track:** 9 — Age-Reversal Drug Development | **ID:** `AT011` | **Date:** 2026-12-23
 **Path:** `track-9-age-reversal-drug-development/AT011-cgas-virtual-screening-and-hfoxo3-mrna-optimization/report.md`
-**Status:** Draft — Awaiting Independent Audit (December 2026)
+**Status:** VERIFIED (Independent Audit Passed with Minor Corrections Applied · December 2026)
 **Anchors (read-only):** `AT010` (`8e38a2b`, VERIFIED), `AT009` (`60519da`, VERIFIED), `AT007` (`1f33f38`, VERIFIED)
 **Governance:** `RULES_TEMPLATE.md` (`a13ed6f` — `[H]` cap `Axis 1 ≤54`, T3; Patent/FTO Pre-Check Gate; 1-Strike Fail-Fast)
 
@@ -17,10 +17,10 @@ Mouse `m-cGAS` inhibitors (e.g., RU.521, `IC50 = 0.11 μM`) poorly translate to 
 | PDB | Construct / Method / Res. | Co-Ligand (CCD) | Primary Source | Role |
 |---|---|---|---|---|
 | [`6LRC`](https://www.rcsb.org/structure/6LRC) | *H. sapiens* cGAS CD, X-ray, **1.83 Å** | PF-06928215 (`KHM`, `Kd 200 nM`) | [PMID: 32459092](https://pubmed.ncbi.nlm.nih.gov/32459092/) | Primary docking grid |
-| [`6MJW`](https://doi.org/10.2210/pdb6MJW/pdb) | *H. sapiens* cGAS CD, X-ray, **2.41 Å** | G150 (`JUJ`, cell `IC50 ~0.6 μM`) | [PMID: 31113940](https://pubmed.ncbi.nlm.nih.gov/31113940/) | Cross-docking receptor |
-| [`6MJU`](https://doi.org/10.2210/pdb6MJU/pdb) | *H. sapiens* cGAS CD, X-ray | G140 | [PMID: 31113940](https://pubmed.ncbi.nlm.nih.gov/31113940/) | Ensemble conformer |
+| [`6MJW`](https://doi.org/10.2210/pdb6MJW/pdb) | *H. sapiens* cGAS CD (`K427E/K428E`), X-ray, **2.41 Å** | G150 (`JUJ`, cell `IC50 ~0.6 μM`) | [PMID: 31113940](https://pubmed.ncbi.nlm.nih.gov/31113940/) | Cross-docking receptor *(revert E427K/E428K)* |
+| [`6MJU`](https://doi.org/10.2210/pdb6MJU/pdb) | *H. sapiens* cGAS CD (`K427E/K428E`), X-ray, **2.45 Å** | G108 (`JUM`) | [PMID: 31113940](https://pubmed.ncbi.nlm.nih.gov/31113940/) | Ensemble conformer *(revert E427K/E428K)* |
 | [`6LRL`](https://www.rcsb.org/structure/6LRL) | *H. sapiens* cGAS CD, X-ray, **2.65 Å** | S2 (`ER9`, bis-triazole) | [PMID: 32459092](https://pubmed.ncbi.nlm.nih.gov/32459092/) | Excluded control |
-| [`8SI0`](https://www.rcsb.org/structure/8SI0) | *H. sapiens* cGAS + cGAMP (2024) | `2′,3′-cGAMP` | [PDB: 8SI0](https://www.rcsb.org/structure/8SI0) | Product geometry check |
+| [`8SI0`](https://www.rcsb.org/structure/8SI0) | *H. sapiens* cGAS CD, X-ray, **2.70 Å** | `2′,3′-cGAMP` (`1SY`) | [PMID: 38740774](https://pubmed.ncbi.nlm.nih.gov/38740774/) | Product geometry check |
 | [`4LEV`](https://www.rcsb.org/structure/4lev) | *H. sapiens* cGAS apo, X-ray, **1.95 Å** | Apo | [PDB: 4LEV](https://www.rcsb.org/structure/4lev) | Flexibility control |
 
 ### 1.2 Virtual Screening & Docking Cascade
@@ -38,7 +38,7 @@ Mouse `m-cGAS` inhibitors (e.g., RU.521, `IC50 = 0.11 μM`) poorly translate to 
 | [`US12404261B2`](https://patents.google.com/patent/US12404261B2/en) | Novartis AG | **Granted `B2`** (2025-09-02) | **Active** (exp. `2041-12-20`) | 1,2,4-triazoles, oxazoles, piperidines, morpholines, spiro rings |
 | [`WO2024099907A1`](https://patents.google.com/patent/WO2024099907A1/en) | Boehringer Ingelheim Int. GmbH | `WO` + nat. phases (US grant `12,815,665` Dec 1, 2026) | PCT Ceased; nat. **Pending / US Granted** | Cyclic benzimidazole cGAS inhibitors |
 | [`WO2024137752A1`](https://patents.google.com/patent/WO2024137752A1/en) | Eli Lilly and Co | `WO` + `US18/390,364` / `JP` | PCT Ceased; `US`/`JP` **Active**; `EP`/`KR`/`CN`/`AU`/`CA` Pending | Azepino[4,5-b]indolone cGAS inhibitors |
-| [`WO2020186027A1`](https://patents.google.com/patent/WO2020186027A1/en) | Prior-art filing | `WO` (2020-03-12) | `CA`/`CN` **Pending** | Tri-cyclyl N-heterocycles |
+| [`WO2020186027A1`](https://patents.google.com/patent/WO2020186027A1/en) | Daisuke Tomita (Individual) | `WO` (2020-03-12) | `CA`/`CN` **Pending** | Tri-cyclyl N-heterocycles |
 
 **FTO Label:** **Provisional Design-Around Target** (NOT `Clean`/`Open` until exact SMILES are cleared).
 
@@ -67,9 +67,9 @@ Mouse `m-cGAS` inhibitors (e.g., RU.521, `IC50 = 0.11 μM`) poorly translate to 
 
 | Patent / Pub. | Exact Assignee | Form | Status | Scope & Implication |
 |---|---|---|---|---|
-| [`US10913768B2`](https://patents.google.com/patent/US10913768B2/en) | TriLink Biotechnologies, Inc. | **Granted `B2`** (2021-02-09) | **Active** (exp. `2036-09-20`) | `CleanCap` trinucleotide Cap-1 — commercial license required |
+| [`US10913768B2`](https://patents.google.com/patent/US10913768B2/en) | Trilink Biotechnologies LLC | **Granted `B2`** (2021-02-09) | **Active** (exp. `2036-09-20`) | `CleanCap` trinucleotide Cap-1 — commercial license required |
 | [`US8278036B2`](https://patents.google.com/patent/US8278036B2/en) | Trustees of Univ. of Pennsylvania | **Granted `B2`** (2012-10-02) | **Active** (adj. exp. `2027-05-24`) | Modified nucleosides (`Ψ`/`m1Ψ`); check continuations |
-| [`US10703789B2`](https://patents.google.com/patent/US10703789B2/en) | Moderna Therapeutics, Inc. | **Granted `B2`** | **Active** *(verify USPTO exp.)* | Modified polynucleotides / UTRs — avoid vaccine UTRs |
+| [`US10703789B2`](https://patents.google.com/patent/US10703789B2/en) | ModernaTx, Inc. (f/k/a Moderna Therapeutics, Inc.) | **Granted `B2`** | **Active** (ant. exp. 2033-03-09) | Modified polynucleotides for secreted proteins (LNP/N1mΨ platform; FOXO3 is intracellular, avoid claimed UTRs) |
 | `US12409207B2` *(AT010)* | President & Fellows of Harvard College | **Granted `B2`** (2025-09-09) | **Active** | OSK reprogramming (`KLF4`/`SOX2` excluded) |
 | `WO2023215857A2` *(AT010)* | Pending nat. phases | `WO` pub | PCT Ceased; watch nat. phases | `FOXO3` watch-list |
 
@@ -98,7 +98,7 @@ Mouse `m-cGAS` inhibitors (e.g., RU.521, `IC50 = 0.11 μM`) poorly translate to 
 | `S2` | 2. `h/m-cGAS` Enzymatic + SPR | `IC50 <10 μM` (lead `<1`), `≥80%` washout | Covalent/irreversible or DNA binder | `4–6 wk` / `$25–50k` |
 | `S2` | 3. PBMC + Orthogonality | `EC50 <5 μM`, `SI ≥10×`, `≥70%` poly(I:C) | `STING`/`TBK1`/`OAS1` off-target | `4–6 wk` / `$30–60k` |
 | `O1` | 1. CDS + `NiLoT`/Cellulose IVT | `≥90%` intact, `dsRNA` drop `≥60–80%` | High residual `dsRNA` / low yield | `3–5 wk` / `$15–30k` |
-| `O1` | 2. iPSC-RGC Kinetics/Safety | Peak 12–36 h, `≤10%` D5–7, PRRs `≤2×`, 0 ddPCR | `BIM/FasL` spike or cytotoxicity | `4–6 wk` / `$35–70k` |
+| `O1` | 2. iPSC-RGC Kinetics/Safety | Peak 12–36 h, `≤10%` D5–7, PRRs `≤2×`, 0 ddPCR genomic integration (≤LOD) | `BIM/FasL` spike or cytotoxicity | `4–6 wk` / `$35–70k` |
 | `O1` | 3. Mito / Stress Rescue | Sig. JC-1/Seahorse/survival vs. scramble | No rescue (test `LIN28A` backup) | `4–6 wk` / `$25–50k` |
 
 ## Verified Primary Sources
@@ -106,7 +106,7 @@ Mouse `m-cGAS` inhibitors (e.g., RU.521, `IC50 = 0.11 μM`) poorly translate to 
 - **cGAS / PDB:** Lama et al. 2019 *Nat. Commun.* 10:2261 [PMID: 31113940](https://pubmed.ncbi.nlm.nih.gov/31113940/) ([`6MJW`](https://doi.org/10.2210/pdb6MJW/pdb), [`6MJU`](https://doi.org/10.2210/pdb6MJU/pdb)); Zhao et al. 2020 *J. Chem. Inf. Model.* 60:3265 [PMID: 32459092](https://pubmed.ncbi.nlm.nih.gov/32459092/) ([DOI](https://doi.org/10.1021/acs.jcim.0c00171), [`6LRC`](https://www.rcsb.org/structure/6LRC), [`6LRL`](https://www.rcsb.org/structure/6LRL)); Wu & Sohn 2024 [`8SI0`](https://www.rcsb.org/structure/8SI0); Li et al. 2013 [`4LEV`](https://www.rcsb.org/structure/4lev).
 - **mRNA / UTR / dsRNA:** Zhang et al. 2023 *Nature* 621:396 [PMID: 37130545](https://pubmed.ncbi.nlm.nih.gov/37130545/) ([DOI](https://doi.org/10.1038/s41586-023-06127-z)); Lewis & Xie et al. 2025 *Mol. Cell* [PMID: 39706187](https://pubmed.ncbi.nlm.nih.gov/39706187/) ([DOI](https://doi.org/10.1016/j.molcel.2024.11.030), Epub 2024-12-19); Dousis et al. 2023 *Nat. Biotechnol.* 41:560 [PMID: 36357718](https://pubmed.ncbi.nlm.nih.gov/36357718/) ([DOI](https://doi.org/10.1038/s41587-022-01525-6)); Baiersdörfer et al. 2019 *Mol. Ther. Nucleic Acids* 15:26 [PMID: 30933724](https://pubmed.ncbi.nlm.nih.gov/30933724/) ([DOI](https://doi.org/10.1016/j.omtn.2019.02.018)); `NiLoT` 2026 *NAR* [PMID: 41538313](https://pubmed.ncbi.nlm.nih.gov/41538313/) ([PMC12805894](https://pmc.ncbi.nlm.nih.gov/articles/PMC12805894/)); Retinal delivery [PMC12351706](https://pmc.ncbi.nlm.nih.gov/articles/PMC12351706/); Innate immunity [PMC9641982](https://pmc.ncbi.nlm.nih.gov/articles/PMC9641982/).
 - **`FOXO3`:** RefSeq [`NM_001455.4`](https://www.ncbi.nlm.nih.gov/clinvar/RCV004394403/); Regulation [PMC4160528](https://pmc.ncbi.nlm.nih.gov/articles/PMC4160528/), [PMC86685](https://pmc.ncbi.nlm.nih.gov/articles/PMC86685/), [PMC3407083](https://pmc.ncbi.nlm.nih.gov/articles/PMC3407083/).
-- **Google Patents:** [`US12404261B2`](https://patents.google.com/patent/US12404261B2/en), [`WO2024099907A1`](https://patents.google.com/patent/WO2024099907A1/en), [`WO2024137752A1`](https://patents.google.com/patent/WO2024137752A1/en), [`WO2020186027A1`](https://patents.google.com/patent/WO2020186027A1/en), [`US10913768B2`](https://patents.google.com/patent/US10913768B2/en), [`US8278036B2`](https://patents.google.com/patent/US8278036B2/en), [`US10703789B2`](https://patents.google.com/patent/US10703789B2/en).
+- **Google Patents:** [`US12404261B2`](https://patents.google.com/patent/US12404261B2/en), [`WO2024099907A1`](https://patents.google.com/patent/WO2024099907A1/en), [`WO2024137752A1`](https://patents.google.com/patent/WO2024137752A1/en), [`WO2020186027A1`](https://patents.google.com/patent/WO2020186027A1/en), [`US10913768B2`](https://patents.google.com/patent/US10913768B2/en), [`US8278036B2`](https://patents.google.com/patent/US8278036B2/en), [`US10703789B2`](https://patents.google.com/patent/US10703789B2/en); **USPTO Official Gazette:** [`US12815665B2`](https://patentsgazette.uspto.gov/week48/OG/html/1553-1/US12815665-20261201.html).
 
 ## Queue for `AT012+` / `FINAL_SYNTHESIS`
 
@@ -114,4 +114,4 @@ Mouse `m-cGAS` inhibitors (e.g., RU.521, `IC50 = 0.11 μM`) poorly translate to 
 - `AT012`: SMILES enumeration of 5 non-excluded `h-cGAS` scaffolds + Tanimoto distance vs. cited patents; `LinearDesign` vs. `mRNA-GPT` `hFOXO3` CDS benchmarking; ILM-penetrant ocular LNP design & `hLIN28A` backup.
 - Batch-update `README.md`, `llms.txt`, and status banners only at track close.
 
-**Ledger & Boundary Check Line:** Referenced commits: `AT010=8e38a2b`, `AT009=60519da`, `AT007=1f33f38`, `RULES_TEMPLATE.md=a13ed6f`. Pending/topline/Epub/time-sensitive items: `WO2024099907A1` nat. phases pending & BI US grant `12,815,665` (Dec 1, 2026, verify USPTO); `WO2024137752A1` (`EP`/`KR`/`CN`/`AU`/`CA` pending); `US8278036B2` adj. exp. `2027-05-24`; `US10703789B2` exact exp. pending USPTO check; `WO2023215857A2` nat. phases pending; `PMID: 39706187` (Epub 2024-12-19 / Issue 2025-01-16); all `[Est]` budgets/timelines and `[H]` candidate metrics unvalidated pending Stage 0 wet-lab execution.
+**Ledger & Boundary Check Line:** Referenced commits: `AT011=fd51713`, `AT010=8e38a2b`, `AT009=60519da`, `AT007=1f33f38`, `RULES_TEMPLATE.md=a13ed6f`. Pending/topline/Epub/time-sensitive items: `WO2024099907A1` nat. phases pending & BI US grant [`US12815665B2`](https://patentsgazette.uspto.gov/week48/OG/html/1553-1/US12815665-20261201.html) (USPTO-verified grant (Dec 1, 2026)); `WO2024137752A1` (`EP`/`KR`/`CN`/`AU`/`CA` pending); `US8278036B2` adj. exp. `2027-05-24`; `US10703789B2` ant. exp. `2033-03-09`; `WO2023215857A2` nat. phases pending; `PMID: 39706187` (Epub 2024-12-19 / Issue 2025-01-16); all `[Est]` budgets/timelines and `[H]` candidate metrics unvalidated pending Stage 0 wet-lab execution.
