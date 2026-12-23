@@ -2,14 +2,14 @@
 
 **Status:** VERIFIED (Independent Audit Passed with Minor Corrections Applied · December 2026)  
 **Date:** December 23, 2026 | **Governance:** `RULES_TEMPLATE.md` (`c0ba358`)  
-**Prior Foundations:** Track 3 (`3d98b34`) · `AT001` (`d532447`) · `AT002` (`0dc823c`)  
+**Prior Foundations:** Track 3 (`3d98b34`) · `AT001` (`d532447`) · `AT002` (`284735a`)  
 **Tags:** `[B]` Verified biological/clinical fact (primary literature/trial) · `[H]` Unvalidated design hypothesis
 
 ---
 
 ## 1. Executive Framing & Dual-Axis Methodology
 
-`AT002` (`0dc823c`) established two paper-stage de novo candidates: **`TH-REV-01`** (transient gated intravitreal OSK LNP-modRNA) and **`TH-REV-02`** (non-genetic dual-node mTORC1 + senolytic/humoral reset). Under the single Track 9 maturity rubric, both scored **T3** (`51` and `54`) because paper designs carry zero wet-lab data. That single axis conflated *lack of clinical evidence* with *mechanistic efficacy ceiling*.
+`AT002` (`284735a`) established two paper-stage de novo candidates: **`TH-REV-01`** (transient gated intravitreal OSK LNP-modRNA) and **`TH-REV-02`** (non-genetic dual-node mTORC1 + senolytic/humoral reset). Under the single Track 9 maturity rubric, both scored **T3** (`51` and `54`) because paper designs carry zero wet-lab data. That single axis conflated *lack of clinical evidence* with *mechanistic efficacy ceiling*.
 
 This report introduces the **User-Approved Dual-Axis Framework (Dec 23, 2026)**:
 
@@ -133,4 +133,4 @@ For `AT004+`, reweight Axis 2 to **`Effect Size (30) | Durability & Eff./Dose (2
 
 ---
 
-**Boundary/Hash Check Line:** `RULES_TEMPLATE.md=c0ba358` · `Track 3=3d98b34` · `AT001=d532447` (note: `AT002` header referenced pre-audit `a6f4efe`) · `AT002=0dc823c` · Pending/topline/Epub/preprint: `ER-100` Oct 8, 2026 Eyecelerator conference readout (non-peer-reviewed topline); `MF-300` `NCT07921420` (not yet recruiting); `EVERLAST` `NCT05835999` (completed Jul 2026, full peer-reviewed results pending); `AV078` `NCT07680322` (Ph2 recruiting); `PMID:41203992` (Nov 2025 Epub/early access); all `TH-REV-01/02 v2` upgrades tagged `[H]`.
+**Boundary/Hash Check Line:** `RULES_TEMPLATE.md=c0ba358` · `Track 3=3d98b34` · `AT001=d532447` (note: `AT002` header referenced pre-audit `a6f4efe`) · `AT002=284735a` · Pending/topline/Epub/preprint: `ER-100` Oct 8, 2026 Eyecelerator conference readout (non-peer-reviewed topline); `MF-300` `NCT07921420` (not yet recruiting); `EVERLAST` `NCT05835999` (completed Jul 2026, full peer-reviewed results pending); `AV078` `NCT07680322` (Ph2 recruiting); `PMID:41203992` (Nov 2025 Epub/early access); all `TH-REV-01/02 v2` upgrades tagged `[H]`.
