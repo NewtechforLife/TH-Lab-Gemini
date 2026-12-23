@@ -1,6 +1,6 @@
 # Track 9 — AT008: FTO Design-Around Architectures — Non-OSK Reprogramming, Orthogonal Switches & Non-Klotho Rejuvenation (`TH-REV-01 v5` & `TH-REV-02 v5`)
 
-**Status:** Revisions Applied — Pending Final Independent Re-Audit | **Date:** 2026-12-23  
+**Status:** VERIFIED (Independent Final Re-Audit Passed · December 2026) | **Date:** 2026-12-23
 **Path:** `track-9-age-reversal-drug-development/AT008-fto-design-around-non-osk-and-orthogonal-switches/report.md`  
 **Disclaimer (Non-Legal Advice):** *Factual R&D and public patent-whitespace mapping only—not legal advice or a formal FTO opinion. Commercial/clinical execution requires licensed patent counsel.*  
 **Bias & Evidence (`L-006`/`L-022`/`L-033`):** Primary sources only; preprints explicitly flagged; negative/safety data included. `[H]` = hard-evidenced baseline; `[G]` = conditional post-Stage-0-gate target.  
