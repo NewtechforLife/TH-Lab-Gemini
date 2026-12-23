@@ -1,6 +1,6 @@
 # Track 9 — AT003: Dual-Axis Benchmarking & v2 Efficacy Upgrades
 
-**Status:** Draft — Awaiting Independent Audit  
+**Status:** VERIFIED (Independent Audit Passed with Minor Corrections Applied · December 2026)  
 **Date:** December 23, 2026 | **Governance:** `RULES_TEMPLATE.md` (`c0ba358`)  
 **Prior Foundations:** Track 3 (`3d98b34`) · `AT001` (`d532447`) · `AT002` (`0dc823c`)  
 **Tags:** `[B]` Verified biological/clinical fact (primary literature/trial) · `[H]` Unvalidated design hypothesis
@@ -36,7 +36,7 @@ This report introduces the **User-Approved Dual-Axis Framework (Dec 23, 2026)**:
 | Rank | Candidate | Effect Size (30) | Durability & Eff./Dose (20) | Delivery & Pen. (20) | Ther. Index & Safety (20) | Delta vs. BiC & CMC (10) | Total (100) | Δ vs. Leader |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | 1 | **ER-100** (`NCT07290244`) | 24 | 17 | 13 | 14 | 8 | **76** | 0 |
-| 2 | **TH-REV-01 v2** (`[H]`) | 17 | 13 | 14 | 16 | 6 | **66** | -10 |
+| 2 | **TH-REV-01 v2** (`[H]`) | 17 | 13 | 11 | 16 | 6 | **63** | -13 |
 | 3 | **Turn Bio** (eTurna / ERA) | 16 | 9 | 11 | 15 | 6 | **57** | -19 |
 | 4 | **TH-REV-01 v1** (`AT002`) | 17 | 7 | 9 | 14 | 6 | **53** | -23 |
 
@@ -84,17 +84,17 @@ This report introduces the **User-Approved Dual-Axis Framework (Dec 23, 2026)**:
 
 ## 4. Primary-Literature v2 Efficacy Upgrades
 
-### 4.1 `TH-REV-01 v2` — Durable, ILM-Penetrating, Retinal-De-Targeted OSK (`53 → 66`, `+13`)
+### 4.1 `TH-REV-01 v2` — Durable, ILM-Penetrating, Retinal-De-Targeted OSK (`53 → 63`, `+10`)
 
-* **RNA Durability Engine (closes Gap #1: `7 → 13`):** Replace bare N1mΨ modRNA with **A7 stability-enhanced base-modified linear mRNA**, which achieved substantially higher protein levels than circular RNA and **sustained expression >2 weeks** in mouse liver while preserving simple manufacturing (`PMID:41203992`, *Nat Biotechnol* Nov 2025 `[B]`). High-purity IRES-driven **circRNA** (`PMC12389747 [B]`; purity/dsRNA control required, `PMC13108351 [B]`) serves as the backup architecture; **self-amplifying RNA (saRNA)** is *deprioritized* for retina due to dsRNA/MDA5/PKR innate toxicity (`PMC13108351 [B]`), even with N1mΨ-RdRp optimization (`PMC12362096 [B]`). Target cadence shifts to `1–2` pulses with `≥4–6 wk` washout `[H]`.
-* **ILM Traversal & RGC Penetration (closes Gap #2: `9 → 14`):** Upgrade generic LNP to **peptide-guided LNPs** capable of bypassing RPE/Müller restriction to transfect neural retina in rodents and NHPs (`PMC9833661`, *Sci Adv* 2023 `[B]`), referencing lipid-composition optimization post-ILM barrier modulation (`PMID:41116066`, *Drug Deliv Transl Res* Jun 2026 `[B]`; enzymatic ILM disruption remains strictly a last-resort comparator due to structural retinal risk `[B]`).
-* **Dual-Layer miRNA De-Targeting & OSK Stoichiometry:** Keep `miR-122` (`PMC11758401 [B]`) + `miR-142` solely for systemic escape, and add **retinal-layer 3′-UTR de-targeting** (`miR-204` / `miR-124` differential silencing paradigms established in retina, `PMC4873559 [B]`; Müller-glia/RPE exclusion validated experimentally in Stage 1 `[H]`). Calibrate **OSK stoichiometry & timing** to avoid pluripotency drift and preserve cell identity (`PMC7752134 [B]`, `PMC12839720 [B]`).
+* **RNA Durability Engine (closes Gap #1: `7 → 13`):** Replace bare N1mΨ modRNA with **A7 stability-enhanced base-modified linear mRNA**, which achieved substantially higher protein levels than circular RNA and **sustained expression >2 weeks** in mouse liver while preserving simple manufacturing (`PMID:41203992`, *Nat Biotechnol* Nov 2025 `[B]`); however, this `>2 wk` durability was demonstrated in mouse liver and remains untested in *in vivo* retina/RGCs, preserving ocular durability as an unvalidated `[H]` extrapolation. High-purity IRES-driven **circRNA** (`PMC12389747 [B]`; purity/dsRNA control required, `PMC13108351 [B]`) serves as the backup architecture; **self-amplifying RNA (saRNA)** is *deprioritized* for retina due to dsRNA/MDA5/PKR innate toxicity (`PMC13108351 [B]`), even with N1mΨ-RdRp optimization (`PMC12362096 [B]`). Target cadence shifts to `1–2` pulses with `≥4–6 wk` washout `[H]`.
+* **ILM Traversal & RGC Penetration (closes Gap #2: `9 → 11`):** Upgrade generic LNP to **peptide-guided LNPs**, explicitly noting that `PMC9833661` (MH42/MH50 peptide-LNPs, *Sci Adv* 2023 `[B]`) used **subretinal injection** targeting PR/Müller/RPE and did **not** demonstrate human/NHP inner limiting membrane (ILM) penetration via intravitreal (IVT) injection. Reference lipid-composition optimization post-ILM barrier modulation (`PMID:41116066`, *Drug Deliv Transl Res* Jun 2026 `[B]`; enzymatic ILM disruption remains strictly a last-resort comparator due to structural retinal risk `[B]`). Delivery & Penetration is conservatively downgraded from `14` to `11` (`TH-REV-01 v2` Axis 2 Total: `66 → 63`) until IVT ILM traversal is demonstrated in NHPs.
+* **Dual-Layer miRNA De-Targeting & OSK Stoichiometry:** Keep `miR-122` (`PMC11758401 [B]`) + `miR-142` solely for systemic escape. For retinal-layer 3′-UTR de-targeting, **do NOT copy `miR-124` or `miR-204` sites** from AAV photoreceptor/RPE cassettes (`PMC4873559 [B]`): `miR-124` is neuron-enriched (low in Müller glia) and `miR-204` is also expressed in adult GCL, so copying those sites risks silencing target RGCs. Instead, treat retinal de-targeting as a **Stage 1 design constraint** requiring **RGC-absent miRNA site selection via single-cell retinal miRNA profiling** `[H]`. Calibrate **OSK stoichiometry & timing** to avoid pluripotency drift and preserve cell identity (`PMC7752134 [B]`, `PMC12839720 [B]`).
 * **`iCasp9` Removed from Core Payload (`Ther. Index: 14 → 16`):** Eliminates irreversible post-mitotic RGC apoptosis risk and extra RNA payload burden; safety rests on finite non-integrating RNA decay, washout gating, and 12-month ocular onco surveillance `[H]`.
 
 ### 4.2 `TH-REV-02 v2` — PK-Anchored Dual-Node Rejuvenation (`58 → 66`, `+8`)
 
 * **Node A — Selective mTORC1 Pulse Anchor:** Retain intermittent **mTORC1-selective inhibition** (class ref: `AV078` `NCT07680322` / weekly everolimus `NCT05835999 [B]`), balancing autophagy induction against chronic mTORC2 metabolic impairment and immune/repair suppression (`PMC12226543 [B]`, `PMC13522638 [B]`).
-* **Node B-2A — Hit-and-Run Platelet-Sparing PROTAC:** Anchor intermittent senescence clearance to the first-in-human `DT2216` PK/PD benchmark: **`0.4 mg/kg` IV BIW** RP2D achieved rapid, sustained leukocyte BCL-xL degradation with transient, self-resolving Cycle-1 thrombocytopenia (`PMID:41225624`, Nov 2025 `[B]`). For fibrotic airway/COPD aging, retain the `PZ15227` CRBN-recruiting lung-regeneration benchmark (`PMC13078126`, *Aging Cell* Apr 2026 `[B]`). Add a **≥14–21 day drug-free washout** between Node A and Node B to minimize overlapping cytopenia/hepatotoxicity `[H]`.
+* **Node B-2A — Hit-and-Run Platelet-Sparing PROTAC:** Anchor intermittent senescence clearance to the first-in-human `DT2216` PK/PD benchmark: **`0.4 mg/kg` IV BIW** RP2D (a relapsed/refractory solid-tumor dose) achieved rapid, sustained leukocyte BCL-xL degradation with transient, self-resolving Cycle-1 thrombocytopenia (including possible grade 4 events; `PMID:41225624`, Nov 2025 `[B]`), requiring wider platelet-safety spacing for chronic aging use (cf. `L-033` in `AT002/report.md`). For fibrotic airway/COPD aging, retain the `PZ15227` CRBN-recruiting lung-regeneration benchmark (`PMC13078126`, *Aging Cell* Apr 2026 `[B]`). Add a **≥14–21 day drug-free washout** between Node A and Node B to minimize overlapping cytopenia/hepatotoxicity `[H]`.
 * **Node B-2B — Long-Acting `sKL/KL1` (Replaces Native Unmodified Protein):** Preserve the NHP-validated **U-shaped low-dose window** (`10 µg/kg` effective vs. `20–30 µg/kg` non-effective in macaques, `PMID:37400721 [B]`) and adopt **long-acting protein engineering (e.g., Fc/albumin fusion or sustained-release depot)** to overcome renal clearance while preserving CNS-axis signaling (`PMC10501899`, `PMC10773073 [B]`). `PF4`/`CXCR3` remains an exploratory secondary readout (`PMID:37587343`, `PMID:37587147 [B]`).
 
 ---
@@ -106,7 +106,7 @@ This report introduces the **User-Approved Dual-Axis Framework (Dec 23, 2026)**:
 | **1. Double-counted Safety** | Safety carries `20%` in Axis 1 *and* `20%` in Axis 2 (`Therapeutic Index`). | Rewards conservative low-potency drugs twice; slightly compresses `ER-100` vs. paper designs. |
 | **2. CMC Conflated with Delta** | `Delta vs. Best-in-Class & CMC (10)` blends biological differentiation with COGS/manufacturing. | Penalizes high-COGS biologics (`α-Klotho`) despite NHP efficacy breakthrough. |
 | **3. Missing PD/Biomarker Bridge** | No dedicated weight for validated cross-species pharmacodynamic biomarkers. | Fails to distinguish drugs with clean target-engagement assays (e.g., `DT2216` BCL-xL PBMC, `ER-100` pERG) from blind empirical shots. |
-| **4. `[H]` Paper vs. Clinical Mixing** | `[H]` designs sit in the same Axis 2 ranking as Ph2 assets despite conservative caps. | Requires explicit `[H]` tagging to prevent readers from equating `TH-REV-01 v2 (66)` with `α-Klotho (68)`. |
+| **4. `[H]` Paper vs. Clinical Mixing** | `[H]` designs sit in the same Axis 2 ranking as Ph2 assets despite conservative caps. | Requires explicit `[H]` tagging to prevent readers from equating `TH-REV-01 v2 (63)` with `α-Klotho (68)`. |
 
 **Recommendation — `Tweak for AT004+` (keep `30/20/20/20/10` frozen for AT003 backward compatibility):**  
 For `AT004+`, reweight Axis 2 to **`Effect Size (30) | Durability & Eff./Dose (20) | Delivery & Penetration (20) | Therapeutic Index (15) | Translational PD Bridge (10) | Delta vs. BiC (5)`**, moving CMC/COGS strictly to Axis 1 (`Cost/Scale`).
@@ -115,7 +115,7 @@ For `AT004+`, reweight Axis 2 to **`Effect Size (30) | Durability & Eff./Dose (2
 
 ## 6. Queue for AT004+
 
-1. **In vitro / ex vivo validation protocol for `TH-REV-01 v2`:** Head-to-head A7-linear vs. circRNA OSK expression half-life and `miR-204`/`miR-124` 3′-UTR silencing fold-change in human iPSC-derived RGCs vs. RPE/Müller glia.
+1. **In vitro / ex vivo validation protocol for `TH-REV-01 v2`:** Head-to-head A7-linear vs. circRNA OSK expression half-life and single-cell retinal miRNA profiling to identify RGC-absent 3′-UTR de-targeting sites (avoiding `miR-124`/`miR-204`) validated by silencing fold-change in human iPSC-derived RGCs vs. RPE/Müller glia.
 2. **Formal FTO & patent landscape:** Check peptide-LNP ocular delivery, A7 mRNA enhancer, and `sKL` Fc-fusion claims vs. Turn Bio/Daewoong, Life Bio `ER-100`, and Epirium `MF-300`.
 3. **PK/PD modeling for `TH-REV-02 v2`:** Simulate staggered washout scheduling (`mTORC1` → `DT2216`/`PZ15227` → `sKL-Fc`) to quantify peak platelet nadir and U-shaped Klotho Cmax bounds before any combo IND-enabling tox.
 
