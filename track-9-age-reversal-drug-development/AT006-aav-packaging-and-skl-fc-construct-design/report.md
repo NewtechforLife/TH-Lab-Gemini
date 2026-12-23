@@ -2,12 +2,12 @@
 
 - **Track:** Track 9 -- Age Reversal Drug Development (`TH-Lab-Gemini`)
 - **Path:** `track-9-age-reversal-drug-development/AT006-aav-packaging-and-skl-fc-construct-design/report.md`
-- **Status:** Draft -- Awaiting Independent Audit
+- **Status:** VERIFIED (Independent Audit Passed with Minor Corrections Applied · December 2026)
 - **Method:** Verified NCBI RefSeq / CCDS / UniProtKB coordinates and Python-verified arithmetic (`RULES_TEMPLATE.md=c0ba358`, 1-Strike Fail-Fast). Unvalidated engineering hypotheses are tagged `[H]`. No fabricated affinity or half-life claims.
 
 ## Executive Summary & Go/No-Go Verdicts
 
-1. **`TH-REV-01 v4` (Inducible Single-AAV OSK) -- NO-GO for Single-AAV; GO for Dual-AAV (`C1`) / Non-Viral RNA Pivot:** Canonical `ITR-hNrn1-PEC1-miniXon2G-OSK-WPRE3-bGH-ITR` spans **5,726 bp** (`KLF4` iso1) or **5,624 bp** (`KLF4` iso2), exceeding the **4,700 bp** reliable packaging ceiling by **+924 to +1,026 bp**. Even maximally stripped (`hSyn`, no `WPRE`, `49 bp` spA, no `GSG`, `130 bp` ITRs), it measures **4,867 bp** (**+167 bp** over 4.7 kb), inside the high-truncation / low-full-capsid zone. Dual-AAV split (`V1: O-P2A-S = 4,142 bp`; `V2: K iso2 = 3,482 bp`) retains full `hNrn1-PEC1`, `miniXon2G`, `WPRE3`, `bGH`, and `145 bp` ITRs, mirroring Life Biosciences' **`ER-100`** dual-vector AAV2 Tet-On design.
+1. **`TH-REV-01 v4` (Inducible Single-AAV OSK) -- NO-GO for Single-AAV; GO for Dual-AAV (`C1`) / Non-Viral RNA Pivot:** Canonical `ITR-hNrn1-PEC1-miniXon2G-OSK-WPRE3-bGH-ITR` spans **5,744 bp** (`KLF4` iso1) or **5,642 bp** (`KLF4` iso2), exceeding the **4,700 bp** reliable packaging ceiling by **+942 to +1,044 bp**. Even maximally stripped (`hSyn`, no `WPRE`, `49 bp` spA, no `GSG`, `130 bp` ITRs), it measures **4,867 bp** (**+167 bp** over 4.7 kb), inside the high-truncation / low-full-capsid zone. Dual-AAV split (`V1: O-P2A-S = 4,142 bp`; `V2: K iso2 = 3,482 bp`) retains full `hNrn1-PEC1`, `miniXon2G`, `WPRE3`, `bGH`, and `145 bp` ITRs, mirroring Life Biosciences' **`ER-100`** dual-vector AAV2 Tet-On design.
 2. **`TH-REV-02 v4` (`sKL`/`KL1` Fc-Fusion) -- Lead Recommendation `[H]`:** **`hKL1 (Q9UEF7 aa 34-506)-(G4S)3-IgG1-LALA-LS Fc`** (~715 aa mono / ~78.7 kDa, **~157.3 kDa** dimer unglycosylated) is selected over full ectodomain `sKL` (`aa 34-981`, ~261.8 kDa dimer unglycosylated). Removing `KL2` (`aa 515-953`) abrogates canonical `FGF23-FGFR1c` coreceptor signaling and hypophosphatemia risk while improving CHO yield and SC viscosity for a target **Q2W-Q4W** PK window (`AT005` `3.5-6x` baseline inverted-U target `[H]`).
 
 ## Part 1 -- `TH-REV-01 v4` Exact AAV Packaging Budget (`ITR-to-ITR <= 4.7 kb`)
@@ -35,10 +35,10 @@
 
 | Design | Cassette (ITR-to-ITR) | Total bp | vs 4.7kb | vs 4.9kb | Verdict |
 |---|---|---:|---:|---:|---|
-| **A1** | `ITR(145)-hNrn1-PEC1-miniXon2G(GSG)-OSK(iso1)-WPRE3-bGH-sp(12)-ITR(145)` | **5,726** | **+1,026** | **+826** | FAIL |
-| **A2** | `ITR(145)-hNrn1-PEC1-miniXon2G(GSG)-OSK(iso2)-WPRE3-bGH-sp(12)-ITR(145)` | **5,624** | **+924** | **+724** | FAIL |
-| **A3** | `ITR(145)-hNrn1-PEC1-miniXon2G(GSG)-OSK(iso2)-[no WPRE]-bGH-sp(12)-ITR(145)` | **5,377** | **+677** | **+477** | FAIL |
-| **A4** | `ITR(145)-hSyn(468)-miniXon2G(GSG)-OSK(iso2)-WPRE3-SV40(135)-sp(12)-ITR(145)` | **5,245** | **+545** | **+345** | FAIL |
+| **A1** | `ITR(145)-hNrn1-PEC1-miniXon2G(GSG)-OSK(iso1)-WPRE3-bGH-sp(12)-ITR(145)` | **5,744** | **+1,044** | **+844** | FAIL |
+| **A2** | `ITR(145)-hNrn1-PEC1-miniXon2G(GSG)-OSK(iso2)-WPRE3-bGH-sp(12)-ITR(145)` | **5,642** | **+942** | **+742** | FAIL |
+| **A3** | `ITR(145)-hNrn1-PEC1-miniXon2G(GSG)-OSK(iso2)-[no WPRE]-bGH-sp(12)-ITR(145)` | **5,395** | **+695** | **+495** | FAIL |
+| **A4** | `ITR(145)-hSyn(468)-miniXon2G(GSG)-OSK(iso2)-WPRE3-SV40(135)-sp(12)-ITR(145)` | **5,263** | **+563** | **+363** | FAIL |
 | **B1** | `ITR(145)-hNrn1-PEC1-miniXon2G(noGSG)-OSK(iso2,noGSG)-spA(49)-sp(6)-ITR(145)` | **5,186** | **+486** | **+286** | FAIL |
 | **B2** | `ITR(145)-hSyn(468)-miniXon2G(noGSG)-OSK(iso2,noGSG)-spA(49)-sp(6)-ITR(145)` | **4,897** | **+197** | **-3** | NO-GO |
 | **B3** | `ITR(130)-hSyn(468)-miniXon2G(noGSG)-OSK(iso2,noGSG)-spA(49)-sp(6)-ITR(130)` | **4,867** | **+167** | **-33** | NO-GO |
@@ -52,11 +52,11 @@
 ### 1.3 Construct Schematics
 
 ```text
-[Design A2 -- FAIL: 5,624 bp (+924 bp over 4.7 kb)]
-+------+----------+-------------+------+-----+-----+-----+------+-----+-----+------+
-|ITR145|hNrn1-PEC1|miniXon2G(GSG| OCT4 | P2A | SOX2| T2A | KLF4 |WPRE3| bGH |ITR145|
-|145bp |  757bp   |    511bp    |1080nt| 57nt|951nt| 54nt|1440nt|247bp|225bp|145bp |
-+------+----------+-------------+------+-----+-----+-----+------+-----+-----+------+
+[Design A2 -- FAIL: 5,642 bp (+942 bp over 4.7 kb)]
++------+----------+--------------+------+-------+-----+-------+------+-----+-----+------+------+
+|ITR145|hNrn1-PEC1|miniXon2G(GSG)| OCT4 |GSG-P2A|SOX2 |GSG-T2A| KLF4 |WPRE3| bGH |sp(12)|ITR145|
+|145bp |  757bp   |    511bp     |1080nt|  66nt |951nt|  63nt |1440nt|247bp|225bp| 12bp |145bp |
++------+----------+--------------+------+-------+-----+-------+------+-----+-----+------+------+
 
 [Design C1a -- Dual-AAV Vector 1 -- PASS: 4,142 bp (-558 bp headroom)]
 +------+----------+--------------+------+-------+---------+-----+-----+------+
@@ -105,6 +105,9 @@ Canonical **Isoform 1** (`Q9UEF7-1` / `NM_004795.4` / `NP_004786.2` / `CCDS9347.
 | Mass w/ IgG1-Fc (unglyco) | **~715 aa** (~78.7 kDa mono / **~157.3 kDa** dimer) | **~1,190 aa** (~130.9 kDa mono / **~261.8 kDa** dimer) |
 | CMC / SC viscosity `[H]` | Lower aggregation, higher titer, better injectability | High MW (~262 kDa+), elevated viscosity risk |
 
+**KL1-Only vs. Full-Length sKL Efficacy Caveat:** Recombinant KL1 alone enhanced cognition in mice at 10 ug/kg s.c. (Gupta S et al., *J Neurosci* 2022;42(19):4016-4025; `PMC9097772`), whereas NHP cognitive enhancement used the rhesus KL **full ectodomain**, NOT KL1-only (Castner SA et al., *Nat Aging* 2023;3(8):931-937; `PMC10432271`). Whether `hKL1-Fc` retains NHP/human cognitive potency (and inverted-U dynamics as a dimeric Fc fusion) remains an unproven `[H]` hypothesis.
+
+
 ### 2.3 Fc-Fusion & Half-Life Extension Options `[H]`
 
 ```text
@@ -129,7 +132,7 @@ Canonical **Isoform 1** (`Q9UEF7-1` / `NM_004795.4` / `NP_004786.2` / `CCDS9347.
 
 - **Axis 1 (Cost/Scale & CMC):** Preserves `AT005=f5815f2` baselines. Dual-AAV (`C1`) doubles upstream lots vs. single-AAV (unfeasible >4.7 kb) but rescues full-capsid % and yield. `KL1`-Fc (~157 kDa) simplifies CHO/SC CMC vs. `sKL`-Fc (~262 kDa).
 - **Axis 2 (Safety/Translation):** Dual-AAV preserves `miniXon2G` safety gating; `KL1`-only eliminates systemic FGF23/phosphate-wasting toxicity `[H]`.
-- **`L-006`/`L-022`/`L-033`:** Primary DB coordinates + Python math (`L-006`); unvalidated PK/efficacy flagged `[H]` (`L-022`); `Draft -- Awaiting Independent Audit` (`L-033`).
+- **`L-006`/`L-022`/`L-033`:** Primary DB coordinates + Python math (`L-006`); unvalidated PK/efficacy flagged `[H]` (`L-022`); `VERIFIED (Independent Audit Passed with Minor Corrections Applied · December 2026)` (`L-033`).
 - **Queue for `AT007+`:** (1) `C1a/C1b` co-transduction stoichiometry (`1:1` vs `2:1`) and `miniXon2G` leakiness assay in human iPSC-RGCs; (2) `KL1`-Fc vs `sKL`-Fc FGFR1c/FGF23 p-ERK silence + cynomolgus SC PK; (3) `circRNA-LNP` backup optimization.
 
 ## Verified Primary Sources
@@ -148,5 +151,7 @@ Canonical **Isoform 1** (`Q9UEF7-1` / `NM_004795.4` / `NP_004786.2` / `CCDS9347.
 - [Antibody Fc Engineering (`PMC12239809`)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12239809/)
 - [IgG1/IgG4 S228P Viscosity & YTE/LS (`PMC11262234`)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11262234/)
 - [R&D Systems Human Klotho (`aa 34-981`, `5334-KL`)](https://www.bio-techne.com/p/proteins-enzymes/recombinant-human-klotho-aa-34-981-protein-cf_5334-kl)
+- [Gupta S et al., *J Neurosci* 2022;42(19):4016-4025 (`doi:10.1523/JNEUROSCI.2458-21.2022`; `PMID:35428698` / `PMC9097772`) -- recombinant KL1 alone enhanced cognition in mice (10 ug/kg s.c.)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9097772/)
+- [Castner SA et al., *Nat Aging* 2023;3(8):931-937 (`doi:10.1038/s43587-023-00441-x`; `PMID:37400721` / `PMC10432271`) -- NHP cognitive enhancement used rhesus KL full ectodomain, NOT KL1-only](https://pmc.ncbi.nlm.nih.gov/articles/PMC10432271/)
 
-**Boundary / Hash Check:** `RULES_TEMPLATE.md=c0ba358`, `Track 3=3d98b34`, `AT001=d532447`, `AT002=284735a`, `AT003=baca73b`, `AT004=8b7b242`, `AT005=f5815f2`
+**Boundary / Hash Check:** `RULES_TEMPLATE.md=c0ba358`, `Track 3=3d98b34`, `AT001=d532447`, `AT002=284735a`, `AT003=baca73b`, `AT004=8b7b242`, `AT005=f5815f2`, `AT006=9adda2e`
