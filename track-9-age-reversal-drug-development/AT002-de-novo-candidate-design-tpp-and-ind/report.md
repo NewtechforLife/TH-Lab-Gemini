@@ -1,14 +1,14 @@
 # Track 9 — AT002: De Novo Age-Reversal Candidate Design, TPP & IND Roadmap
 
 - **Status:** VERIFIED (Independent Audit Passed with Minor Corrections Applied · December 2026)
-- **Prior Round:** `AT001 (a6f4efe)` | **Track 3:** `3d98b34` | **Governance:** `RULES_TEMPLATE.md (c0ba358)`
+- **Prior Round:** `AT001 (d532447)` | **Track 3:** `3d98b34` | **Governance:** `RULES_TEMPLATE.md (c0ba358)`
 - **Date:** December 23, 2026
 - **Scope:** Rational de novo drug-design specification for two IND-translatable preclinical concepts (`TH-REV-01`, `TH-REV-02`). Research reference only; not medical advice.
 - **Epistemic Rule:** *Verified Primary Biology* (`[B]`) cites peer-reviewed papers or official registries only. Architectures, pulse schedules, synergies, and Go/No-Go gates are **Novel Rational Design Hypotheses** (`[H]`, zero candidate-specific wet-lab data; no fabricated numbers or fake patents).
 
 ## 1. Design Rationale & Solutions to AT001's 5 Bottlenecks
 
-Per `AT001 (a6f4efe)`, zero human-proven Tier 1 systemic age-reversal drugs exist (`T1: 0 | T2: 8 | T3: 7`). `AT002` engineers two complementary candidates directly resolving `AT001`'s five translational bottlenecks:
+Per `AT001 (d532447)`, zero human-proven Tier 1 systemic age-reversal drugs exist (`T1: 0 | T2: 8 | T3: 7`). `AT002` engineers two complementary candidates directly resolving `AT001`'s five translational bottlenecks:
 
 | AT001 Bottleneck | Failure Mode | `TH-REV-01` (Lead: Genetic/LNP) | `TH-REV-02` (Backup: Non-Genetic) |
 |---|---|---|---|
@@ -54,7 +54,7 @@ Non-gene-transfer, lower-COGS fallback minimizing oncogenicity for systemic/non-
 
 ## 4. Explicit 5-Column Design Feasibility Rubric (`30/20/20/20/10 = 100`)
 
-Mirrors `AT001 (a6f4efe)` weights. **Anti-Hype Rule:** `TH-REV-01/02` are scored as **paper-stage designs** (`Functional Reversal` capped at `9–10/30` — zero candidate-specific wet-lab data). Tiers: `T1 (≥75)` | `T2 (55–74)` | `T3 (<55)`.
+Mirrors `AT001 (d532447)` weights. **Anti-Hype Rule:** `TH-REV-01/02` are scored as **paper-stage designs** (`Functional Reversal` capped at `9–10/30` — zero candidate-specific wet-lab data). Tiers: `T1 (≥75)` | `T2 (55–74)` | `T3 (<55)`.
 
 | Candidate / Modality | Class / Stage | Functional/Structural Reversal (30) | Reproducibility & Bias Res. (20) | Safety & Onco-Risk (20) | Delivery/CMC/Scale (20) | IND/FiH Feasibility (10) | Total (100) | Tier |
 |---|---|---:|---:|---:|---:|---:|---:|---|
@@ -96,4 +96,4 @@ Mirrors `AT001 (a6f4efe)` weights. **Anti-Hype Rule:** `TH-REV-01/02` are scored
 - PF4 Review: https://pmc.ncbi.nlm.nih.gov/articles/PMC10773073/ | PF4 *Nature* 2023: https://pubmed.ncbi.nlm.nih.gov/37587343/
 - HanAll Biopharma–Turn Bio licensing agreement (official PR URL): https://www.prnewswire.com/news-releases/hanall-biopharma-signs-licensing-agreement-with-turn-biotechnologies-to-develop-novel-treatments-for-eye-and-ear-diseases-302156468.html | Daewoong eTurna U.S. patent decision (Aug 27, 2026; press report of USPTO decision): https://www.koreaittimes.com/news/articleView.html?idxno=156490 | NewLimit: https://www.newlimit.com/
 
-**Boundary/Hash Check Line:** `AT001=a6f4efe | Track 3=3d98b34 | RULES_TEMPLATE.md=c0ba358 | Unvalidated Hypotheses: TH-REV-01 (no-c-Myc OSK modRNA/LNP + miR-122/142 + iCasp9/AP1903, pulse regimen, RGC efficacy), TH-REV-02 (pulsed mTORC1 + VHL BCL-xL PROTAC or sKL/PF4 synergy, DDI/safety), FTO/IP whitespace | Inherited Pending/Topline/Preprint: NCT07921420 (not yet recruiting), NCT07290244 (n=3 topline, DL2 ongoing), NCT05835999 (results pending), NCT07680322 (recruiting), bioRxiv 10.64898/2026.01.13.699211, PMC13172396/PMC13172526`
+**Boundary/Hash Check Line:** `AT001=d532447 | Track 3=3d98b34 | RULES_TEMPLATE.md=c0ba358 | Unvalidated Hypotheses: TH-REV-01 (no-c-Myc OSK modRNA/LNP + miR-122/142 + iCasp9/AP1903, pulse regimen, RGC efficacy), TH-REV-02 (pulsed mTORC1 + VHL BCL-xL PROTAC or sKL/PF4 synergy, DDI/safety), FTO/IP whitespace | Inherited Pending/Topline/Preprint: NCT07921420 (not yet recruiting), NCT07290244 (n=3 topline, DL2 ongoing), NCT05835999 (results pending), NCT07680322 (recruiting), bioRxiv 10.64898/2026.01.13.699211, PMC13172396/PMC13172526`
