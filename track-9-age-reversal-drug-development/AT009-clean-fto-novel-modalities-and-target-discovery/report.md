@@ -1,9 +1,9 @@
 # AT009 — Clean-FTO Novel Modalities & Target Discovery (Track 9)
 
-**Status:** Draft — Awaiting Independent Audit  
+**Status:** VERIFIED (Independent Audit Passed with Minor Corrections Applied · December 2026)  
 **Path:** `track-9-age-reversal-drug-development/AT009-clean-fto-novel-modalities-and-target-discovery/report.md`  
 **Date:** 2026-12-23  
-**Boundary/Hash Check:** `RULES_TEMPLATE.md=c0ba358`, `Track 3=3d98b34`, `AT001=d532447`, `AT002=284735a`, `AT003=baca73b`, `AT004=8b7b242`, `AT005=f5815f2`, `AT006=099133f`, `AT007=1f33f38`, `AT008=345d65a`  
+**Boundary/Hash Check:** `RULES_TEMPLATE.md=c0ba358`, `Track 3=3d98b34`, `AT001=d532447`, `AT002=284735a`, `AT003=baca73b`, `AT004=8b7b242`, `AT005=f5815f2`, `AT006=099133f`, `AT007=1f33f38`, `AT008=345d65a`, `AT009=2e1513e`  
 **Rubric (`AT004+`):** Axis 1 (`30/20/20/20/10`=100) | Axis 2 (`30/20/20/15/10/5`=100). Paper-stage `[H]` designs are strictly capped at **Axis 1 ≤54 (`T3`)**.
 
 > **Non-Legal-Advice Disclaimer:** Patent references reflect targeted public screening (Google Patents/WIPO/USPTO) and are **not** a formal Freedom-to-Operate (FTO) legal opinion or legal advice. Retain patent counsel before synthesis, vector build, or IND-enabling work.
@@ -48,8 +48,8 @@
 ### 2.2 `AT009-S2 [H]` — Reversible `cGAS-STING` Modulator (Non-`H-151` Scaffold) **[LEAD]**
 - **Evidence:** `Gulen et al.` (*Nature* Aug 2023, `PMID: 37532932`, `PMC10412454`) showed `H-151` STING inhibition in naturally aged mice attenuated peripheral/CNS microglial inflammation, protected neurons, and improved physical/cognitive function.
 - **Safety (`L-033`):** Chronic suppression impairs host antiviral and anti-tumor DNA-sensing immunity; mandates **intermittent/pulsed dosing, reversible PK, and IFN/cGAMP biomarker gating**.
-- **Patents:** Specific scaffolds covered (`US12404261B2` / `US20230085472A1` Novartis cGAS; `EP4608830A1`, `WO2025233174A1` STING antagonists; `WO2020227159A2` citing `H-151`). **No single blocking patent identified in targeted search preventing a distinct reversible non-covalent scaffold** for pulsed inflammaging reset (not a formal FTO opinion).
-- **Score:** Axis 1 `16+9+13+9+5 = 52 (T3)` | Axis 2 `17+17+17+10+8+4 = 73`.
+- **Patents:** Specific scaffolds covered (`US12404261B2` / `US20230085472A1` Novartis cGAS; `EP4608830A1` STING antagonist; `WO2025233174A1` cGAS inhibitor (benzimidazole derivatives) — Boehringer Ingelheim International GmbH; `WO2020227159A2` citing `H-151`). **No single blocking patent identified in targeted search preventing a distinct reversible non-covalent scaffold** for pulsed inflammaging reset (not a formal FTO opinion).
+- **Score:** Axis 1 `16+9+13+9+5 = 52 (T3)` | Axis 2 `17+17+17+10+8+4 = 73`. Note: Gulen et al. (2023) tested covalent **H-151** (not a reversible scaffold), so the `73` Axis 2 score reflects *oral small-molecule CMC tractability* pending in vivo aged-mammal validation of a reversible series.
 
 ### 2.3 `AT009-S3` — `CMA` / `LAMP2A` Activators (`CA` Derivatives)
 - **Evidence:** `Bourdenx et al.` (*Cell* May 2021, `PMID: 33891876`, `PMC8152331`) showed `CA` (RARα antagonist boosting `LAMP2A`) ameliorated proteostasis collapse in two AD mouse models; **no chronological multi-organ lifespan extension proven yet**.
@@ -88,11 +88,11 @@
 | Target / Modality | Patents Identified | Assignee / Licensee | Posture |
 | :--- | :--- | :--- | :--- |
 | `OSK` / `miniXon2` (Base) | `WO2020069373A1`, `WO2026180727A1`, `US12409207B2` | Harvard / Life Bio | **Blocked** |
-| LNP-mRNA / saRNA (`O1`) | `WO2023288285A1`; `US12409207B2` | Various / Harvard | **Switch-Open / Cargo-Bound** |
-| Chem. Reprog. (`O2`) | `WO2025006954A2` (`EP4735120A2`, `KR1020267002634A`) | Harvard University | **Blocked (Method)** |
-| `EZH2` Ocular (`O3`) | `CN115957311B` (no US/EP aging block found*) | CN assignee | **Regionally Open* (Safety Cap)** |
+| LNP-mRNA / saRNA (`O1`) | `WO2023288285A1` (synthetic non-integrative mRNA/RNA vectors); `US12409207B2` | Turn Biotechnologies Inc. (Ceased; US17/812,710 Abandoned) / Harvard | **Switch-Open / Cargo-Bound** |
+| Chem. Reprog. (`O2`) | `WO2025006954A2` (active national-phase filings: `EP4735120A2`, `KR1020267002634A`) | Harvard University | **Blocked (Method)** |
+| `EZH2` Ocular (`O3`) | `CN115957311B` (Claim 1: 4-agent MS combo `AAV-EZH2 + AAV-CNTF + Montelukast + PLX3397`; no US/EP aging block found*) | Affiliated Hospital of Nantong University | **Regionally Open* (Safety Cap)** |
 | Anti-`IL-11` (`S1`) | `US11339216B2`, `WO2018109174`, `WO2021255182A1`, `CN116829583A` | Duke-NUS/BI/VVB; Mabwell→**Calico** | **Heavily Blocked** |
-| `cGAS-STING` (`S2`) | `US12404261B2`, `EP4608830A1`, `WO2025233174A1`, `WO2020227159A2` | Novartis & scaffold owners | **Scaffold-Open** (novel series) |
+| `cGAS-STING` (`S2`) | `US12404261B2`, `EP4608830A1`, `WO2025233174A1` (cGAS inhibitor (benzimidazole derivatives) — Boehringer Ingelheim International GmbH), `WO2020227159A2` (**Ceased/Abandoned**; Flagship Pioneering combination application, not an active H-151 block) | Novartis, Boehringer Ingelheim & scaffold owners | **Scaffold-Open** (novel series) |
 | `CMA` / `LAMP2A` (`S3`) | `US11834424B2` (Formula I, `CA39`/`CA77`) | Albert Einstein / Life Bio | **Encumbered** |
 | `CD38` / `78c` (`S4`) | `US20240131047A1`, `WO2025133367A1` + Mayo/Elysium | Mayo / Elysium / others | **Encumbered** |
 
