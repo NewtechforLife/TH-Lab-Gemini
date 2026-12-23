@@ -1,6 +1,6 @@
 # Track 9 — AT002: De Novo Age-Reversal Candidate Design, TPP & IND Roadmap
 
-- **Status:** Draft — Awaiting Independent Audit
+- **Status:** VERIFIED (Independent Audit Passed with Minor Corrections Applied · December 2026)
 - **Prior Round:** `AT001 (a6f4efe)` | **Track 3:** `3d98b34` | **Governance:** `RULES_TEMPLATE.md (c0ba358)`
 - **Date:** December 23, 2026
 - **Scope:** Rational de novo drug-design specification for two IND-translatable preclinical concepts (`TH-REV-01`, `TH-REV-02`). Research reference only; not medical advice.
@@ -35,8 +35,8 @@ Per `AT001 (a6f4efe)`, zero human-proven Tier 1 systemic age-reversal drugs exis
 | **Candidate / Indication** | `TH-REV-01` — Transient tissue-gated reprogramming `[H]`; **Sub-acute NAION** (primary PoC) & refractory **OAG** (expansion) `[B/H]`. |
 | **MoA** | Sub-pluripotent human **OSK** (*OCT4/SOX2/KLF4*; **no *c-Myc***) restoring youthful epigenetic state via **TET2** without erasing RGC identity (*Lu 2020*; *Sarkar 2020*) `[B]`. |
 | **Payload & Vector** | N1-methylpseudouridine-modified, capped **modRNA** encoding OSK encapsulated in inner-retina-tuned ionizable **LNPs** for intravitreal dosing `[H]`. |
-| **miRNA De-Targeting** | Tandem **3′-UTR `miR-122`** (~5.6× Huh7 hepatic reduction, *PMC11758401* `[B]`) + **`miR-142`** (hematopoietic silencing, *PMC12673502* `[B]`) to block leaked expression `[H]`. |
-| **OFF / Kill-Switch** | Inducible **`iCasp9`** suicide switch triggered by inert dimerizer **AP1903 (rimiducid)** (*PMC4211380*, *PMC7581441* `[B]`) for emergency ablation of aberrant cells `[H]`. |
+| **miRNA De-Targeting** | Tandem **3′-UTR `miR-122`** (~5.6× Huh7 hepatic reduction, *PMC11758401* `[B]`) + **`miR-142`** (hematopoietic silencing; *PMC12673502* is a *review*, Kang et al., *Nat Biomed Eng*, Oct 2025, not primary ocular de-targeting evidence) — strictly **systemic-leakage containment** (hepatic/hematopoietic), NOT intra-retinal RGC specificity. Ocular non-RGC off-target tropism (Müller glia, bipolar/amacrine cells, RPE, trabecular meshwork / anterior segment) remains an open Stage 0/1 experimental gate `[H]`. |
+| **OFF / Kill-Switch** | Inducible **`iCasp9`** suicide switch triggered by inert dimerizer **AP1903 (rimiducid)** (*PMC4211380*, *PMC7581441* `[B]`), repositioned strictly as an *exploratory acute-window backup hypothesis* rather than a core lead-architecture safety guarantee `[H]`. **Biological/safety limitations:** (a) transient modRNA decay (~24–72 h expression per pulse) leaves late-onset dysplastic/teratoma risk unmitigated by `AP1903`; (b) activating `iCasp9` apoptosis inside post-mitotic, non-regenerating RGCs carries irreversible vision-loss risk (plus added payload/innate-immune/CMC burden). Primary risk mitigation prioritizes dose/washout control and Stage 1 12-month onco screening. |
 | **Pulse Regimen** | **1–3 intravitreal micro-doses** (~24–72 h expression per pulse), separated by ≥2–4 wk washout `[H]`; exact mg/cadence TBD empirically in Stages 0–1. |
 | **Hard Endpoints (≤6–12 mo)** | **Primary:** `HVF MD (dB)`, `BCVA (ETDRS)`, `pERG N95`, `OCT RNFL/GCC` — **NOT DNAm clock alone** (`L-022`). **Exploratory:** aqueous cytokines, DNAm, anti-LNP Ab, systemic RNA qPCR. |
 | **Safety Monitoring** | IOP, vitreous haze/inflammation, OCT morphology, visual acuity loss, systemic LFT/CBC, AP1903 rescue protocol availability `[H]`. |
@@ -86,7 +86,7 @@ Mirrors `AT001 (a6f4efe)` weights. **Anti-Hype Rule:** `TH-REV-01/02` are scored
 
 - `NCT07290244` — ER-100 Phase 1: https://clinicaltrials.gov/study/NCT07290244 | Oct 8, 2026 Readout: https://www.lifebiosciences.com/life-biosciences-announces-first-in-human-data-from-ongoing-phase-1-trial-evaluating-er-100-in-optic-neuropathies/
 - Lu et al., *Nature* 2020 (OSK vision): https://pubmed.ncbi.nlm.nih.gov/33268865/ | Sarkar et al., *Nat Commun* 2020 (mRNA reprogramming): https://pubmed.ncbi.nlm.nih.gov/32210226/
-- `miR-122` LNP de-targeting: https://pmc.ncbi.nlm.nih.gov/articles/PMC11758401/ | `miR-122`/`miR-142` LNP: https://pmc.ncbi.nlm.nih.gov/articles/PMC12673502/
+- `miR-122` LNP de-targeting: https://pmc.ncbi.nlm.nih.gov/articles/PMC11758401/ | *Review* (`PMC12673502`, Kang et al., *Nat Biomed Eng*, Oct 2025 — review, not primary ocular de-targeting evidence): https://pmc.ncbi.nlm.nih.gov/articles/PMC12673502/
 - `iCasp9`/AP1903 safety switch: https://pmc.ncbi.nlm.nih.gov/articles/PMC4211380/ | AAVS1-iCASP9 iPSC: https://pmc.ncbi.nlm.nih.gov/articles/PMC7581441/
 - `NCT07921420` (MF-300 Ph2b): https://clinicaltrials.gov/study/NCT07921420 | `NCT07680322` (AV078 Ph2): https://clinicaltrials.gov/study/NCT07680322
 - Rapalogs & `mTORC1`/`mTORC2` (*JCI* 2013): https://www.jci.org/articles/view/64099
@@ -94,6 +94,6 @@ Mirrors `AT001 (a6f4efe)` weights. **Anti-Hype Rule:** `TH-REV-01/02` are scored
 - DT2216 Ph1 (`NCT04886622`): https://pmc.ncbi.nlm.nih.gov/articles/PMC12613848/ | Combo Ph1b: https://clinicaltrials.gov/study/NCT06964009
 - Castner et al., *Nat Aging* 2023 (α-Klotho NHP): https://pubmed.ncbi.nlm.nih.gov/37400721/
 - PF4 Review: https://pmc.ncbi.nlm.nih.gov/articles/PMC10773073/ | PF4 *Nature* 2023: https://pubmed.ncbi.nlm.nih.gov/37587343/
-- Turn Bio/Daewoong ERA (May 2026): https://www.biospectator.com/news/view/28825 | NewLimit: https://www.newlimit.com/
+- HanAll Biopharma–Turn Bio licensing agreement (official PR URL): https://www.prnewswire.com/news-releases/hanall-biopharma-signs-licensing-agreement-with-turn-biotechnologies-to-develop-novel-treatments-for-eye-and-ear-diseases-302156468.html | Daewoong eTurna U.S. patent decision (Aug 27, 2026; press report of USPTO decision): https://www.koreaittimes.com/news/articleView.html?idxno=156490 | NewLimit: https://www.newlimit.com/
 
 **Boundary/Hash Check Line:** `AT001=a6f4efe | Track 3=3d98b34 | RULES_TEMPLATE.md=c0ba358 | Unvalidated Hypotheses: TH-REV-01 (no-c-Myc OSK modRNA/LNP + miR-122/142 + iCasp9/AP1903, pulse regimen, RGC efficacy), TH-REV-02 (pulsed mTORC1 + VHL BCL-xL PROTAC or sKL/PF4 synergy, DDI/safety), FTO/IP whitespace | Inherited Pending/Topline/Preprint: NCT07921420 (not yet recruiting), NCT07290244 (n=3 topline, DL2 ongoing), NCT05835999 (results pending), NCT07680322 (recruiting), bioRxiv 10.64898/2026.01.13.699211, PMC13172396/PMC13172526`
