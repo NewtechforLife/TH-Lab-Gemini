@@ -1,6 +1,6 @@
 # Track 9 — AT001: Age-Reversal New Drug Modality Landscape & Target Candidates
 
-**Status:** Draft — Awaiting Independent Audit  
+**Status:** VERIFIED (Independent Audit Passed with Minor Corrections Applied · December 2026)  
 **Track:** Track 9 — Age-Reversal New Drug Development  
 **Date:** December 23, 2026  
 **Prior Foundation:** Track 3 (`3d98b34`) | Governance: `RULES_TEMPLATE.md` (`c0ba358`)  
@@ -82,7 +82,7 @@ Track 3 (`3d98b34`) established that **zero systemic, human-proven true age-reve
 
 ### 4.5 Stem-Cell, Immune & Mitochondrial/Epigenetic Reset
 - **`MF-300` (15-PGDH inhibitor, 74, T2):** Top Track 3 (`3d98b34`) & `AT001` anchor. Oral inhibitor boosting aged-muscle PGE2/neuromuscular quality. Phase 1 completed Jul 2025 (older-adult update Jan 2026); Phase 2b RCT **`NCT07921420`** (75/200 mg QD × 24 wks, SDOC/SPPB) posted Nov 6, 2026 (*not yet recruiting*). Held at T2 pending human efficacy.
-- **`AV078` / Intermittent Everolimus (69, T2):** Oral mTORC1-selective `AV078` began Phase 2 `RESTOR-1` (`NCT07680322`, TSC epilepsy, Oct 2026; \$55M Series B). `EVERLAST` (`NCT05835999`, n=106 daily 0.5 mg vs weekly 5 mg everolimus) completed Jul 2026, results pending. Actionable reset pharmacology, though evidence leans slowing > reversal (`L-022`).
+- **`AV078` / Intermittent Everolimus (69, T2):** Oral mTORC1-selective `AV078` began Phase 2 `RESTOR-1` (`NCT07680322`, active Phase 2 trial in **TSC refractory epilepsy** — not aging or sarcopenia directly, Oct 2026; \$55M Series B). `EVERLAST` (`NCT05835999`, n=106 daily 0.5 mg vs weekly 5 mg everolimus) completed Jul 2026, results pending. Actionable reset pharmacology, though evidence leans slowing > reversal (`L-022`).
 - **`CASIN` (53, T3):** Murine HSC polarity/lifespan rescue via Cdc42 inhibition, but lacks human PK, marrow selectivity, or IND toxicology (Track 3: 58→52).
 - **`TRIIM` / `TRIIM-XA` (47, T3):** Small uncontrolled pilot (`n=9`, *Aging Cell* 2019) using `rhGH+DHEA+metformin`. Diabetogenic/oncogenic `rhGH/IGF-1` risk (`L-033`), small single-arm design (`L-032`), and epigenetic-clock reliance (`L-022`) require an `rhGH`-free druggable redesign.
 
@@ -108,19 +108,20 @@ Track 3 (`3d98b34`) established that **zero systemic, human-proven true age-reve
 1. [`NCT07290244` — ER-100 Phase 1](https://clinicaltrials.gov/study/NCT07290244) | [Life Biosciences Oct 8, 2026 Readout](https://www.lifebiosciences.com/life-biosciences-announces-first-in-human-data-from-ongoing-phase-1-trial-evaluating-er-100-in-optic-neuropathies/)
 2. [`NCT07921420` — MF-300 Phase 2b](https://clinicaltrials.gov/study/NCT07921420) (posted Nov 6, 2026, not yet recruiting)
 3. [`NCT07680322` — AV078 RESTOR-1 Phase 2](https://clinicaltrials.gov/study/NCT07680322) (recruiting Oct 2026)
-4. [`NCT05835999` — EVERLAST ICF/Mirror](https://cdn.clinicaltrials.gov/large-docs/99/NCT05835999/ICF_000.pdf) (completed Jul 2026, no results posted)
+4. [`NCT05835999` — EVERLAST Registry](https://clinicaltrials.gov/study/NCT05835999) (completed Jul 2026, no results posted)
 5. `DT2216` Ph1 (`NCT04886622`), *J Hematol Oncol* Nov 2025: [PMC12613848](https://pmc.ncbi.nlm.nih.gov/articles/PMC12613848/) | Combo: [`NCT06964009`](https://clinicaltrials.gov/study/NCT06964009)
 6. `PZ15227` COPD, *Aging Cell* Apr 2026: [PMC13078126](https://pmc.ncbi.nlm.nih.gov/articles/PMC13078126/)
 7. `uPAR` CAR-T, *Nat Aging* 2024: [PMC10950785](https://pmc.ncbi.nlm.nih.gov/articles/PMC10950785/) | In-vivo CAR-T (2026): [PMC12857126](https://pmc.ncbi.nlm.nih.gov/articles/PMC12857126/)
 8. `GLS1`, *Science* 2021: [PMID: 33446552](https://pubmed.ncbi.nlm.nih.gov/33446552/) | 2026 Replication failure: [PMC13172396](https://pmc.ncbi.nlm.nih.gov/articles/PMC13172396/) | Rebuttal: [PMC13172526](https://pmc.ncbi.nlm.nih.gov/articles/PMC13172526/)
 9. `D+Q` SToMP-AD Ph1, *Nat Med* 2023: [PMC10875739](https://pmc.ncbi.nlm.nih.gov/articles/PMC10875739/)
-10. `α-Klotho` NHP (*Nat Aging* 2023, cited in *GeroScience* 2024): [PMC11336011](https://pmc.ncbi.nlm.nih.gov/articles/PMC11336011/)
+10. `α-Klotho` NHP (Castner et al., *Nat Aging* 2023): [PMID:37400721](https://pubmed.ncbi.nlm.nih.gov/37400721/)
 11. `PF4`, *Nature* 2023: [PMID: 37587343](https://pubmed.ncbi.nlm.nih.gov/37587343/) | 2026 Review: [Front Immunol](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1883921/full)
 12. `TIMP2`, *Nature* 2017: [PMID: 28424512](https://pubmed.ncbi.nlm.nih.gov/28424512/) | Engineered EVs, *Aging Cell* Jul 2026: [PMC13290663](https://pmc.ncbi.nlm.nih.gov/articles/PMC13290663/)
 13. Reprogramming: [Ocampo *Cell* 2016](https://pubmed.ncbi.nlm.nih.gov/27984723/) | [Guan *Nature* 2022](https://pubmed.ncbi.nlm.nih.gov/35418683/) | [Yang *Aging* 2023](https://pubmed.ncbi.nlm.nih.gov/37437248/) | [2c Preprint Jan 2026](https://www.biorxiv.org/content/10.64898/2026.01.13.699211.full)
 14. `CASIN` HSC (Dec 2025): [PMC12926863](https://pmc.ncbi.nlm.nih.gov/articles/PMC12926863/) | `TRIIM`, *Aging Cell* 2019: [PMID: 31496122](https://pubmed.ncbi.nlm.nih.gov/31496122/)
 15. Corporate Disclosures (`L-006`): [NewLimit Oct 2026](https://blog.newlimit.com/p/2026-summer) | [Retro Pipeline](https://www.retro.bio/pipeline)
-
+16. Daewoong eTurna U.S. Patent Decision (Aug 27, 2026, press report): [Korea IT Times](https://www.koreaittimes.com/news/articleView.html?idxno=156490)
+17. HanAll Biopharma–Turn Bio Licensing Agreement (official PR URL): [PR Newswire](https://www.prnewswire.com/news-releases/hanall-biopharma-signs-licensing-agreement-with-turn-biotechnologies-to-develop-novel-treatments-for-eye-and-ear-diseases-302156468.html)
 ---
 
 **Boundary/Hash Check Line:** `Track 3=3d98b34 | RULES_TEMPLATE.md=c0ba358 | Pending/Topline/Preprint: NCT07921420 (MF-300 Ph2b, posted Nov 2026, not yet recruiting), NCT07290244 (ER-100 n=3 Oct 2026 topline, DL2 ongoing), NCT05835999 (EVERLAST completed Jul 2026, results pending), NCT07680322 (AV078 RESTOR-1 recruiting Oct 2026), NewLimit liver Ph1 (2027 planned), RTR242 (no public readout), bioRxiv 10.64898/2026.01.13.699211 (2c preprint), PMC13172396/PMC13172526 (GLS1 dispute), Turn Bio/HanAll/Daewoong eTurna patent (Aug 2026, preclinical)`
