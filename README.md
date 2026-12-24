@@ -7,7 +7,7 @@
 > **License & Disclaimer:** Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Preclinical and literature evidence synthesis for research reference only — not medical advice.
 
 > **Research Phase Status: COMPLETE (Projects 001–012 · 54/54 Scored Candidates · `L-001`–`L-034`, v2.0)**  
-> **ALL 8 TRACKS COMPLETE · VERIFIED** — Track 1 Deceleration ([`research/FINAL_SYNTHESIS.md`](research/FINAL_SYNTHESIS.md), 54/54) · Track 2 Dementia Prevention ([`track-2-dementia-prevention/FINAL_SYNTHESIS.md`](track-2-dementia-prevention/FINAL_SYNTHESIS.md), 18/18) · Track 3 True Age Reversal ([`track-3-true-age-reversal/FINAL_SYNTHESIS.md`](track-3-true-age-reversal/FINAL_SYNTHESIS.md), R001–R005) · Track 4 Cancer Prevention & Screening ([`track-4-cancer-prevention-and-screening/FINAL_SYNTHESIS.md`](track-4-cancer-prevention-and-screening/FINAL_SYNTHESIS.md), 26 consolidated, C001–C004) · Track 5 Sarcopenia, Osteoporosis & Falls ([`track-5-sarcopenia-osteoporosis-and-falls/FINAL_SYNTHESIS.md`](track-5-sarcopenia-osteoporosis-and-falls/FINAL_SYNTHESIS.md), 22 consolidated, S001–S002)
+> **ALL 9 TRACKS COMPLETE · VERIFIED** — Track 1 Deceleration ([`research/FINAL_SYNTHESIS.md`](research/FINAL_SYNTHESIS.md), 54/54) · Track 2 Dementia Prevention ([`track-2-dementia-prevention/FINAL_SYNTHESIS.md`](track-2-dementia-prevention/FINAL_SYNTHESIS.md), 18/18) · Track 3 True Age Reversal ([`track-3-true-age-reversal/FINAL_SYNTHESIS.md`](track-3-true-age-reversal/FINAL_SYNTHESIS.md), R001–R005) · Track 4 Cancer Prevention & Screening ([`track-4-cancer-prevention-and-screening/FINAL_SYNTHESIS.md`](track-4-cancer-prevention-and-screening/FINAL_SYNTHESIS.md), 26 consolidated, C001–C004) · Track 5 Sarcopenia, Osteoporosis & Falls ([`track-5-sarcopenia-osteoporosis-and-falls/FINAL_SYNTHESIS.md`](track-5-sarcopenia-osteoporosis-and-falls/FINAL_SYNTHESIS.md), 22 consolidated, S001–S002)
 > > **★ Capstone Synthesis & Validation Blueprint:** **[`research/FINAL_SYNTHESIS.md`](research/FINAL_SYNTHESIS.md)** — Definitive 54-candidate tiered portfolio breakdown, orthogonal combination hypotheses, methodology evolution summary, limitations, and accredited wet-lab reference blueprint (no external lab outreach performed per `L-010`; no NotebookLM storage).
 
 Open, self-improving research repository for computational and literature-based gerotherapeutic candidate discovery. Our long-term goal was to systematically examine all plausible anti-aging / gerotherapeutic candidates, accumulate methodological lessons after every cycle, and arrive at a rigorously defended conclusion on which candidates deliver the highest real-world benefit to humanity—ahead of accredited external wet-lab validation.
@@ -88,6 +88,11 @@ Applying the falsification-first rules (`L-001`–`L-034`, anchored on `L-006`, 
 - [`RV001` Landscape & Master Ledger](track-8-respiratory-air-oral-prevention/RV001-landscape-and-master-ledger/report.md) (`a9efc8e`) — **Verified**
 - [`RV002` Korea NIP Flu, CEA, PCV & RSV](track-8-respiratory-air-oral-prevention/RV002-korea-nip-flu-cea-pcv-and-rsv/report.md) (`31b2be0`) — **Verified**
 - **Open Post-2026 Watch Items:** FDA 1.5M Abrysvo & 1.9M Arexvy GBS PMRs, `mResvia` Yr 2–3 RWE, KDCA 2024–26 adult IPD serotype 4.
+## Track 9 — Age-Reversal New Drug Development (COMPLETE · VERIFIED — AT001–AT011)
+- **[`FINAL_SYNTHESIS.md` — Track 9 Final Synthesis (Dec 2026)](track-9-age-reversal-drug-development/FINAL_SYNTHESIS.md)** — **VERIFIED**
+- **Directory:** [`track-9-age-reversal-drug-development/`](track-9-age-reversal-drug-development/) (covering `AT001`–`AT011`)
+- **Core Leads:** `AT010-S2 [H]` (`54 T3 / 75`) and `AT010-O1 [H]` (`52 T3 / 72`)
+- **FTO Note:** Preliminary patent/FTO literature review for research reference only — not legal advice.
 ## Evolving Methodology Framework (`methodology/`)
 
 Every research cycle builds directly on these three living governance documents:
