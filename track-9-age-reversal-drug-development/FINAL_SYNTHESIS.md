@@ -101,7 +101,7 @@ All 11 reports are `VERIFIED` on `main` and remain untouched by this synthesis c
 
 - **`AT010-S2 [H]` (`h-cGAS` Virtual Screening Funnel, `[Est]` 4–6 wk):** `10–50M` commercial catalog → 2D/IP novelty filter (excluding Novartis/BI/Lilly/Tomita cores) → pharmacophore (`~500k`) → HTVS `6LRC` (`~50k`) → ensemble SP/XP + Vina/GNINA consensus on `6LRC` + `6MJW` (`~2,000`) → 10–50 ns MD + MM-GBSA (`~100–200`) → procure **50–100 hits across ≥5 distinct cores**.
   - **RCSB PDB Templates:** `6LRC` (1.83 Å, PF-06928215/`KHM`, primary grid), `6MJW` (2.41 Å, G150/`JUJ`, `K427E/K428E` — *revert to WT*), `6MJU` (2.45 Å, G108/`JUM`, `K427E/K428E` — *revert to WT*), `8SI0` (2.70 Å, 2′,3′-cGAMP/`1SY`, product check), `4LEV` (1.95 Å, apo), `6LRL` (2.65 Å, bis-triazole S2/`ER9`, excluded control).
-  - **TPP & Translational Guardrail (`L-006`):** Peripheral oral (`MW 320–450 Da`, `cLogP 1.8–3.3`, `TPSA 75–105 Å²`, `3–5 d ON / 9–11 d OFF`); always counter-screen human vs. mouse cGAS (45 bp vs. 17 bp dsDNA activation trap).
+  - **TPP & Translational Guardrail:** Peripheral oral (`MW 280–480 Da`, `cLogP 1.5–4.0`, `TPSA 75–120 Å²`, `3–5 d ON / 9–11 d OFF` — per `AT011` Section 1.2); always counter-screen human vs. mouse cGAS (45 bp vs. 17 bp dsDNA activation trap).
 - **`AT010-O1 [H]` (`hFOXO3` Linear `N1mΨ` modRNA Optimization):** WT `hFOXO3` (`NM_001455.4`, 2,022 nt CDS / 673 aa; avoids pro-apoptotic `FOXO3-A3`). Joint `LinearDesign` optimization targeting **CAI 0.85–0.92**, **GC ~55–62%**, U-depletion + **100% m1ΨTP**, co-transcriptional **Cap-1**, low-dsRNA T7 / **NiLoT**, **cellulose or RP-HPLC cleanup**, non-proprietary uAUG-free 5′-UTR, and segmented **`A30LA70`** poly(A) tail. Intravitreal LNP/ILM entrapment remains a known delivery risk requiring Stage 0 optimization.
 
 ### 5.2 Stage 0 Go/No-Go Matrix (`[Est]` Budgets & Timelines from `AT011`)
@@ -137,7 +137,7 @@ All 11 reports are `VERIFIED` on `main` and remain untouched by this synthesis c
 
 ## 7. Status & Boundary/Hash Check Line
 
-- **Status:** `Status: Draft Complete — Awaiting Independent Audit (December 2026)`
+- **Status:** `Status: VERIFIED (Independent Audit Passed with Minor Corrections Applied · December 2026)`
 - **Verified Commit Hashes:** `AT001=d532447` · `AT002=284735a` · `AT003=baca73b` · `AT004=8b7b242` · `AT005=f5815f2` · `AT006=099133f` · `AT007=1f33f38` · `AT008=345d65a` · `AT009=60519da` · `AT010=8e38a2b` · `AT011=bf8c6a8` · `Track 3=3d98b34` · `RULES_TEMPLATE.md=cfdd1f2` · `README.md=6749e69` · `llms.txt=3ed14fb` · `CITATION.cff=d61a603`.
 - **Boundary / Time-Sensitive / `[H]` Items:** `WO2023215857A2` pending (EP/JP/US nat. phases, PCT ceased); `WO2024099907A1` nat. phases pending & US grant `US12815665B2` (Dec 1, 2026); `WO2024137752A1` EP/KR/CN/AU/CA pending; `WO2020186027A1` CA/CN pending; `US8278036B2` adj. exp. 2027-05-24 (check continuations); `US10703789B2` ant. exp. 2033-03-09; `PMID: 39706187` (Epub 2024-12-19 / Issue 2025-01-16); all `[Est]` Stage 0 budgets/timelines and `[H]` candidate metrics (`AT010-S2 [H]`, `AT010-O1 [H]`) remain unvalidated pending wet-lab execution.
 - **Scope Integrity:** Single-file commit adding `track-9-age-reversal-drug-development/FINAL_SYNTHESIS.md` only. Zero edits to `AT001`–`AT011`, `README.md`, `llms.txt`, `RULES_TEMPLATE.md`, `CITATION.cff`, or NotebookLM.
