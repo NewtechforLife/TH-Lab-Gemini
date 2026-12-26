@@ -2,7 +2,7 @@
 
 **Repository:** `NewtechforLife/TH-Lab-Gemini` · **Track:** 10 (`track-10-preclinical-cmc-and-ind-readiness/`)  
 **Scope:** Synthesizes verified sub-reports `PC001` (`94efcb4`), `PC002` (`565ff10`), and `PC003` (`04be1e3`), bridging Track 9 leads (`f7a1ea1`) into IND-enabling preclinical/CMC & FIH Phase 1/2a readiness.  
-**Governance:** `RULES_TEMPLATE.md` (`a4dc8c2`, Core + Drug-Discovery Domain Add-On rules) · **Status:** `Draft Complete — Awaiting Independent Audit (December 2026)`
+**Governance:** `RULES_TEMPLATE.md` (`a4dc8c2`, Core + Drug-Discovery Domain Add-On rules) · **Status:** `VERIFIED — Independent Audit PASS (December 2026)`
 
 ---
 
@@ -98,6 +98,6 @@ Guardrails (`RULES_TEMPLATE.md`): `L-006` (sponsor/COI bias check on comparators
 
 ## 7. Status & Boundary/Hash Check Line
 
-- **Status:** `Draft Complete — Awaiting Independent Audit (December 2026)`
+- **Status:** `VERIFIED — Independent Audit PASS (December 2026)`
 - **Verified Commit Hashes (`main`):** `PC001=94efcb4`, `PC002=565ff10`, `PC003=04be1e3`, `Track9_FINAL_SYNTHESIS=f7a1ea1`, `RULES_TEMPLATE.md=a4dc8c2`, `README.md=4f49a37`, `llms.txt=903c515`, `CITATION.cff=d61a603`.
 - **Boundary Items:** **`[H]`** `AT010-S2 [H]` (`54 T3 / 75`), `AT010-O1 [H]` (`52 T3 / 72`), `IC₂₀–IC₃₀` MABEL, `3→10→30 µg` IVT doses, `C_trough ≥ IC90_hPBMC`. **`[Est]`** Stage 0 (`$145–295k`), `PC001` (`S2 $2.4–4.2M` / `O1 $3.0–5.2M`, `14–21 mo`, Stg 2 `$1.0–1.8M`), `PC002` (`$480K–$820K`, `20–28 wk`), `PC003` (`$14.3M–$25.3M`, `36–48 mos`), MRSD (`~58 mg/d` at `SF 10×`, `~19–29 mg/d` at `SF 20–30×`). **`Pending`** `WO2023242827A2` national phases, `US20240300972A1` (OSU `A1`), `WO2025184508A1`, `EMA/CHMP/BWP/82416/2025` draft status, `MF-300` (`NCT07921420` start `2027-01-01`), `ER-100` (`NCT07290244` Ph 1 ongoing). **Audit flags:** `6MJW` resolution (`2.41 Å` in `f7a1ea1` vs. `2.40 Å` in `PC002`/`PC003`); endotoxin harmonization (`USP <1085> ≤0.2 EU/mL` vs. `USP <771> ≤2.0 EU/dose/eye or ≤0.5 EU/mL`); anti-double-count boundary across `PC001`+`PC002` and `PC003` bridge.
