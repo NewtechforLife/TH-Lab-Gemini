@@ -1,6 +1,6 @@
 # Track 10 — PC001: Preclinical ADME/Tox, Ocular LNP-modRNA CMC & IND-Enabling Blueprint
 
-- **Status:** Draft — Awaiting Independent Audit (December 2026)
+- **Status:** VERIFIED (Independent Audit Passed with Minor Corrections Applied · December 2026)
 - **Path:** `track-10-preclinical-cmc-and-ind-readiness/PC001-adme-tox-ocular-lnp-cmc-and-ind-blueprint/report.md`
 - **Mission Anchor (Read-Only):** `Track9_FINAL_SYNTHESIS.md` (`f7a1ea1`, `VERIFIED`); `AT011` (`bf8c6a8`, `VERIFIED`, Stage 0 `$145–295k [Est]`); `AT010` (`8e38a2b`)
 - **Governance:** `RULES_TEMPLATE.md` (`a4dc8c2`, Core & Drug-Discovery Add-On)
@@ -10,7 +10,7 @@
 ## 1. Part 1 — `AT010-S2 [H]` ADME, PK/PD, Tox & GLP Blueprint
 
 ### 1.1 Baseline & Regulatory Framework
-Verbatim from `f7a1ea1`: reversible non-covalent peripheral oral `h-cGAS` inhibitor (`MW 280–480 Da`, `cLogP 1.5–4.0`, `TPSA 75–120 Å²`, **`3–5 d ON / 9–11 d OFF`**; `Axis 1 54 T3 / Axis 2 75` vs. `MF-300` `74 T2 / 77`).
+Verbatim from `f7a1ea1` (`AT010` `8e38a2b` target physchem): reversible non-covalent peripheral oral `h-cGAS` inhibitor (`MW 280–480 Da`, `cLogP 1.5–4.0`, `TPSA 75–120 Å²` `[Est]` target window, **`3–5 d ON / 9–11 d OFF`**; `Axis 1 54 T3 / Axis 2 75` vs. `MF-300` `74 T2 / 77`).
 - **[ICH M3(R2)](https://www.fda.gov/media/71542/download)** & **[Q&A(R2)](https://www.fda.gov/media/82725/download):** 2-species nonclinical safety package (rodent + non-rodent), TK, PPB, and human metabolite ID (>10% total exposure).
 - **[ICH S7A](https://database.ich.org/sites/default/files/S7A_Guideline.pdf) / [S7B](https://database.ich.org/sites/default/files/S7B_Guideline.pdf):** CV/CNS/respiratory core battery; `hERG` (`IKr`) + in vivo QT telemetry.
 - **[ICH S9](https://www.ema.europa.eu/en/scientific-guidelines/ich-s9-non-clinical-evaluation-anticancer-pharmaceuticals):** Non-oncology chronic aging indications do **not** qualify for S9 streamlining (contrast baseline only).
@@ -29,7 +29,7 @@ Pulsed `3–5 d ON / 9–11 d OFF` dosing demands rapid ON-window engagement, cl
 | Metabolite ID | Hepatocytes | Zero unique human metab. `>10%` | ICH M3(R2) compliance |
 
 ### 1.3 Class-Specific Tox, Host-Defense & Species-Selectivity Trap
-- **Species-Selectivity Trap:** **Zhou et al., *Cell* 2018** ([PMID: 30007416](https://pubmed.ncbi.nlm.nih.gov/30007416/), PDB [`6CT9`](https://www.rcsb.org/structure/6ct9), `2.26 Å`, mutated construct) proved **`h-cGAS` requires long `45 bp` dsDNA and fails to activate 2′3′-cGAMP synthesis with `17 bp` dsDNA**, unlike `m-cGAS`. Human-selective inhibitors (**Lama et al., *Nat Commun* 2019**, [PMID: 31113940](https://pubmed.ncbi.nlm.nih.gov/31113940/): `G140`/`G150`, NF-κB/IFNB1 `IC50` `1.36`/`0.90 µM`, `LD50` `>100`/`53.0 µM`) are weak on mouse cGAS. **Required bridge:** humanized `h-cGAS` KI/TG rodent, NHP (cyno) whole-blood/PBMC assay, or ex vivo human donor PBMC dsDNA→cGAMP/IFN-β PD bridge.
+- **Species-Selectivity Trap:** **Zhou et al., *Cell* 2018** ([PMID: 30007416](https://pubmed.ncbi.nlm.nih.gov/30007416/), PDB [`6CT9`](https://www.rcsb.org/structure/6ct9), `2.26 Å`, `2` mutations, ligand `ZN` + `17 bp` synthetic dsDNA) proved **`h-cGAS` requires long `45 bp` dsDNA and fails to activate 2′3′-cGAMP synthesis with `17 bp` dsDNA**, unlike `m-cGAS`. Human-selective inhibitors (**Lama et al., *Nat Commun* 2019**, [PMID: 31113940](https://pubmed.ncbi.nlm.nih.gov/31113940/): `G140`/`G150`, NF-κB/IFNB1 `IC50` `1.36`/`0.90 µM`, `LD50` `>100`/`53.0 µM`) are weak on mouse cGAS. **Required bridge:** humanized `h-cGAS` KI/TG rodent, NHP (cyno) whole-blood/PBMC assay, or ex vivo human donor PBMC dsDNA→cGAMP/IFN-β PD bridge.
 - **Infection Susceptibility:** Suppressing cGAS blunts dsDNA viral/bacterial sensing. Mitigate via pulsed `3–5 d ON / 9–11 d OFF` recovery windows, viral-reactivation monitoring, and intact TLR3/7/8/RIG-I challenge panels.
 - **OFF-Phase IFN Rebound:** Washout of reversible inhibition may trigger transient Type I IFN (`CXCL10`/`IFIT1`/`MX1`) rebound; sample recovery Days 1, 3, 7, and 14 post-final dose.
 - **GLP Repeat-Dose Tox `[Est]`:** **28-day GLP** (rat + cyno/dog, `5 d ON / 9 d OFF × 2 cycles` + 4-wk recovery): `4–6 mo`, **`$1.1–1.8M`** (+ non-GLP DRF `$250–400k`, S7A/S7B `$250–450k`, genotox `$120–200k`). **13-week GLP** (Ph2 chronic support): `7–9 mo`, **`$2.2–3.5M`**.
@@ -43,7 +43,7 @@ Verbatim from `f7a1ea1`: switchless linear `N1mΨ` `hFOXO3` (`NM_001455.4`, 2,02
 - **PEG Shedding / CARPA:** Short-acyl `C14` PEG-DMG sheds faster than `C18` DSPE-PEG (uptake vs. stability trade-off). Pre-existing/induced **anti-PEG IgM/IgG** risks complement (**CARPA**) and ABC effects ([PMC12413056](https://pmc.ncbi.nlm.nih.gov/articles/PMC12413056/); [PMC12330262](https://pmc.ncbi.nlm.nih.gov/articles/PMC12330262/)); evaluate low-mol% PEG-DMG or alternatives (`pSar`/`POEGMA`/`PMOZ`).
 
 ### 2.2 CMC Release Spec & Stability Matrix
-Aligned with [EMA Draft mRNA Guideline (2025)](https://www.ema.europa.eu/en/documents/scientific-guideline/draft-guideline-quality-aspects-mrna-vaccines_en.pdf), [FDA GT CMC Guidance](https://www.fda.gov/media/113760/download), [FDA Endotoxins Q&A / USP `<85>`](https://www.fda.gov/media/83477/download), and [MFDS Guideline (안내서-1217-01, 2022)](https://www.mfds.go.kr/brd/m_1060/view.do?seq=15067).
+Aligned with [EMA Draft mRNA Guideline (2025)](https://www.ema.europa.eu/en/documents/scientific-guideline/draft-guideline-quality-aspects-mrna-vaccines_en.pdf) *(by analogy; formal scope is infectious-disease mRNA vaccines)*, [FDA GT CMC Guidance](https://www.fda.gov/media/113760/download), [FDA Endotoxins Q&A / USP `<85>`](https://www.fda.gov/media/83477/download), and [MFDS Guideline (안내서-1217-01, 2022)](https://www.mfds.go.kr/brd/m_1060/view.do?seq=15067).
 
 | Stage | CQA | Method | Target Spec `[Est]` |
 | :--- | :--- | :--- | :--- |
@@ -56,7 +56,7 @@ Aligned with [EMA Draft mRNA Guideline (2025)](https://www.ema.europa.eu/en/docu
 | DP | Size / PDI | DLS | `60–110 nm`; `PDI ≤0.20` |
 | DP | Encapsulation (EE) | RiboGreen | **`≥85–90%`** |
 | DP | Lipid Content | HPLC-CAD / ELSD | `90–110%` label claim |
-| DP | Endotoxin | LAL / rFC (USP `<85>`/`<86>`) | Intraocular `≤0.2 EU/mL` |
+| DP | Endotoxin | LAL / rFC (USP `<85>`/`<86>`) | Intraocular `≤0.2 EU/mL` *(ref. USP `<1085>` anterior-segment benchmark)* |
 | DP | Sterility | USP `<71>` | No growth |
 | DP | pH / Osmolality | Meter / f.p. | `6.8–7.4`; `270–330 mOsm/kg` |
 | DP | Particulates | Light obsc. / MFI | USP `<789>` ophthalmic |
@@ -94,7 +94,7 @@ Per [FDA Retinal GT Guidance](https://www.fda.gov/media/124641/download), [FDA P
 | Stage 0 (`AT011`) | Both | Virtual screen, modRNA QC | Primary hit / linear `N1mΨ` ORF | `2–4 mo` | `$145–295k` |
 | Stage 1 ADME | S2 | LM, CYP/TDI, `hERG`, `K_p,uu`, hPBMC | `hERG >10 µM`; `ER ≥2.5`; hPBMC active | `4–6 mo` | `$350–600k` |
 | Stage 1 Form. | O1 | Lipid/DOPE/PEG opt., rabbit pilot | `60–110 nm`, `EE ≥85%`, low uveitis | `4–6 mo` | `$400–750k` |
-| Stage 2 DRF/CMC | Both | Non-GLP DRF, method qual., tox lot | `TI ≥10×`; dsRNA `<0.5%`; cap `≥90%` | `4–6 mo` | `$1.0–1.8M` |
+| Stage 2 DRF/CMC | Both *(combined)* | Non-GLP DRF, method qual., tox lot | `TI ≥10×`; dsRNA `<0.5%`; cap `≥90%` | `4–6 mo` | `$1.0–1.8M` *(`~$0.5–0.9M`/lead)* |
 | Stage 3 GLP Tox | S2 | 28-d 2-sp., S7A/B, genotox, IND | `≥10×` FIH margin; no IFN rebound | `6–9 mo` | `$1.5–2.6M` |
 | Stage 3 GLP Ocular | O1 | NHP IVT/SR tox, BD, ddPCR, stab. | No ERG/OCT loss; ddPCR `≤LOD` | `6–9 mo` | `$2.0–3.5M` |
 | **Total (Stg 1–3)** | **Per Lead** | Excl. Stage 0 & 13-wk Ph2 tox | All gates + FTO counsel sign-off | `14–21 mo` | **`$2.4–4.2M` S2 / `$3.0–5.2M` O1** |
@@ -121,4 +121,4 @@ Per [FDA Retinal GT Guidance](https://www.fda.gov/media/124641/download), [FDA P
 2. `PC003`: Expanded FTO across `SM-102`/`ALC-0315`/`LP01` & non-PEG lipid design-around.
 3. `PC004`: Track 10 `FINAL_SYNTHESIS.md` + deferred 4-line closeout manifest (`README.md`, `llms.txt`).
 
-**Ledger & Boundary Check:** `Track9_FINAL_SYNTHESIS=f7a1ea1` | `AT011=bf8c6a8` | `AT010=8e38a2b` | `RULES_TEMPLATE.md=a4dc8c2` | Pending/Epub/Boundary: `PMID: 41116066` (Epub 2025-10-20; 2026 Jun), `PMID: 40331524` (Epub 2025-05-07), `EMA/CHMP/BWP/82416/2025` (Draft), `WO2023242827A2` (natl `Pending`), `US10703789B2` (2025-11-19 Ares Capital sec. int., `Active`), `PMID: 38980261` (`L-006` COI), `[H]` capped `Axis 1 ≤54 (T3)`, and `[Est]` specs/costs/timelines.
+**Ledger & Boundary Check:** `Track9_FINAL_SYNTHESIS=f7a1ea1` | `AT011=bf8c6a8` | `AT010=8e38a2b` | `RULES_TEMPLATE.md=a4dc8c2` | `PC001=a7bf281` | Pending/Epub/Boundary: `PMID: 41116066` (Epub 2025-10-20; 2026 Jun), `PMID: 40331524` (Epub 2025-05-07), `EMA/CHMP/BWP/82416/2025` (Draft), `WO2023242827A2` (natl `Pending`), `US10703789B2` (2025-11-19 Ares Capital sec. int., `Active`), `PMID: 38980261` (`L-006` COI), `[H]` capped `Axis 1 ≤54 (T3)`, and `[Est]` specs/costs/timelines.
