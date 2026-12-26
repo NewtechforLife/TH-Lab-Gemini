@@ -1,6 +1,6 @@
 # Track 10 — PC002: Ocular Biodegradable Lipids, FTO-Conscious UTRs, and Translational cGAS PD Bridge
 
-**Status:** Draft — Awaiting Independent Audit (December 2026)  
+**Status:** VERIFIED (Independent Audit Passed with Minor Corrections Applied · December 2026)  
 **Target Path:** `track-10-preclinical-cmc-and-ind-readiness/PC002-fto-ocular-lipids-utrs-and-cgas-pd-bridge/report.md`  
 **Governance:** `RULES_TEMPLATE.md` (`a4dc8c2`, Core & Drug-Discovery Domain Add-On)  
 **Verified Anchor Base (READ-ONLY):**
@@ -23,7 +23,7 @@
 
 Intravitreal (IVT) mRNA delivery (`2,022 nt` ORF + UTRs/poly(A)) to retinal ganglion cells (RGCs) must cross the **vitreous humor** and **inner limiting membrane (ILM)** with rapid clearance and low inflammation:
 
-- **Ester/Cleavable Lipids:** Dong et al. (*Mol Pharm.* 2025; `PMID: 40331524`) showed `SM-102` LNPs outperformed `DLin-MC3-DMA` after IVT injection with minimal systemic leakage and **5-month biocompatibility**. Lipidoid-`A4B3C7` (`PMC12248289`, July 2025) uses an H₂O₂-cleavable iminoboronate ester for Müller-cell transcytosis to the outer retina. PEGylated `ECO` pH-sensitive amino-lipid NPs achieved 6-month retinal expression (`PMC12532031`, *Pharm Res.* 2024). Acute ocular tolerability without Iba-1/IL-6 spike at 6 h was confirmed in mouse/human explants (`PMC11235142`, `PMID: 38980261`).
+- **Ester/Cleavable Lipids:** Dong et al. (*Mol Pharm.* 2025; `PMID: 40331524`) showed `SM-102` LNPs outperformed `DLin-MC3-DMA` after IVT injection with minimal systemic leakage and **5-month biocompatibility**. Lipidoid-`A4B3C7` (`PMC12248289`, July 2025) uses an H₂O₂-cleavable iminoboronate ester for Müller-cell transcytosis to the outer retina. PEGylated `ECO` pH-sensitive amino-lipid NPs delivering **plasmid DNA** achieved 6-month retinal expression (`PMC12532031`, `PMID: 38443629`, *Pharm Res.* 2024; pDNA benchmark, not transient mRNA). Acute ocular tolerability without Iba-1/IL-6 spike at 6 h was confirmed in mouse/human explants (`PMC11235142`, `PMID: 38980261`).
 - **Peptide-Conjugated & PEG-Free RGC Carriers:** Herrera-Barrera et al. (*Sci Adv.* 2023; `PMID: 36630502`, `PMC9833661`) used in vivo phage display to guide LNPs to photoreceptors, Müller glia, and RPE in mice and NHPs. AAV-peptide-conjugated `GS4-LNP` (`PMID: 43064332`, *Nanomedicine* Nov 2026) highlighted payload-dependent photoreceptor bottlenecks. **PEG-free** reconstituted HDL nanoparticles (`rHDL NPs`, `PMID: 40248840`, *J Ocul Pharmacol Ther.* 2025) achieved selective IVT **RGC** uptake, avoiding anti-PEG/CARPA risk. Small (~50 nm), anionic/neutral particles improve vitreous mobility (`PMC12798011`).
 - **UTR Alternatives:** BioNTech's `AES`-`mtRNR1` 3′-UTR (`PMID: 30638957`, `PMC6453560`) is patent-protected (`US11492628B2`). Public-domain human globin (`HBA1`/`HBB`) UTRs serve as baselines (`DOI: 10.1038/s41467-022-28776-w`). Open 2025 alternatives include `VP6`/`SOD` 3′-UTRs with A/G poly(A) tail (`PMID: 40822034`, `PMC12355064`), matching or exceeding `AES` in HeLa/AB1079 cells, and `UTR-Insight` (`PMC11796101`, *BMC Genomics* 2025) for selecting endogenous human 5′-UTRs.
 
@@ -42,11 +42,11 @@ Intravitreal (IVT) mRNA delivery (`2,022 nt` ORF + UTRs/poly(A)) to retinal gang
 | Patent ID | Assignee / Applicant | Scope | Filing / Grant | Status | Expiration / Note |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **`US8158601B2`** | Alnylam / Sirna (BofA sec. int. 2025-10-01) | `DLin-MC3-DMA` LNP | 2009-06-10 / 2012-04-17 | **Active** | Adj. exp. **`2030-11-10`** |
-| **`US10166298B2`** | Acuitas Therapeutics (`WO2025184508A1` Pending) | `ALC-0315`-class lipids | 2016-10-28 / granted `B2` | **Active** | Exact US exp. `[Pending]` |
-| **`US9867888B2`** | ModernaTX, Inc. (`WO2017049245A2` family) | Ester amino-lipid delivery | 2017-04-21 / 2018-01-16 | **Active** | Counsel check vs. `SM-102` analogs |
+| **`US10166298B2`** | Acuitas Therapeutics, Inc. (`WO2025184508A1` Pending) | `ALC-0315`-class lipids | 2016-10-28 / 2019-01-01 | **Active** | Ant. exp. **`2036-10-28`** |
+| **`US9867888B2`** | ModernaTX, Inc. (`WO2017049245A2` family) | Ester amino-lipid delivery | 2017-04-21 / 2018-01-16 | **Active** | Ant. exp. **`2036-09-16`**; counsel check vs. `SM-102` analogs |
 | **`US11492628B2`** | BioNTech SE; TRON (`WO2017059902A1`) | `AES`/`mtRNR1` 3′-UTR | 2015-10-07 / 2022-11-08 | **Active** | Adj. exp. **`2038-04-21`** (design around) |
 | **`US10485884B2`** | BioNTech SE; TRON Mainz | RNA lipoplex (immunotherapy) | 2013-03-25 / 2019-11-26 | **Active** | Ant. exp. `2032-03-26` |
-| **`US20240300972A1`** | Eygeris, Sahay et al. (`WO2023049493A1`) | Thiophene ocular lipids | Pub. 2024-09-12 | **Pending (`A1`)** | Not yet granted `B2` |
+| **`US20240300972A1`** | Oregon State University (inv.: Eygeris, Sahay et al.; `WO2023049493A1` Ceased) | Thiophene ocular lipids | Pub. 2024-09-12 | **Pending (`A1`)** | Not yet granted `B2` |
 
 **CMC Choice:** Avoid `AES`-`mtRNR1` (`US11492628B2`) and off-the-shelf `MC3`/`ALC-0315`/`SM-102` without licensing. Screen (a) endogenous `HBA1`/`HBB` + `UTR-Insight` 5′-UTR with `SOD`/`VP6`-inspired 3′-UTR (after IP check), and (b) custom degradable ester lipid vs. **PEG-free `rHDL`** benchmark.
 
@@ -60,7 +60,7 @@ Intravitreal (IVT) mRNA delivery (`2,022 nt` ORF + UTRs/poly(A)) to retinal gang
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **`6CT9`** | *H. sapiens* cGAS–DNA (`Q8N884`) | **2.26** | `0.199 / 0.228` | DNA duplex | **`K187N`, `L195R`** (mouse-like A-site) | `PMID: 30007416` |
 | **`6MJU`** | *H. sapiens* cGAS + G108 | **2.45** | `0.222 / 0.256` | G108 (`JUM`) | 2 mutations `[Verify IDs]` | `PMID: 31113940` |
-| **`6MJW`** | *H. sapiens* cGAS + G150 | `[Verify]` | `[Verify]` | G150 `[Verify]` | Companion to `6MJU` | `PMID: 31113940` |
+| **`6MJW`** | *H. sapiens* cGAS + G150 | **2.40** | `0.213 / 0.257` | G150 (`JUJ`) | 2 mutations `[Verify IDs]`; companion to `6MJU` | `PMID: 31113940` |
 | **`8GIM`** | *M. musculus* cGAS–dsDNA–ATP | **2.63** | `0.190 / 0.230` | dsDNA + ATP (`Mg²⁺`) | Ternary catalytic state | `PMID: 38740774` |
 | **`8SHU`** | *M. musculus* cGAS (apo) | **1.71** | `0.177 / 0.211` | None (Zn²⁺) | No mutations (`WT`) | `PMID: 38740774` |
 
@@ -127,10 +127,10 @@ Intravitreal (IVT) mRNA delivery (`2,022 nt` ORF + UTRs/poly(A)) to retinal gang
 
 ## Queue for `PC003+ / FINAL_SYNTHESIS`
 
-- Audit full mmCIF headers for `PDB: 6MJW` (`G150`) and the 2 mutated residues in `PDB: 6MJU` pre-docking.
-- Confirm exact adjusted US expiration of `US10166298B2` and prosecution status of `US20240300972A1` via IP counsel.
+- Confirm exact 2 mutated residue IDs in `PDB: 6MJU` and `PDB: 6MJW` mmCIF headers pre-docking.
+- Confirm any PTA/PTE adjustment for `US10166298B2` (ant. exp. `2036-10-28`) and prosecution status of `US20240300972A1` via IP counsel.
 - Prepare GMP CMC RFQ for endogenous-UTR mRNA and pilot NHP IACUC protocol package (`PC003`).
 
 ---
 
-**Ledger & Boundary Check:** `PC001=94efcb4` | `Track9_FINAL_SYNTHESIS=f7a1ea1` | `AT011=bf8c6a8` | `AT010=8e38a2b` | `RULES_TEMPLATE.md=a4dc8c2` | Pending/estimate markers explicit (`[H]`, `[Est]`, `[Pending]`, `[Verify]`); zero external CRO contact; zero edits outside `PC002`.
+**Ledger & Boundary Check:** `PC001=94efcb4` | `Track9_FINAL_SYNTHESIS=f7a1ea1` | `AT011=bf8c6a8` | `AT010=8e38a2b` | `RULES_TEMPLATE.md=a4dc8c2` | `PC002=b0bc175` | Pending/estimate markers explicit (`[H]`, `[Est]`, `[Pending]`, `[Verify]`); zero external CRO contact; zero edits outside `PC002`.
