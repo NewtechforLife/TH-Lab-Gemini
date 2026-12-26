@@ -7,7 +7,7 @@
 > **License & Disclaimer:** Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Preclinical and literature evidence synthesis for research reference only — not medical advice.
 
 > **Research Phase Status: COMPLETE (Projects 001–012 · 54/54 Scored Candidates · `L-001`–`L-034`, v2.0)**  
-> **ALL 9 TRACKS COMPLETE · VERIFIED** — Track 1 Deceleration ([`research/FINAL_SYNTHESIS.md`](research/FINAL_SYNTHESIS.md), 54/54) · Track 2 Dementia Prevention ([`track-2-dementia-prevention/FINAL_SYNTHESIS.md`](track-2-dementia-prevention/FINAL_SYNTHESIS.md), 18/18) · Track 3 True Age Reversal ([`track-3-true-age-reversal/FINAL_SYNTHESIS.md`](track-3-true-age-reversal/FINAL_SYNTHESIS.md), R001–R005) · Track 4 Cancer Prevention & Screening ([`track-4-cancer-prevention-and-screening/FINAL_SYNTHESIS.md`](track-4-cancer-prevention-and-screening/FINAL_SYNTHESIS.md), 26 consolidated, C001–C004) · Track 5 Sarcopenia, Osteoporosis & Falls ([`track-5-sarcopenia-osteoporosis-and-falls/FINAL_SYNTHESIS.md`](track-5-sarcopenia-osteoporosis-and-falls/FINAL_SYNTHESIS.md), 22 consolidated, S001–S002)
+> **ALL 10 TRACKS COMPLETE · VERIFIED** — Track 1 Deceleration ([`research/FINAL_SYNTHESIS.md`](research/FINAL_SYNTHESIS.md), 54/54) · Track 2 Dementia Prevention ([`track-2-dementia-prevention/FINAL_SYNTHESIS.md`](track-2-dementia-prevention/FINAL_SYNTHESIS.md), 18/18) · Track 3 True Age Reversal ([`track-3-true-age-reversal/FINAL_SYNTHESIS.md`](track-3-true-age-reversal/FINAL_SYNTHESIS.md), R001–R005) · Track 4 Cancer Prevention & Screening ([`track-4-cancer-prevention-and-screening/FINAL_SYNTHESIS.md`](track-4-cancer-prevention-and-screening/FINAL_SYNTHESIS.md), 26 consolidated, C001–C004) · Track 5 Sarcopenia, Osteoporosis & Falls ([`track-5-sarcopenia-osteoporosis-and-falls/FINAL_SYNTHESIS.md`](track-5-sarcopenia-osteoporosis-and-falls/FINAL_SYNTHESIS.md), 22 consolidated, S001–S002)
 > > **★ Capstone Synthesis & Validation Blueprint:** **[`research/FINAL_SYNTHESIS.md`](research/FINAL_SYNTHESIS.md)** — Definitive 54-candidate tiered portfolio breakdown, orthogonal combination hypotheses, methodology evolution summary, limitations, and accredited wet-lab reference blueprint (no external lab outreach performed per `L-010`; no NotebookLM storage).
 
 Open, self-improving research repository for computational and literature-based gerotherapeutic candidate discovery. Our long-term goal was to systematically examine all plausible anti-aging / gerotherapeutic candidates, accumulate methodological lessons after every cycle, and arrive at a rigorously defended conclusion on which candidates deliver the highest real-world benefit to humanity—ahead of accredited external wet-lab validation.
@@ -92,6 +92,13 @@ Applying the falsification-first rules (`L-001`–`L-034`, anchored on `L-006`, 
 - **[`FINAL_SYNTHESIS.md` — Track 9 Final Synthesis (Dec 2026)](track-9-age-reversal-drug-development/FINAL_SYNTHESIS.md)** — **VERIFIED**
 - **Directory:** [`track-9-age-reversal-drug-development/`](track-9-age-reversal-drug-development/) (covering `AT001`–`AT011`)
 - **Core Leads:** `AT010-S2 [H]` (`54 T3 / 75`) and `AT010-O1 [H]` (`52 T3 / 72`)
+- **FTO Note:** Preliminary patent/FTO literature review for research reference only — not legal advice.
+## **Track 10 — Preclinical, CMC & IND Readiness (`COMPLETE · VERIFIED — PC001–PC003`)**
+- **[`FINAL_SYNTHESIS.md` — Track 10 Final Synthesis (Dec 2026)](track-10-preclinical-cmc-and-ind-readiness/FINAL_SYNTHESIS.md)** — **VERIFIED** (`f9654e9`)
+- [`PC001` (`94efcb4`) — ADME/Tox, Ocular LNP CMC & IND Blueprint](track-10-preclinical-cmc-and-ind-readiness/PC001-adme-tox-ocular-lnp-cmc-and-ind-blueprint/report.md) — **Verified**
+- [`PC002` (`565ff10`) — FTO Ocular Lipids, UTRs & cGAS PD Bridge](track-10-preclinical-cmc-and-ind-readiness/PC002-fto-ocular-lipids-utrs-and-cgas-pd-bridge/report.md) — **Verified**
+- [`PC003` (`04be1e3`) — FIH Phase 1/2a Protocol, MRSD & Biomarkers](track-10-preclinical-cmc-and-ind-readiness/PC003-fih-phase1-2a-protocol-mrsd-and-biomarkers/report.md) — **Verified**
+- **Core Leads:** `AT010-S2 [H]` (`54 T3/75`) and `AT010-O1 [H]` (`52 T3/72`)
 - **FTO Note:** Preliminary patent/FTO literature review for research reference only — not legal advice.
 ## Evolving Methodology Framework (`methodology/`)
 
